@@ -1,0 +1,58 @@
+{
+  "modules": [
+    {
+      "id": "module1",
+      "file": "modules/module1.json",
+      "title": "Module 1 — Family Life",
+      "description": "Explore family relationships, responsibilities, the generation gap, pocket money, and safety at home.",
+      "color": "#059669",
+      "difficulty": "intermediate",
+      "tag": "9th Year"
+    },
+    {
+      "id": "module2",
+      "file": "modules/module2.json",
+      "title": "Module 2 — Education",
+      "description": "Discover school memories, rules, first day stories, violence at school, and future school plans.",
+      "color": "#2563eb",
+      "difficulty": "intermediate",
+      "tag": "9th Year"
+    },
+    {
+      "id": "module3",
+      "file": "modules/module3.json",
+      "title": "Module 3 — Health & Environment",
+      "description": "Learn about pollution, smoking, threats to the environment, conservation, and healthy living.",
+      "color": "#16a34a",
+      "difficulty": "intermediate",
+      "tag": "9th Year"
+    },
+    {
+      "id": "module4",
+      "file": "modules/module4.json",
+      "title": "Module 4 — Services",
+      "description": "Explore airports, internet shopping, tourism in Tunisia, transport, and communication.",
+      "color": "#7c3aed",
+      "difficulty": "intermediate",
+      "tag": "9th Year"
+    },
+    {
+      "id": "module5",
+      "file": "modules/module5.json",
+      "title": "Module 5 — Entertainment",
+      "description": "Discover entertainment activities, eating out, planning outings, films, and stars' hobbies.",
+      "color": "#d97706",
+      "difficulty": "intermediate",
+      "tag": "9th Year"
+    },
+    {
+      "id": "module6",
+      "file": "modules/module6.json",
+      "title": "Module 6 — Civility",
+      "description": "Explore voluntary work, volunteering kids, cooperation, charities, and tolerance.",
+      "color": "#db2777",
+      "difficulty": "intermediate",
+      "tag": "9th Year"
+    }
+  ]
+}

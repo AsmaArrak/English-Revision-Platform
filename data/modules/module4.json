@@ -1,0 +1,1207 @@
+{
+  "id": "module4",
+  "title": "Module 4 — Services",
+  "description": "This module covers services including airports, internet shopping safety, tourism in Tunisia, public transport, and communication by phone. Grammar focuses on polite requests, warnings, the present perfect, the first conditional, and the gerund.",
+  "learningObjectives": [
+    "Use polite request forms: Would you mind + -ing and Could you + verb",
+    "Issue warnings using Mind + noun phrase and Look out!",
+    "Form and use the present perfect tense with just, already, recently, and lately",
+    "Construct and use first conditional sentences (if + present → will)",
+    "Use the gerund as subject, after verbs, after prepositions, and in compound nouns"
+  ],
+  "vocabulary": [
+    {
+      "word": "boarding pass",
+      "partOfSpeech": "noun",
+      "definition": "A document that a passenger must show to board an aeroplane.",
+      "example": "Please have your boarding pass and passport ready at the gate.",
+      "synonyms": ["ticket", "pass"],
+      "antonyms": []
+    },
+    {
+      "word": "customs",
+      "partOfSpeech": "noun",
+      "definition": "The official process by which goods and people entering a country are checked.",
+      "example": "All passengers must go through customs before collecting their luggage.",
+      "synonyms": ["border control", "immigration"],
+      "antonyms": []
+    },
+    {
+      "word": "aisle",
+      "partOfSpeech": "noun",
+      "definition": "The passage between rows of seats in an aeroplane, cinema, or church.",
+      "example": "She preferred an aisle seat so she could stretch her legs.",
+      "synonyms": ["passage", "walkway", "corridor"],
+      "antonyms": []
+    },
+    {
+      "word": "hackers",
+      "partOfSpeech": "noun",
+      "definition": "People who secretly break into computers or online systems to steal information.",
+      "example": "Mind hackers when shopping online — never share your password.",
+      "synonyms": ["cybercriminals", "intruders"],
+      "antonyms": []
+    },
+    {
+      "word": "secure",
+      "partOfSpeech": "adjective",
+      "definition": "Safe from attack, damage, or risk.",
+      "example": "Always use a secure website when making online payments.",
+      "synonyms": ["safe", "protected", "reliable"],
+      "antonyms": ["insecure", "unsafe", "vulnerable"]
+    },
+    {
+      "word": "convenient",
+      "partOfSpeech": "adjective",
+      "definition": "Easy to use or suitable for a particular purpose.",
+      "example": "London buses are convenient because they run very frequently.",
+      "synonyms": ["practical", "handy", "easy"],
+      "antonyms": ["inconvenient", "impractical", "difficult"]
+    },
+    {
+      "word": "double-decker",
+      "partOfSpeech": "noun",
+      "definition": "A bus that has two floors, the upper one being accessed by stairs.",
+      "example": "The red double-decker bus is a symbol of London.",
+      "synonyms": [],
+      "antonyms": []
+    },
+    {
+      "word": "enquiry",
+      "partOfSpeech": "noun",
+      "definition": "A request for information.",
+      "example": "For travel information, visit the Travel Enquiry Office at the station.",
+      "synonyms": ["query", "question", "request"],
+      "antonyms": []
+    },
+    {
+      "word": "reception desk",
+      "partOfSpeech": "noun",
+      "definition": "The desk in a hotel or office where visitors are greeted and helped.",
+      "example": "Please collect your room key at the reception desk.",
+      "synonyms": ["front desk", "check-in desk"],
+      "antonyms": []
+    },
+    {
+      "word": "to look forward to",
+      "partOfSpeech": "verb phrase",
+      "definition": "To feel excited and pleased about a future event.",
+      "example": "I am looking forward to my trip to Tunisia.",
+      "synonyms": ["anticipate", "await eagerly"],
+      "antonyms": ["dread", "fear"]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Polite Requests",
+      "explanation": "We use polite request forms to ask someone to do something in a respectful and indirect way.",
+      "rules": [
+        "Would you mind + verb-ing?: Would you mind moving your bag?",
+        "Could you + base verb?: Could you fasten your seatbelt, please?",
+        "Both forms are polite ways of asking someone to do something."
+      ],
+      "examples": [
+        "Would you mind closing the window?",
+        "Could you show me your boarding pass, please?",
+        "Would you mind lowering your voice?"
+      ]
+    },
+    {
+      "title": "Warnings: Mind + NP / Look Out!",
+      "explanation": "We use these expressions to warn someone about a danger.",
+      "rules": [
+        "Mind + noun phrase: warns about a specific danger: Mind the step! / Mind your head!",
+        "Look out! = a general urgent warning: Look out! There's a car coming!",
+        "Mind hackers! = Beware of hackers — used as a specific warning online."
+      ],
+      "examples": [
+        "Mind the gap between the train and the platform.",
+        "Look out! The floor is wet.",
+        "Mind your bag on the bus — pickpockets are common."
+      ]
+    },
+    {
+      "title": "Present Perfect Tense",
+      "explanation": "The present perfect connects the past to the present. It is used for experiences, recent events, or changes.",
+      "rules": [
+        "Form: have / has + past participle",
+        "Use for experience (ever/never): Have you ever visited the Sahara?",
+        "Use for recent news (just, already, recently, lately): She has just arrived.",
+        "Do NOT use for finished time in the past (use simple past instead): I visited Rome last year (NOT I have visited Rome last year)."
+      ],
+      "examples": [
+        "Tourism in Tunisia has grown significantly in recent years.",
+        "He has already booked his flight.",
+        "I have never travelled by double-decker bus."
+      ]
+    },
+    {
+      "title": "First Conditional",
+      "explanation": "The first conditional expresses a real and possible condition and its likely result.",
+      "rules": [
+        "Structure: If + simple present, will + infinitive",
+        "The 'if clause' states the condition; the main clause states the result.",
+        "The if clause can come first or second in the sentence.",
+        "Use a comma when the if clause comes first."
+      ],
+      "examples": [
+        "If it rains, I will stay at home.",
+        "If you take the underground, you will arrive faster.",
+        "She will miss her flight if she doesn't hurry."
+      ]
+    },
+    {
+      "title": "The Gerund (Verb + -ing)",
+      "explanation": "The gerund is the -ing form of a verb used as a noun. It can be used in several ways.",
+      "rules": [
+        "As a subject: Travelling by plane is exciting.",
+        "After certain verbs: enjoy, hate, like, love, finish, avoid, mind: I enjoy shopping online.",
+        "After prepositions: before, after, without, instead of: Thank you for helping me.",
+        "In compound nouns: swimming pool, driving licence, shopping centre"
+      ],
+      "examples": [
+        "Shopping online can be risky if you are not careful.",
+        "She enjoys travelling to new places.",
+        "Before booking a hotel, check the reviews."
+      ]
+    }
+  ],
+  "exercises": {
+    "reading": [
+      {
+        "id": "m4_read_01",
+        "title": "Tourism in Tunisia",
+        "passage": "Tunisia is a small country in North Africa with a remarkable variety of landscapes and attractions. Tourists from all over the world have visited Tunisia to enjoy its beautiful Mediterranean beaches, its ancient Roman ruins, and the stunning scenery of the Sahara Desert.\n\nThe country has recently invested heavily in green tourism — a form of tourism that respects the natural environment and local culture. Visitors can explore the famous Roman pools at Zaghouan, ride camels in the Sahara, or simply relax in one of the many comfortable beach resorts.\n\nThree tourists who have recently returned from Tunisia shared their impressions. Maria from Italy said: 'I have never seen such a beautiful desert. The silence and the colours at sunset were unforgettable.' David from the UK added: 'The food has been amazing — I have already decided I want to come back next year.' Yasmin from France said: 'I have visited many countries, but Tunisia has a unique charm. The people are wonderfully welcoming.'\n\nTourism has brought great progress and economic benefits to Tunisia. The country has achieved significant growth in visitor numbers and continues to develop new attractions every year.",
+        "questions": [
+          {
+            "id": "m4_read_01_q1",
+            "question": "What is 'green tourism' as described in the passage?",
+            "options": [
+              "Tourism focused only on forests",
+              "Tourism that respects the natural environment and local culture",
+              "Tourism that uses green transport only",
+              "A form of eco-tourism found only in Africa"
+            ],
+            "answer": 1,
+            "explanation": "The passage defines green tourism as 'a form of tourism that respects the natural environment and local culture'."
+          },
+          {
+            "id": "m4_read_01_q2",
+            "question": "Which tense is mainly used in the tourists' quotes, and why?",
+            "options": [
+              "Simple past, because the events are finished",
+              "Present perfect, because the experiences are connected to now",
+              "Present simple, because it describes habits",
+              "Future tense, because they plan to return"
+            ],
+            "answer": 1,
+            "explanation": "The tourists use present perfect ('I have visited', 'I have never seen', 'I have already decided') because their experiences are connected to the present moment."
+          },
+          {
+            "id": "m4_read_01_q3",
+            "question": "What does David say he has already decided?",
+            "options": [
+              "To move to Tunisia",
+              "To write a travel book",
+              "To come back next year",
+              "To learn Arabic"
+            ],
+            "answer": 2,
+            "explanation": "David says 'I have already decided I want to come back next year'."
+          },
+          {
+            "id": "m4_read_01_q4",
+            "question": "Which of the following attractions in Tunisia is NOT mentioned in the passage?",
+            "options": [
+              "Mediterranean beaches",
+              "The Roman pools at Zaghouan",
+              "Ancient pyramids",
+              "The Sahara Desert"
+            ],
+            "answer": 2,
+            "explanation": "Pyramids are not mentioned. The passage refers to beaches, Roman pools, Sahara scenery, and Roman ruins."
+          },
+          {
+            "id": "m4_read_01_q5",
+            "question": "What benefit has tourism brought to Tunisia according to the passage?",
+            "options": [
+              "A new railway network",
+              "Progress and economic benefits",
+              "Free flights for citizens",
+              "A new international airport"
+            ],
+            "answer": 1,
+            "explanation": "The passage states 'Tourism has brought great progress and economic benefits to Tunisia'."
+          }
+        ]
+      },
+      {
+        "id": "m4_read_02",
+        "title": "Safe Internet Shopping",
+        "passage": "The internet has transformed the way we shop. Millions of people now order goods online — from clothes and books to electronics and food. Online shopping has many advantages: it is convenient, often cheaper, and available twenty-four hours a day.\n\nHowever, internet shopping also carries risks that traditional shopping does not. Hackers are criminals who break into websites to steal personal information such as credit card numbers and passwords. If a website is not secure, customers' data can be stolen without them knowing.\n\nExperts advise shoppers to follow a few simple rules to stay safe. First, look for 'https' in the website address — the 's' means the site is secure. Second, avoid using public Wi-Fi when making payments. Third, never share your password with anyone. If you follow these guidelines, you will greatly reduce the risk of becoming a victim of cybercrime.\n\nRemember: the benefits of online shopping are huge, but a little caution goes a long way. Mind the hackers, and shop safely!",
+        "questions": [
+          {
+            "id": "m4_read_02_q1",
+            "question": "What do hackers steal from insecure websites?",
+            "options": [
+              "Physical goods from shops",
+              "Personal information such as credit card numbers and passwords",
+              "The website itself",
+              "Emails from businesses"
+            ],
+            "answer": 1,
+            "explanation": "The passage states hackers steal 'personal information such as credit card numbers and passwords'."
+          },
+          {
+            "id": "m4_read_02_q2",
+            "question": "According to the passage, what does 'https' in a website address indicate?",
+            "options": [
+              "The website is free to use",
+              "The website was built recently",
+              "The website is secure",
+              "The website is an international site"
+            ],
+            "answer": 2,
+            "explanation": "The passage says 'the 's' means the site is secure' — https indicates a secure website."
+          },
+          {
+            "id": "m4_read_02_q3",
+            "question": "What is the first conditional sentence used in the passage?",
+            "options": [
+              "Online shopping has many advantages.",
+              "If a website is not secure, customers' data can be stolen.",
+              "If you follow these guidelines, you will greatly reduce the risk.",
+              "Hackers break into websites to steal data."
+            ],
+            "answer": 2,
+            "explanation": "'If you follow these guidelines, you will greatly reduce the risk' is a first conditional sentence: if + present → will + infinitive."
+          },
+          {
+            "id": "m4_read_02_q4",
+            "question": "Which of the following is NOT listed as a rule for safe online shopping in the passage?",
+            "options": [
+              "Look for 'https' in the website address",
+              "Avoid using public Wi-Fi when making payments",
+              "Always pay with cash",
+              "Never share your password with anyone"
+            ],
+            "answer": 2,
+            "explanation": "Paying with cash is not mentioned. The three rules given are: check for https, avoid public Wi-Fi, and never share your password."
+          },
+          {
+            "id": "m4_read_02_q5",
+            "question": "What warning phrase from the module appears at the end of the passage?",
+            "options": [
+              "Look out for hackers!",
+              "Mind the hackers!",
+              "Be careful of hackers!",
+              "Watch out hackers!"
+            ],
+            "answer": 1,
+            "explanation": "The passage ends with 'Mind the hackers' — this is the warning structure Mind + noun phrase studied in the module."
+          }
+        ]
+      }
+    ],
+    "fillBlanks": [
+      {
+        "id": "m4_fb_01",
+        "title": "Services — Fill in the Blanks",
+        "instruction": "Complete each paragraph using the correct words from the word bank provided.",
+        "paragraphs": [
+          {
+            "id": "m4_fb_p1",
+            "title": "Airport Check-in",
+            "text": "Arriving at the airport can be stressful if you are not {1}. The first thing you must do is go to the check-in {2} and present your passport. The agent will then print your {3} and tell you which gate to go to. You should always arrive {4} so that you have enough time to pass through security. After that, you must place your {5} on the belt before walking through the scanner. The security officer may ask you to {6} your shoes as well. Once you have passed security, look for the {7} screens to find your gate number. Most airports have a {8} area where you can buy food and drinks before your flight. If you feel confused, do not hesitate to make an {9} at the information desk. Staff are always happy to {10} passengers with directions.",
+            "wordBank": ["assist", "prepared", "departure", "departure", "boarding pass", "early", "luggage", "remove", "enquiry", "counter"],
+            "blanks": {
+              "1": { "answer": "prepared", "explanation": "'Prepared' means ready — arriving at the airport requires preparation to avoid stress." },
+              "2": { "answer": "counter", "explanation": "The check-in counter is the desk where passengers present their documents and register for the flight." },
+              "3": { "answer": "boarding pass", "explanation": "A 'boarding pass' is the document printed at check-in that allows you to board the aircraft." },
+              "4": { "answer": "early", "explanation": "Arriving early gives you enough time to complete all the required procedures before your flight." },
+              "5": { "answer": "luggage", "explanation": "'Luggage' refers to your bags and suitcases that must go through the X-ray scanner at security." },
+              "6": { "answer": "remove", "explanation": "At security, passengers are often asked to remove shoes for the X-ray check." },
+              "7": { "answer": "departure", "explanation": "Departure screens display gate numbers and flight information for outbound passengers." },
+              "8": { "answer": "departure", "explanation": "The departure lounge or area is the waiting zone beyond security where shops and restaurants are found." },
+              "9": { "answer": "enquiry", "explanation": "An 'enquiry' is a request for information — you make an enquiry when you need help or directions." },
+              "10": { "answer": "assist", "explanation": "'To assist' means to help — airport staff are trained to assist passengers who need guidance." }
+            }
+          },
+          {
+            "id": "m4_fb_p2",
+            "title": "On Board the Plane",
+            "text": "Once passengers have boarded, a flight attendant will greet them at the {1}. Each passenger should find their seat and store their hand {2} in the overhead locker. Those who prefer easier access to the aisle should choose an {3} seat when booking. Before take-off, the crew will demonstrate how to use the safety {4}. Passengers must {5} their seatbelts and turn off electronic devices during this time. The flight attendant will also show where the emergency {6} are located. During the flight, passengers can request a {7} or ask for extra blankets. If you feel unwell, press the call {8} above your seat to speak to a crew member. The cabin crew are trained to {9} in any emergency situation. Upon landing, everyone must remain seated until the plane comes to a complete {10}.",
+            "wordBank": ["aisle", "button", "stop", "door", "luggage", "exits", "respond", "meal", "equipment", "fasten"],
+            "blanks": {
+              "1": { "answer": "door", "explanation": "Flight attendants greet passengers at the door of the aircraft as they board." },
+              "2": { "answer": "luggage", "explanation": "Hand luggage is the small bag passengers carry onto the plane and store in overhead lockers." },
+              "3": { "answer": "aisle", "explanation": "An 'aisle' seat is located next to the central walkway, making it easy to move around." },
+              "4": { "answer": "equipment", "explanation": "Safety equipment on a plane includes seatbelts, oxygen masks, and life vests demonstrated before take-off." },
+              "5": { "answer": "fasten", "explanation": "'Fasten your seatbelt' is the standard safety instruction given before the aircraft takes off." },
+              "6": { "answer": "exits", "explanation": "Emergency exits are the doors used to evacuate the plane in an emergency — their locations are shown before flight." },
+              "7": { "answer": "meal", "explanation": "On longer flights, passengers can request a meal from the cabin crew during the flight." },
+              "8": { "answer": "button", "explanation": "The call button above the seat is pressed to summon a flight attendant for assistance." },
+              "9": { "answer": "respond", "explanation": "'To respond' means to react or take action — cabin crew are trained to respond in emergencies." },
+              "10": { "answer": "stop", "explanation": "Passengers must remain seated until the plane comes to a complete stop for safety reasons." }
+            }
+          },
+          {
+            "id": "m4_fb_p3",
+            "title": "Passing Through Customs",
+            "text": "After the plane lands, passengers must collect their {1} from the baggage carousel. They then proceed to the {2} hall where their documents are checked. Officers may ask passengers to {3} their passport and any relevant travel documents. Travellers who have brought goods from abroad must {4} them to the customs officer. If you are carrying more than the permitted {5}, you may be asked to pay a duty fee. It is important to be {6} when speaking to customs officers. You should never attempt to {7} any prohibited items through the checkpoint. Some passengers may be selected for a {8} search of their bags. Once cleared, you are free to {9} the airport and begin your journey. The whole process usually takes about thirty {10} if the queues are not too long.",
+            "wordBank": ["minutes", "honest", "declare", "present", "customs", "random", "allowance", "exit", "baggage", "smuggle"],
+            "blanks": {
+              "1": { "answer": "baggage", "explanation": "'Baggage' refers to the suitcases and bags that passengers check in and collect from the carousel on arrival." },
+              "2": { "answer": "customs", "explanation": "The 'customs' hall is where officials check passengers and their goods when entering a country." },
+              "3": { "answer": "present", "explanation": "'To present' documents means to show them to an official for inspection." },
+              "4": { "answer": "declare", "explanation": "'To declare' goods means to inform customs officers officially about items you are bringing into the country." },
+              "5": { "answer": "allowance", "explanation": "The customs allowance is the maximum quantity of goods you are permitted to bring in without paying duty." },
+              "6": { "answer": "honest", "explanation": "Being honest with customs officers is essential — providing false information is a serious offence." },
+              "7": { "answer": "smuggle", "explanation": "'To smuggle' means to illegally bring prohibited goods through a border checkpoint without declaring them." },
+              "8": { "answer": "random", "explanation": "A random search is an unplanned inspection carried out on passengers selected without a specific reason." },
+              "9": { "answer": "exit", "explanation": "'To exit' the airport means to leave the building after completing all arrival procedures." },
+              "10": { "answer": "minutes", "explanation": "The customs process typically takes about thirty minutes if queues are short." }
+            }
+          },
+          {
+            "id": "m4_fb_p4",
+            "title": "Checking into a Hotel",
+            "text": "When you arrive at a hotel, the first place you go is the {1}. A friendly member of staff will {2} you and ask for your name and booking reference. You will need to show a form of {3}, such as your passport or national identity card. The receptionist will then hand you a room {4} and explain the hotel facilities. Most hotels offer a complimentary {5} on the first morning, served in the dining room. If you need anything during your stay, you can call the {6} desk at any time. Some hotels provide a {7} service so that staff can carry your bags to your room. It is considered polite to leave a small {8} for the staff who clean your room each day. When you check out, you must {9} your room key and settle any outstanding {10}.",
+            "wordBank": ["reception desk", "identify", "tip", "key", "greet", "breakfast", "porter", "bill", "reception", "return"],
+            "blanks": {
+              "1": { "answer": "reception desk", "explanation": "The 'reception desk' is the front desk in a hotel where guests check in, ask questions, and receive assistance." },
+              "2": { "answer": "greet", "explanation": "'To greet' someone means to welcome them — hotel staff greet guests when they arrive." },
+              "3": { "answer": "identify", "explanation": "A form of identification (such as a passport) is required at check-in to confirm who you are." },
+              "4": { "answer": "key", "explanation": "A room key (often a key card) allows the guest to enter their hotel room." },
+              "5": { "answer": "breakfast", "explanation": "A complimentary breakfast is a free morning meal included in the price of the hotel room." },
+              "6": { "answer": "reception", "explanation": "Calling the reception desk connects you to hotel staff who can help with any requests or problems." },
+              "7": { "answer": "porter", "explanation": "A porter is a hotel employee who carries guests' luggage from reception to their room." },
+              "8": { "answer": "tip", "explanation": "A tip is a small amount of money given to service staff as a thank-you for good service." },
+              "9": { "answer": "return", "explanation": "'To return' the room key means to give it back to reception when checking out of the hotel." },
+              "10": { "answer": "bill", "explanation": "The hotel bill is the final invoice showing all charges for the stay, including room, meals, and extras." }
+            }
+          },
+          {
+            "id": "m4_fb_p5",
+            "title": "Travelling by Bus in London",
+            "text": "London is famous for its iconic red {1} bus, which has two floors and offers excellent views of the city. The bus network is extremely {2} because it covers almost every part of London. To board a bus, you must tap your contactless card or Oyster card on the {3} reader near the door. You can buy an Oyster card at any Underground {4} or at many newsagents. Bus routes in London run very {5}, with some services every few minutes during the day. If you are unsure which bus to take, visit the Travel {6} Office at a major station. Staff there can answer any {7} about routes and timetables. The upper {8} of the bus is very popular with tourists because of the panoramic views. You should always hold the {9} rail when the bus is moving to avoid falling. If you need to get off at the next stop, press the {10} button to alert the driver.",
+            "wordBank": ["double-decker", "frequently", "handrail", "enquiry", "stop", "deck", "convenient", "station", "reader", "enquiry"],
+            "blanks": {
+              "1": { "answer": "double-decker", "explanation": "A 'double-decker' bus has two floors and is one of London's most recognisable symbols." },
+              "2": { "answer": "convenient", "explanation": "'Convenient' means easy and practical — a bus network that goes everywhere is very convenient for passengers." },
+              "3": { "answer": "reader", "explanation": "The card reader near the bus door is used to validate payment by tapping a contactless or Oyster card." },
+              "4": { "answer": "station", "explanation": "An Underground station is a stop on the London Tube network, where Oyster cards can also be purchased." },
+              "5": { "answer": "frequently", "explanation": "'Frequently' means often — buses that run every few minutes operate very frequently." },
+              "6": { "answer": "enquiry", "explanation": "The Travel Enquiry Office is a service desk at major stations where passengers can ask for route information." },
+              "7": { "answer": "enquiry", "explanation": "An 'enquiry' is a request for information — staff at the office answer enquiries about travel routes." },
+              "8": { "answer": "deck", "explanation": "The upper deck is the top floor of a double-decker bus, which offers the best views of the city." },
+              "9": { "answer": "handrail", "explanation": "The handrail is the bar you hold onto on a bus or escalator for balance and safety." },
+              "10": { "answer": "stop", "explanation": "Pressing the stop button signals to the driver that a passenger wants to get off at the next stop." }
+            }
+          },
+          {
+            "id": "m4_fb_p6",
+            "title": "Internet Safety When Shopping Online",
+            "text": "Shopping online has become very {1} in recent years because it is fast, easy, and available around the clock. However, it also carries real risks that shoppers must be aware of. The biggest danger comes from {2} — criminals who break into websites to steal personal data. Before you enter any payment details, always check that the website address begins with {3}, not just http. The extra 's' means the site is {4} and your information is protected. You should also avoid using public {5} networks when making purchases, as these can be easily intercepted. It is advisable to use a strong {6} for each online account and never share it with anyone. If a website looks {7} or offers prices that seem too good to be true, it may be a scam. Always shop on {8} websites that you recognise and trust. If you notice any unusual {9} on your bank statement, report it immediately to your bank. Following these steps will help you enjoy the {10} of online shopping without putting your finances at risk.",
+            "wordBank": ["secure", "suspicious", "hackers", "activity", "Wi-Fi", "benefits", "popular", "password", "https", "reputable"],
+            "blanks": {
+              "1": { "answer": "popular", "explanation": "'Popular' means widely liked or used — online shopping has grown popular because of its many advantages." },
+              "2": { "answer": "hackers", "explanation": "'Hackers' are cybercriminals who illegally access websites and computer systems to steal personal information." },
+              "3": { "answer": "https", "explanation": "HTTPS (Hypertext Transfer Protocol Secure) indicates that a website uses encryption to protect user data." },
+              "4": { "answer": "secure", "explanation": "A 'secure' website encrypts data so that hackers cannot easily steal payment or personal information." },
+              "5": { "answer": "Wi-Fi", "explanation": "Public Wi-Fi networks are shared connections found in cafes, airports, and hotels that are often unsecured and risky." },
+              "6": { "answer": "password", "explanation": "A strong password is a combination of letters, numbers, and symbols that protects your online accounts." },
+              "7": { "answer": "suspicious", "explanation": "A 'suspicious' website looks untrustworthy or unusual — shoppers should avoid making payments on such sites." },
+              "8": { "answer": "reputable", "explanation": "A 'reputable' website is well-known and trusted — examples include established retailers and brand websites." },
+              "9": { "answer": "activity", "explanation": "Unusual activity on a bank statement may indicate that someone has made unauthorised purchases with your card." },
+              "10": { "answer": "benefits", "explanation": "The 'benefits' of online shopping include convenience, lower prices, and a wide choice of products." }
+            }
+          },
+          {
+            "id": "m4_fb_p7",
+            "title": "Online and Telephone Banking",
+            "text": "Online banking has made it much easier to manage your {1} without visiting a branch. Most banks now offer a mobile {2} that allows customers to check their balance, transfer money, and pay bills. To access your account, you must enter a {3} username and a secret {4}. It is very important to log out of your account after each {5} to prevent unauthorised access. If you forget your password, you can usually {6} it by answering a set of security questions. Banks send a one-time {7} to your phone as an extra layer of security when you log in from a new device. You should never share your banking details with anyone, even if they {8} to be a bank employee. If you receive a suspicious message asking for your {9} information, report it to your bank immediately. Always check that the banking website is {10} before entering any personal data.",
+            "wordBank": ["session", "reset", "code", "claim", "app", "finances", "secure", "financial", "password", "unique"],
+            "blanks": {
+              "1": { "answer": "finances", "explanation": "'Finances' refers to your money, accounts, and financial affairs managed through banking services." },
+              "2": { "answer": "app", "explanation": "A banking app is a mobile application that lets you manage your bank account from your phone." },
+              "3": { "answer": "unique", "explanation": "A unique username is a personal identifier that is different for each account holder." },
+              "4": { "answer": "password", "explanation": "A password is the secret word or combination of characters used to securely access your bank account." },
+              "5": { "answer": "session", "explanation": "A session is the period of time you are logged into an online account — logging out ends the session securely." },
+              "6": { "answer": "reset", "explanation": "'To reset' a password means to create a new one when the original has been forgotten." },
+              "7": { "answer": "code", "explanation": "A one-time code is a temporary security number sent to your phone to verify your identity during login." },
+              "8": { "answer": "claim", "explanation": "'To claim' means to state something — fraudsters may claim to be bank employees to trick you into sharing details." },
+              "9": { "answer": "financial", "explanation": "'Financial information' includes your account number, card details, and passwords — never share these with strangers." },
+              "10": { "answer": "secure", "explanation": "A 'secure' banking website uses encryption (https) to protect your personal and financial data." }
+            }
+          },
+          {
+            "id": "m4_fb_p8",
+            "title": "Polite Requests in Service Settings",
+            "text": "When using public services, it is important to communicate in a {1} and respectful way. For example, at a hotel, you might say, 'Could you {2} me a wake-up call at seven o'clock, please?' At the airport, the check-in agent might ask, 'Would you mind {3} your boarding pass for inspection?' On a bus, a passenger might politely ask another, 'Would you {4} moving your bag so I can sit down?' In a restaurant, you could say, 'Could you {5} me the menu, please?' These polite forms help to avoid {6} and create a pleasant atmosphere. Using 'please' and 'thank you' at the end of requests shows good {7}. If someone does you a favour, always express your {8}. Service staff appreciate customers who are {9} and understanding, especially during busy periods. Remember, a small act of {10} can make a big difference to someone's day.",
+            "wordBank": ["kindness", "manners", "give", "mind", "show", "polite", "conflict", "gratitude", "bring", "patient"],
+            "blanks": {
+              "1": { "answer": "polite", "explanation": "'Polite' means showing good manners and respect — politeness is essential when using public services." },
+              "2": { "answer": "give", "explanation": "'Could you give me a wake-up call' is a polite request using 'Could you + base verb'." },
+              "3": { "answer": "show", "explanation": "'Would you mind showing your boarding pass' uses the structure 'Would you mind + verb-ing'." },
+              "4": { "answer": "mind", "explanation": "'Would you mind moving your bag' is a polite request asking someone not to object to doing something." },
+              "5": { "answer": "bring", "explanation": "'Could you bring me the menu' is a polite request asking a waiter to carry the menu to the table." },
+              "6": { "answer": "conflict", "explanation": "'Conflict' means a disagreement or argument — polite communication helps to avoid unnecessary conflict." },
+              "7": { "answer": "manners", "explanation": "'Manners' refers to polite social behaviour — saying please and thank you demonstrates good manners." },
+              "8": { "answer": "gratitude", "explanation": "'Gratitude' means thankfulness — expressing gratitude when someone helps you is a sign of good character." },
+              "9": { "answer": "patient", "explanation": "'Patient' means able to wait calmly — service staff value customers who are patient during busy periods." },
+              "10": { "answer": "kindness", "explanation": "'Kindness' is a friendly and generous act — even small kind gestures can have a positive impact." }
+            }
+          },
+          {
+            "id": "m4_fb_p9",
+            "title": "Visiting the Post Office",
+            "text": "The post office is a public {1} that offers many useful services. You can go there to send {2} and packages to destinations around the world. When you arrive, take a {3} ticket from the machine and wait for your number to be called. At the {4}, tell the clerk what service you need. If you are sending a fragile item, ask the clerk to mark the package as {5}. The cost of postage depends on the {6} and destination of the item. You can pay by cash or {7} for most services. The post office also offers currency {8}, which is useful if you are travelling abroad. Some post offices provide a {9} service that requires the recipient to sign for the delivery. It is a good idea to keep your {10} in case the item does not arrive and you need to make a claim.",
+            "wordBank": ["letters", "fragile", "weight", "exchange", "service", "counter", "tracked", "receipt", "card", "queue"],
+            "blanks": {
+              "1": { "answer": "service", "explanation": "A public service is a facility provided for the benefit of the community — the post office is one such service." },
+              "2": { "answer": "letters", "explanation": "'Letters' are written messages sent in envelopes — one of the main services offered by the post office." },
+              "3": { "answer": "queue", "explanation": "In busy post offices, customers take a numbered queue ticket and wait for their turn to be served." },
+              "4": { "answer": "counter", "explanation": "The post office counter is the service desk where staff help customers with postal and other services." },
+              "5": { "answer": "fragile", "explanation": "'Fragile' means easily broken — marking a package fragile tells handlers to treat it with extra care." },
+              "6": { "answer": "weight", "explanation": "The weight of a package determines how much postage you must pay — heavier items cost more to send." },
+              "7": { "answer": "card", "explanation": "Paying by card (debit or credit) is an alternative to cash at the post office." },
+              "8": { "answer": "exchange", "explanation": "Currency exchange is the service of converting one currency into another — useful when travelling abroad." },
+              "9": { "answer": "tracked", "explanation": "A tracked delivery service allows both sender and recipient to follow the journey of the parcel online." },
+              "10": { "answer": "receipt", "explanation": "A receipt is proof of payment — keeping it is important if you need to claim for a lost or damaged item." }
+            }
+          },
+          {
+            "id": "m4_fb_p10",
+            "title": "Planning a Holiday",
+            "text": "Planning a {1} can be both exciting and stressful. The first step is to decide on your {2} — whether you prefer a beach, a city, or a cultural tour. Once you have chosen, you should look for affordable {3} and accommodation deals online. It is always a good idea to book {4} to get the best prices. When searching for hotels, read the {5} left by previous guests to get an honest opinion. Make sure you check whether your {6} is included in the price or costs extra. You should also find out if the country you are visiting requires a {7} for entry. Before travelling, it is strongly recommended to take out travel {8} in case of illness or lost luggage. Packing the right {9} for the weather is also essential. Finally, make sure someone at home has a copy of your {10} in case of an emergency.",
+            "wordBank": ["ahead", "visa", "insurance", "holiday", "destination", "itinerary", "reviews", "clothing", "breakfast", "flights"],
+            "blanks": {
+              "1": { "answer": "holiday", "explanation": "A 'holiday' is a period of time away from work or school, usually spent travelling or relaxing." },
+              "2": { "answer": "destination", "explanation": "Your 'destination' is the place you plan to travel to — choosing it is the first step in holiday planning." },
+              "3": { "answer": "flights", "explanation": "'Flights' are the aeroplane journeys needed to travel to your holiday destination." },
+              "4": { "answer": "ahead", "explanation": "Booking ahead (in advance) usually means lower prices for flights and hotels." },
+              "5": { "answer": "reviews", "explanation": "'Reviews' are opinions written by past guests — reading them helps you choose the best hotel." },
+              "6": { "answer": "breakfast", "explanation": "Hotel breakfast may be included in the room price or charged as an extra — it is important to check." },
+              "7": { "answer": "visa", "explanation": "A 'visa' is an official document granting permission to enter a foreign country for a set period." },
+              "8": { "answer": "insurance", "explanation": "Travel insurance covers costs that arise from illness, accidents, or lost luggage while abroad." },
+              "9": { "answer": "clothing", "explanation": "Packing appropriate clothing for the climate at your destination ensures comfort throughout the trip." },
+              "10": { "answer": "itinerary", "explanation": "An itinerary is a detailed plan of your trip including dates, flights, hotels, and activities." }
+            }
+          }
+        ]
+      }
+    ],
+    "tenses": [
+      {
+        "id": "m4_ten_01",
+        "title": "Correct Form — Services",
+        "instruction": "Read each paragraph. Fill in each blank with the correct word or form.",
+        "paragraphs": [
+          {
+            "id": "m4_ten_01_p1",
+            "title": "At the Airport Check-in Desk",
+            "text": "The flight attendant at the check-in desk smiled at the passenger. 'Could you {1}(show) me your boarding pass, please?' she asked politely. The passenger handed it over and said, 'I {2}(already / check in) online, so I only have hand luggage.' The attendant replied, 'Would you mind {3}(move) to gate seven — your flight is boarding now.' She added, 'If you {4}(hurry), you {5}(not miss) your flight.'",
+            "blanks": {
+              "1": { "answer": "show", "explanation": "'Could you + base verb' is the correct polite request structure — no 'to', no '-ing': Could you show me?" },
+              "2": { "answer": "have already checked in", "explanation": "Present perfect with 'already' — no specific past time given: have already checked in." },
+              "3": { "answer": "moving", "explanation": "'Would you mind + verb-ing' is the polite request form: Would you mind moving?" },
+              "4": { "answer": "hurry", "explanation": "First conditional if-clause uses simple present: If you hurry..." },
+              "5": { "answer": "will not miss", "explanation": "First conditional result clause uses will + infinitive: you will not miss your flight." }
+            }
+          },
+          {
+            "id": "m4_ten_01_p2",
+            "title": "On Board the Plane",
+            "text": "Once all passengers were seated, the flight attendant made an announcement. 'Ladies and gentlemen, {1}(fasten) your seatbelts — we are about to take off.' A passenger near the aisle asked his neighbour, 'Would you mind {2}(put) your bag in the overhead locker? It's blocking the aisle.' {3}(travel) by plane can be stressful, but the crew always try to help. The attendant added, 'If there is any problem, I {4}(come) to your seat immediately.'",
+            "blanks": {
+              "1": { "answer": "Please fasten", "explanation": "'Please fasten your seatbelts' is the standard safety instruction — a direct polite command." },
+              "2": { "answer": "putting", "explanation": "'Would you mind + verb-ing': Would you mind putting your bag...?" },
+              "3": { "answer": "Travelling", "explanation": "The gerund is used as the subject of the sentence: Travelling by plane can be stressful." },
+              "4": { "answer": "will come", "explanation": "First conditional result clause: If there is a problem, I will come — will + base verb." }
+            }
+          },
+          {
+            "id": "m4_ten_01_p3",
+            "title": "Internet Shopping Safety Warning",
+            "text": "{1}(shop) online has become very popular, but it carries real risks. Mind {2} when you enter your card details on any website! Experts warn that if you {3}(use) a website without 'https', hackers {4}(steal) your personal information. You should finish {5}(read) the security guidelines before you make any payment online.",
+            "blanks": {
+              "1": { "answer": "Shopping", "explanation": "The gerund is used as the subject of the sentence: Shopping online has become very popular." },
+              "2": { "answer": "hackers", "explanation": "'Mind + noun phrase' is the warning structure: Mind hackers! — beware of hackers." },
+              "3": { "answer": "use", "explanation": "First conditional if-clause uses simple present: if you use a website without https..." },
+              "4": { "answer": "will steal", "explanation": "First conditional result clause: hackers will steal your personal information." },
+              "5": { "answer": "reading", "explanation": "'Finish + gerund (-ing)': you should finish reading the security guidelines." }
+            }
+          },
+          {
+            "id": "m4_ten_01_p4",
+            "title": "Secure Online Shopping",
+            "text": "Maria {1}(recently / discover) a very useful shopping website. She {2}(already / order) three items this week and they arrived safely. Before {3}(buy) anything online, she always checks for the 'https' padlock. She says, 'If the website {4}(not be) secure, I {5}(not enter) my card details at all.'",
+            "blanks": {
+              "1": { "answer": "has recently discovered", "explanation": "Present perfect with 'recently' — recent event connected to the present: has recently discovered." },
+              "2": { "answer": "has already ordered", "explanation": "Present perfect with 'already' for a recent completed action: has already ordered." },
+              "3": { "answer": "buying", "explanation": "After the preposition 'before', use the gerund: before buying." },
+              "4": { "answer": "is not", "explanation": "First conditional if-clause uses simple present: if the website is not secure..." },
+              "5": { "answer": "will not enter", "explanation": "First conditional result clause: I will not enter my card details — will + base verb." }
+            }
+          },
+          {
+            "id": "m4_ten_01_p5",
+            "title": "Tourism in Tunisia",
+            "text": "Tunisia {1}(recently / become) one of the most popular tourist destinations in North Africa. Visitors {2}(enjoy / explore) its beautiful Mediterranean beaches and the vast Sahara Desert. David, a tourist from the UK, says he {3}(never / see) such an impressive landscape before. He {4}(already / decide) to return next year. If tourism {5}(continue) to grow, Tunisia will benefit greatly.",
+            "blanks": {
+              "1": { "answer": "has recently become", "explanation": "Present perfect with 'recently' for a recent change connected to now: has recently become." },
+              "2": { "answer": "enjoy exploring", "explanation": "'Enjoy + gerund (-ing)': visitors enjoy exploring — not 'enjoy to explore'." },
+              "3": { "answer": "has never seen", "explanation": "Present perfect with 'never' for life experience: has never seen such a landscape." },
+              "4": { "answer": "has already decided", "explanation": "Present perfect with 'already' for a decision made and still relevant now: has already decided." },
+              "5": { "answer": "continues", "explanation": "First conditional if-clause uses simple present: If tourism continues to grow..." }
+            }
+          },
+          {
+            "id": "m4_ten_01_p6",
+            "title": "Visiting the Roman Pools",
+            "text": "Yasmin {1}(visit) the Roman pools at Zaghouan last Monday. She said the experience was unforgettable. She {2}(lately / become) very interested in Roman history. Before {3}(leave) the site, she took many photographs. Her guide warned her, 'Look out! {4}(mind) the wet stones near the pools — they are very slippery.' If you {5}(visit) Tunisia, make sure you include Zaghouan in your tour.",
+            "blanks": {
+              "1": { "answer": "visited", "explanation": "'Last Monday' is a specific finished past time — use simple past: visited, NOT has visited." },
+              "2": { "answer": "has lately become", "explanation": "Present perfect with 'lately' — an ongoing change up to now: has lately become." },
+              "3": { "answer": "leaving", "explanation": "After the preposition 'before', use the gerund: before leaving." },
+              "4": { "answer": "Mind", "explanation": "'Mind + noun phrase' is the warning structure: Mind the wet stones!" },
+              "5": { "answer": "visit", "explanation": "First conditional if-clause uses simple present: If you visit Tunisia..." }
+            }
+          },
+          {
+            "id": "m4_ten_01_p7",
+            "title": "London Buses",
+            "text": "London is famous for its red double-decker buses. {1}(travel) on the upper deck gives tourists a wonderful view of the city. The bus network {2}(recently / expand) to reach more suburbs. A tourist at the Travel Enquiry Office asked, 'Could you {3}(tell) me which bus goes to the city centre?' The clerk replied, 'If you {4}(take) the number 15, it {5}(go) directly to Trafalgar Square.'",
+            "blanks": {
+              "1": { "answer": "Travelling", "explanation": "The gerund is used as the subject: Travelling on the upper deck gives a wonderful view." },
+              "2": { "answer": "has recently expanded", "explanation": "Present perfect with 'recently' for a recent development: has recently expanded." },
+              "3": { "answer": "tell", "explanation": "'Could you + base verb' is the polite request: Could you tell me...? — no 'to', no '-ing'." },
+              "4": { "answer": "take", "explanation": "First conditional if-clause uses simple present: If you take the number 15..." },
+              "5": { "answer": "will go", "explanation": "First conditional result clause: it will go directly to Trafalgar Square." }
+            }
+          },
+          {
+            "id": "m4_ten_01_p8",
+            "title": "The Underground and Double-Decker",
+            "text": "Many visitors {1}(never / travel) by underground before they come to London. The underground is convenient because it avoids traffic. However, some tourists prefer {2}(ride) the double-decker bus to see the city. The bus driver announced, 'Look out! Mind {3} near the doors — the gap is wider than usual.' A passenger asked, 'Would you mind {4}(open) the window? It is very warm.' If the weather {5}(be) good, the upper deck is the best place to sit.",
+            "blanks": {
+              "1": { "answer": "have never travelled", "explanation": "Present perfect with 'never' for life experience up to now: have never travelled." },
+              "2": { "answer": "riding", "explanation": "'Prefer + gerund (-ing)': prefer riding the double-decker bus." },
+              "3": { "answer": "the gap", "explanation": "'Mind + noun phrase' is the warning structure: Mind the gap!" },
+              "4": { "answer": "opening", "explanation": "'Would you mind + verb-ing': Would you mind opening the window?" },
+              "5": { "answer": "is", "explanation": "First conditional if-clause uses simple present: If the weather is good..." }
+            }
+          },
+          {
+            "id": "m4_ten_01_p9",
+            "title": "James and Susan Arrange a Lunch Meeting",
+            "text": "James Adams called Susan Moore to arrange a meeting. 'I {1}(just / speak) to the restaurant and they have a table free on Wednesday,' he said. Susan replied, 'I {2}(not be) available on Tuesday, but Wednesday works perfectly.' James asked, 'Would you mind {3}(confirm) the time by email?' Susan agreed and said, 'If you {4}(send) me the address, I {5}(not have) any trouble finding it.' They both looked forward to meeting for lunch.",
+            "blanks": {
+              "1": { "answer": "have just spoken", "explanation": "Present perfect with 'just' for a very recent action: have just spoken." },
+              "2": { "answer": "am not", "explanation": "Simple present for a current schedule fact: I am not available on Tuesday." },
+              "3": { "answer": "confirming", "explanation": "'Would you mind + verb-ing': Would you mind confirming the time?" },
+              "4": { "answer": "send", "explanation": "First conditional if-clause uses simple present: If you send me the address..." },
+              "5": { "answer": "will not have", "explanation": "First conditional result clause: I will not have any trouble — will + base verb." }
+            }
+          },
+          {
+            "id": "m4_ten_01_p10",
+            "title": "A Busy Week of Services",
+            "text": "It {1}(be) a very busy week for the whole family. The parents {2}(already / book) their flight to Tunis, and the children {3}(finish / pack) their suitcases last night. {4}(swim) in the Mediterranean Sea is something they have all dreamed about. The mother reminded everyone, 'If we {5}(not leave) by seven o'clock, we will miss the bus to the airport — Mind your bags and let's go!'",
+            "blanks": {
+              "1": { "answer": "has been", "explanation": "Present perfect — 'this week' is an unfinished time period connected to now: has been." },
+              "2": { "answer": "have already booked", "explanation": "Present perfect with 'already' — recent completed action with present relevance: have already booked." },
+              "3": { "answer": "finished packing", "explanation": "'Finish + gerund (-ing)': finished packing — and 'last night' confirms simple past for 'finished'." },
+              "4": { "answer": "Swimming", "explanation": "The gerund is used as the subject of the sentence: Swimming in the Mediterranean Sea is something they dreamed about." },
+              "5": { "answer": "do not leave", "explanation": "First conditional if-clause uses simple present: If we do not leave by seven o'clock..." }
+            }
+          }
+        ]
+      }
+    ],
+    "rearrange": [
+      {
+        "id": "m4_rear_01",
+        "title": "Rearrange — Services",
+        "instruction": "Rearrange the words to form correct sentences.",
+        "questions": [
+          {
+            "id": "m4_rear_01_q1",
+            "words": ["you", "mind", "bag", "your", "Would", "moving"],
+            "answer": "Would you mind moving your bag",
+            "explanation": "Polite request: Would you mind + verb-ing? = Would you mind moving your bag?"
+          },
+          {
+            "id": "m4_rear_01_q2",
+            "words": ["bus", "take", "you", "If", "the", "faster", "arrive", "will", "you"],
+            "answer": "If you take the bus you will arrive faster",
+            "explanation": "First conditional: If + present → will + infinitive."
+          },
+          {
+            "id": "m4_rear_01_q3",
+            "words": ["already", "He", "his", "booked", "has", "flight"],
+            "answer": "He has already booked his flight",
+            "explanation": "Present perfect with 'already': has + already + past participle."
+          },
+          {
+            "id": "m4_rear_01_q4",
+            "words": ["dangerous", "is", "Skiing", "very"],
+            "answer": "Skiing is very dangerous",
+            "explanation": "Gerund as subject: Skiing (gerund) + is (verb) + very dangerous."
+          },
+          {
+            "id": "m4_rear_01_q5",
+            "words": ["pass", "show", "your", "Could", "me", "boarding", "you"],
+            "answer": "Could you show me your boarding pass",
+            "explanation": "Polite request: Could you + base verb? = Could you show me your boarding pass?"
+          },
+          {
+            "id": "m4_rear_01_q6",
+            "words": ["out", "Look", "wet", "floor", "the", "is"],
+            "answer": "Look out the floor is wet",
+            "explanation": "'Look out!' is a general urgent warning followed by the reason: the floor is wet."
+          },
+          {
+            "id": "m4_rear_01_q7",
+            "words": ["never", "I", "visited", "have", "Sahara", "the"],
+            "answer": "I have never visited the Sahara",
+            "explanation": "Present perfect with 'never' for life experience: have + never + past participle."
+          },
+          {
+            "id": "m4_rear_01_q8",
+            "words": ["Shopping", "risky", "can", "online", "be"],
+            "answer": "Shopping online can be risky",
+            "explanation": "Gerund as subject: Shopping (gerund) + online (adverb) + can be risky."
+          },
+          {
+            "id": "m4_rear_01_q9",
+            "words": ["she", "studies", "pass", "If", "will", "she", "hard"],
+            "answer": "If she studies hard she will pass",
+            "explanation": "First conditional: If + present simple → will + infinitive."
+          },
+          {
+            "id": "m4_rear_01_q10",
+            "words": ["hackers", "shopping", "Mind", "when", "online"],
+            "answer": "Mind hackers when shopping online",
+            "explanation": "Warning structure: Mind + noun phrase = Mind hackers. Followed by when + gerund."
+          }
+        ]
+      }
+    ],
+    "mcq": [
+      {
+        "id": "m4_mcq_01",
+        "title": "Grammar MCQ — Services",
+        "instruction": "Choose the correct answer.",
+        "questions": [
+          {
+            "id": "m4_mcq_01_q1",
+            "question": "Which sentence is a correct polite request?",
+            "options": [
+              "Would you mind to close the door?",
+              "Could you to help me?",
+              "Would you mind closing the door?",
+              "Would you mind close the door?"
+            ],
+            "answer": 2,
+            "explanation": "'Would you mind + verb-ing' is the correct structure: Would you mind closing the door?"
+          },
+          {
+            "id": "m4_mcq_01_q2",
+            "question": "Choose the correct first conditional: 'If she _____ (hurry), she _____ (catch) the train.'",
+            "options": [
+              "hurried / caught",
+              "hurries / will catch",
+              "will hurry / catches",
+              "hurry / will catch"
+            ],
+            "answer": 1,
+            "explanation": "First conditional: If + simple present + will + infinitive: If she hurries, she will catch the train."
+          },
+          {
+            "id": "m4_mcq_01_q3",
+            "question": "I enjoy _____ online because it saves time.",
+            "options": ["shop", "to shop", "shopping", "shopped"],
+            "answer": 2,
+            "explanation": "'Enjoy' is followed by a gerund (verb + -ing): enjoy shopping."
+          },
+          {
+            "id": "m4_mcq_01_q4",
+            "question": "She _____ just arrived at the hotel.",
+            "options": ["is", "has", "have", "did"],
+            "answer": 1,
+            "explanation": "Present perfect: has + just + past participle: She has just arrived."
+          },
+          {
+            "id": "m4_mcq_01_q5",
+            "question": "Which warning is correctly formed?",
+            "options": [
+              "Mind to the step!",
+              "Look out the gap!",
+              "Mind the gap!",
+              "Look out of the gap!"
+            ],
+            "answer": 2,
+            "explanation": "'Mind + noun phrase' is the correct warning structure: Mind the gap!"
+          },
+          {
+            "id": "m4_mcq_01_q6",
+            "question": "Which sentence uses the present perfect INCORRECTLY?",
+            "options": [
+              "She has never travelled by plane.",
+              "He has already booked his ticket.",
+              "I have visited Rome last year.",
+              "They have recently returned from Tunisia."
+            ],
+            "answer": 2,
+            "explanation": "'Last year' is a finished past time — you must use simple past: I visited Rome last year."
+          },
+          {
+            "id": "m4_mcq_01_q7",
+            "question": "_____ is my favourite form of exercise.",
+            "options": ["Swim", "To swim", "Swimming", "Swam"],
+            "answer": 2,
+            "explanation": "The gerund (verb + -ing) is used as the subject of a sentence: Swimming is my favourite form of exercise."
+          },
+          {
+            "id": "m4_mcq_01_q8",
+            "question": "Could you _____ me your boarding pass, please?",
+            "options": ["showing", "to show", "show", "showed"],
+            "answer": 2,
+            "explanation": "'Could you + base verb' is the correct polite request structure: Could you show me...?"
+          },
+          {
+            "id": "m4_mcq_01_q9",
+            "question": "If you _____ a secure website, your data _____ safe.",
+            "options": [
+              "use / will be",
+              "will use / is",
+              "used / would be",
+              "use / is"
+            ],
+            "answer": 0,
+            "explanation": "First conditional: If + simple present → will + infinitive: If you use... your data will be safe."
+          },
+          {
+            "id": "m4_mcq_01_q10",
+            "question": "She finished _____ the report and sent it to her manager.",
+            "options": ["write", "to write", "writing", "written"],
+            "answer": 2,
+            "explanation": "'Finish' is followed by a gerund (verb + -ing): finished writing."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "m4_voc_01",
+        "title": "Vocabulary in Context — Services",
+        "instruction": "Choose the word that best fits each sentence.",
+        "questions": [
+          {
+            "id": "m4_voc_01_q1",
+            "question": "Always check that the website is _____ before entering your credit card details.",
+            "options": ["convenient", "frequent", "secure", "available"],
+            "answer": 2,
+            "explanation": "A 'secure' website protects your personal data from theft."
+          },
+          {
+            "id": "m4_voc_01_q2",
+            "question": "All passengers must pass through _____ before entering the country.",
+            "options": ["aisle", "customs", "boarding pass", "reception desk"],
+            "answer": 1,
+            "explanation": "'Customs' is the official border control where arrivals are checked."
+          },
+          {
+            "id": "m4_voc_01_q3",
+            "question": "Taking the underground is very _____ — it runs every few minutes.",
+            "options": ["insecure", "dangerous", "convenient", "delayed"],
+            "answer": 2,
+            "explanation": "'Convenient' means easy and practical to use — an underground train that runs frequently is very convenient."
+          },
+          {
+            "id": "m4_voc_01_q4",
+            "question": "Please leave your room key at the _____ when you check out.",
+            "options": ["aisle", "customs", "double-decker", "reception desk"],
+            "answer": 3,
+            "explanation": "The 'reception desk' is the front desk in a hotel where guests check in and out."
+          },
+          {
+            "id": "m4_voc_01_q5",
+            "question": "The tourist made an _____ at the Travel Enquiry Office about bus timetables.",
+            "options": ["enquiry", "order", "exchange", "booking"],
+            "answer": 0,
+            "explanation": "An 'enquiry' is a request for information — you make an enquiry when you want to know something."
+          },
+          {
+            "id": "m4_voc_01_q6",
+            "question": "The red _____ bus is one of the most famous symbols of London.",
+            "options": ["underground", "convenient", "double-decker", "frequent"],
+            "answer": 2,
+            "explanation": "A 'double-decker' bus has two floors and is strongly associated with London."
+          },
+          {
+            "id": "m4_voc_01_q7",
+            "question": "I am really _____ my holiday in Tunisia — I can't wait to go!",
+            "options": ["looking forward to", "looking out for", "looking after", "looking into"],
+            "answer": 0,
+            "explanation": "'Looking forward to' means to feel excited and pleased about a future event."
+          },
+          {
+            "id": "m4_voc_01_q8",
+            "question": "She preferred the _____ seat so she could stand up without disturbing anyone.",
+            "options": ["window", "aisle", "front", "upper"],
+            "answer": 1,
+            "explanation": "An 'aisle' seat is next to the walkway between rows of seats, making it easy to get up."
+          },
+          {
+            "id": "m4_voc_01_q9",
+            "question": "Please show your _____ to the flight attendant before boarding.",
+            "options": ["customs", "enquiry", "boarding pass", "receipt"],
+            "answer": 2,
+            "explanation": "A 'boarding pass' is the document shown at the gate to board the aircraft."
+          },
+          {
+            "id": "m4_voc_01_q10",
+            "question": "Be careful when shopping online — _____ may steal your password.",
+            "options": ["customs", "hackers", "receptionists", "enquiries"],
+            "answer": 1,
+            "explanation": "'Hackers' are cybercriminals who break into websites to steal personal information."
+          }
+        ]
+      }
+    ],
+    "synonyms": [
+      {
+        "id": "m4_syn_01",
+        "title": "Synonyms — Services",
+        "instruction": "Choose the word closest in meaning.",
+        "questions": [
+          {
+            "id": "m4_syn_01_q1",
+            "question": "Choose the synonym of 'convenient'.",
+            "options": ["difficult", "handy", "insecure", "unavailable"],
+            "answer": 1,
+            "explanation": "'Handy' is a synonym of 'convenient' — both mean easy and practical."
+          },
+          {
+            "id": "m4_syn_01_q2",
+            "question": "Choose the synonym of 'enquiry'.",
+            "options": ["answer", "response", "query", "command"],
+            "answer": 2,
+            "explanation": "'Query' is a synonym of 'enquiry' — both mean a question or request for information."
+          },
+          {
+            "id": "m4_syn_01_q3",
+            "question": "Choose the synonym of 'secure'.",
+            "options": ["vulnerable", "unsafe", "protected", "risky"],
+            "answer": 2,
+            "explanation": "'Protected' is a synonym of 'secure' — both mean safe from harm or danger."
+          },
+          {
+            "id": "m4_syn_01_q4",
+            "question": "Choose the synonym of 'hackers'.",
+            "options": ["passengers", "cybercriminals", "attendants", "tourists"],
+            "answer": 1,
+            "explanation": "'Cybercriminals' is a synonym of 'hackers' — both refer to people who illegally access computer systems."
+          },
+          {
+            "id": "m4_syn_01_q5",
+            "question": "Choose the synonym of 'aisle'.",
+            "options": ["seat", "window", "passage", "gate"],
+            "answer": 2,
+            "explanation": "'Passage' is a synonym of 'aisle' — both describe a walkway between rows of seats."
+          },
+          {
+            "id": "m4_syn_01_q6",
+            "question": "Choose the synonym of 'to look forward to'.",
+            "options": ["to dread", "to anticipate", "to regret", "to ignore"],
+            "answer": 1,
+            "explanation": "'To anticipate' is a synonym of 'to look forward to' — both mean to eagerly await a future event."
+          },
+          {
+            "id": "m4_syn_01_q7",
+            "question": "Choose the synonym of 'double-decker'.",
+            "options": ["underground", "two-storey bus", "single bus", "cable car"],
+            "answer": 1,
+            "explanation": "A 'two-storey bus' describes the same vehicle as a 'double-decker' — a bus with two floors."
+          },
+          {
+            "id": "m4_syn_01_q8",
+            "question": "Choose the synonym of 'customs'.",
+            "options": ["reception desk", "boarding gate", "border control", "luggage belt"],
+            "answer": 2,
+            "explanation": "'Border control' is a synonym of 'customs' — both refer to the official check when entering a country."
+          },
+          {
+            "id": "m4_syn_01_q9",
+            "question": "Choose the synonym of 'boarding pass'.",
+            "options": ["passport", "flight ticket", "travel pass", "visa"],
+            "answer": 1,
+            "explanation": "'Flight ticket' or 'pass' is closest in meaning to 'boarding pass' — the document that allows you to board."
+          },
+          {
+            "id": "m4_syn_01_q10",
+            "question": "Choose the synonym of 'reception desk'.",
+            "options": ["check-in desk", "departure gate", "customs hall", "luggage drop"],
+            "answer": 0,
+            "explanation": "'Check-in desk' or 'front desk' is a synonym of 'reception desk' — both are where guests are greeted."
+          }
+        ]
+      }
+    ],
+    "antonyms": [
+      {
+        "id": "m4_ant_01",
+        "title": "Antonyms — Services",
+        "instruction": "Choose the word opposite in meaning.",
+        "questions": [
+          {
+            "id": "m4_ant_01_q1",
+            "question": "Choose the antonym of 'secure'.",
+            "options": ["safe", "protected", "reliable", "vulnerable"],
+            "answer": 3,
+            "explanation": "'Vulnerable' is the antonym of 'secure' — vulnerable means exposed to danger, while secure means protected."
+          },
+          {
+            "id": "m4_ant_01_q2",
+            "question": "Choose the antonym of 'convenient'.",
+            "options": ["practical", "easy", "inconvenient", "available"],
+            "answer": 2,
+            "explanation": "'Inconvenient' is the direct antonym of 'convenient'."
+          },
+          {
+            "id": "m4_ant_01_q3",
+            "question": "Choose the antonym of 'to look forward to'.",
+            "options": ["to anticipate", "to await", "to dread", "to expect"],
+            "answer": 2,
+            "explanation": "'To dread' means to fear something — the opposite of 'to look forward to' which means to anticipate something with pleasure."
+          },
+          {
+            "id": "m4_ant_01_q4",
+            "question": "Choose the antonym of 'frequent'.",
+            "options": ["regular", "convenient", "rare", "available"],
+            "answer": 2,
+            "explanation": "'Rare' is the antonym of 'frequent' — frequent means happening often, rare means happening seldom."
+          },
+          {
+            "id": "m4_ant_01_q5",
+            "question": "Choose the antonym of 'available'.",
+            "options": ["handy", "convenient", "unavailable", "frequent"],
+            "answer": 2,
+            "explanation": "'Unavailable' is the direct antonym of 'available' — not obtainable or accessible."
+          },
+          {
+            "id": "m4_ant_01_q6",
+            "question": "Choose the antonym of 'huge'.",
+            "options": ["enormous", "vast", "tiny", "wide"],
+            "answer": 2,
+            "explanation": "'Tiny' is the antonym of 'huge' — huge means very large, tiny means very small."
+          },
+          {
+            "id": "m4_ant_01_q7",
+            "question": "Choose the antonym of 'to order' (goods).",
+            "options": ["to buy", "to cancel", "to exchange", "to receive"],
+            "answer": 1,
+            "explanation": "'To cancel' is an antonym of 'to order' in this context — ordering starts a purchase, cancelling ends it."
+          },
+          {
+            "id": "m4_ant_01_q8",
+            "question": "Choose the antonym of 'progress'.",
+            "options": ["achievement", "advance", "decline", "growth"],
+            "answer": 2,
+            "explanation": "'Decline' is the antonym of 'progress' — progress means moving forward or improving, decline means going backward."
+          },
+          {
+            "id": "m4_ant_01_q9",
+            "question": "Choose the antonym of 'to achieve'.",
+            "options": ["to succeed", "to accomplish", "to fail", "to complete"],
+            "answer": 2,
+            "explanation": "'To fail' is the antonym of 'to achieve' — to achieve means to successfully reach a goal, to fail means not to reach it."
+          },
+          {
+            "id": "m4_ant_01_q10",
+            "question": "Choose the antonym of 'comfort'.",
+            "options": ["ease", "luxury", "discomfort", "pleasure"],
+            "answer": 2,
+            "explanation": "'Discomfort' is the antonym of 'comfort' — comfort means a feeling of ease, discomfort means unease or hardship."
+          }
+        ]
+      }
+    ],
+    "errorCorrection": [
+      {
+        "id": "m4_err_01",
+        "title": "Error Correction — Services Grammar",
+        "instruction": "Each sentence contains ONE error. Find and correct it.",
+        "questions": [
+          {
+            "id": "m4_err_01_q1",
+            "sentence": "Would you mind to open the window?",
+            "correction": "Would you mind opening the window?",
+            "explanation": "'Would you mind' is followed by a gerund (verb + -ing), not 'to + infinitive': Would you mind opening?"
+          },
+          {
+            "id": "m4_err_01_q2",
+            "sentence": "If she will study hard, she will pass.",
+            "correction": "If she studies hard, she will pass.",
+            "explanation": "In a first conditional, the if clause uses simple present — not will: If she studies hard..."
+          },
+          {
+            "id": "m4_err_01_q3",
+            "sentence": "She has visited Paris last year.",
+            "correction": "She visited Paris last year.",
+            "explanation": "'Last year' is a finished time — use simple past, not present perfect: She visited Paris last year."
+          },
+          {
+            "id": "m4_err_01_q4",
+            "sentence": "I enjoy to travel by plane.",
+            "correction": "I enjoy travelling by plane.",
+            "explanation": "'Enjoy' is followed by a gerund, not an infinitive: enjoy travelling."
+          },
+          {
+            "id": "m4_err_01_q5",
+            "sentence": "Could you to show me your boarding pass?",
+            "correction": "Could you show me your boarding pass?",
+            "explanation": "'Could you' is followed directly by the base verb — no 'to': Could you show..."
+          },
+          {
+            "id": "m4_err_01_q6",
+            "sentence": "Look out of the wet floor!",
+            "correction": "Look out! The floor is wet.",
+            "explanation": "'Look out' is used as a standalone warning. It is not followed by 'of' with a noun — the danger is stated separately."
+          },
+          {
+            "id": "m4_err_01_q7",
+            "sentence": "He have already booked his hotel room.",
+            "correction": "He has already booked his hotel room.",
+            "explanation": "With a third-person singular subject (he/she/it) the present perfect uses 'has', not 'have': He has already booked."
+          },
+          {
+            "id": "m4_err_01_q8",
+            "sentence": "If you will use a secure website, your data will be safe.",
+            "correction": "If you use a secure website, your data will be safe.",
+            "explanation": "In a first conditional, the if clause must use simple present, not will: If you use..."
+          },
+          {
+            "id": "m4_err_01_q9",
+            "sentence": "Swimming in the sea are very relaxing.",
+            "correction": "Swimming in the sea is very relaxing.",
+            "explanation": "A gerund used as a subject takes a singular verb: Swimming... is (not are)."
+          },
+          {
+            "id": "m4_err_01_q10",
+            "sentence": "I have met him in 2019.",
+            "correction": "I met him in 2019.",
+            "explanation": "'In 2019' is a specific finished past time — use simple past: I met him in 2019."
+          }
+        ]
+      }
+    ],
+    "mixedReview": [
+      {
+        "id": "m4_mix_01",
+        "title": "Mixed Review — Module 4",
+        "instruction": "Answer these mixed questions covering Module 4.",
+        "questions": [
+          {
+            "id": "m4_mix_01_q1",
+            "question": "Which document must a passenger show to board a plane?",
+            "options": ["passport", "boarding pass", "customs form", "visa"],
+            "answer": 1,
+            "explanation": "A 'boarding pass' is the specific document shown at the gate to board the aircraft."
+          },
+          {
+            "id": "m4_mix_01_q2",
+            "question": "Complete: 'If you _____ (take) the underground, you _____ (arrive) faster.'",
+            "options": [
+              "took / arrived",
+              "take / will arrive",
+              "will take / arrive",
+              "take / would arrive"
+            ],
+            "answer": 1,
+            "explanation": "First conditional: If + present simple → will + infinitive: If you take... you will arrive."
+          },
+          {
+            "id": "m4_mix_01_q3",
+            "question": "Which sentence uses the present perfect correctly?",
+            "options": [
+              "I have visited Rome last year.",
+              "She has never been to Tunisia.",
+              "He has arrived yesterday.",
+              "We have met in 2020."
+            ],
+            "answer": 1,
+            "explanation": "'She has never been to Tunisia' uses present perfect correctly for life experience. The others include specific past time words that require simple past."
+          },
+          {
+            "id": "m4_mix_01_q4",
+            "question": "What warning should you give if someone is about to step on a wet floor?",
+            "options": [
+              "Would you mind the floor?",
+              "Look out! The floor is wet.",
+              "Could you avoid the floor?",
+              "Mind to step on the floor."
+            ],
+            "answer": 1,
+            "explanation": "'Look out!' is the correct urgent warning. 'Mind' takes a noun phrase: Mind the wet floor!"
+          },
+          {
+            "id": "m4_mix_01_q5",
+            "question": "Which sentence contains a correctly formed gerund?",
+            "options": [
+              "To swim is good exercise.",
+              "She finish to pack her bags.",
+              "Before to leave, check your passport.",
+              "Travelling by train is very relaxing."
+            ],
+            "answer": 3,
+            "explanation": "'Travelling by train is very relaxing' correctly uses a gerund as the subject of the sentence."
+          },
+          {
+            "id": "m4_mix_01_q6",
+            "question": "A tourist at a hotel needs information about local transport. Where should they go?",
+            "options": ["The aisle", "The customs hall", "The reception desk", "The boarding gate"],
+            "answer": 2,
+            "explanation": "The 'reception desk' is where hotel staff assist guests with information and requests."
+          },
+          {
+            "id": "m4_mix_01_q7",
+            "question": "Which adverb is used with the present perfect to mean 'a very short time ago'?",
+            "options": ["never", "already", "just", "lately"],
+            "answer": 2,
+            "explanation": "'Just' is used with the present perfect to mean something happened a very short time ago: She has just arrived."
+          },
+          {
+            "id": "m4_mix_01_q8",
+            "question": "Online shopping can be risky because _____ may break into websites and steal your data.",
+            "options": ["passengers", "hackers", "receptionists", "flight attendants"],
+            "answer": 1,
+            "explanation": "'Hackers' are cybercriminals who break into websites to steal personal information."
+          },
+          {
+            "id": "m4_mix_01_q9",
+            "question": "Which sentence is a correct polite request?",
+            "options": [
+              "Could you to fasten your seatbelt?",
+              "Would you mind fasten your seatbelt?",
+              "Could you fasten your seatbelt, please?",
+              "Would you to fasten your seatbelt?"
+            ],
+            "answer": 2,
+            "explanation": "'Could you + base verb' is correct: Could you fasten your seatbelt? (no 'to', no '-ing')."
+          },
+          {
+            "id": "m4_mix_01_q10",
+            "question": "What type of bus is a well-known symbol of London?",
+            "options": ["underground", "trolleybus", "double-decker", "minibus"],
+            "answer": 2,
+            "explanation": "The red 'double-decker' bus — a two-floored bus — is an iconic symbol of London."
+          }
+        ]
+      }
+    ]
+  }
+}

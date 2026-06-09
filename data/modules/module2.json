@@ -1,0 +1,538 @@
+{
+  "id": "module2",
+  "title": "Module 2 — Education",
+  "description": "Explore school life, academic challenges, changing schools, bullying, and future study plans through stories of Ken, Nancy, Kelly, and Louise.",
+  "learningObjectives": [
+    "Use possessive pronouns correctly (mine, his, hers, yours, theirs, ours)",
+    "Distinguish between going to and present progressive for future plans",
+    "Use reflexive pronouns (myself, yourself, himself, herself, themselves, ourselves)",
+    "Form Simple Past tense for regular and irregular verbs",
+    "Use modal verbs must/have to for present obligation and had to for past obligation",
+    "Express future intentions using will, intend to, and thinking of"
+  ],
+  "vocabulary": [
+    { "word": "to erase", "partOfSpeech": "verb", "definition": "To rub out or remove writing.", "example": "Ken tried to erase his bad mark from the test paper.", "synonyms": ["to rub out", "to delete", "to remove"], "antonyms": ["to write", "to record"] },
+    { "word": "to pretend", "partOfSpeech": "verb", "definition": "To act as if something is true when it is not.", "example": "He pretended to be sick to avoid school.", "synonyms": ["to fake", "to act", "to feign"], "antonyms": ["to be honest", "to be genuine"] },
+    { "word": "to taunt", "partOfSpeech": "verb", "definition": "To say unkind things to upset someone.", "example": "Kelly was taunted about her southern accent.", "synonyms": ["to mock", "to tease", "to bully"], "antonyms": ["to praise", "to encourage"] },
+    { "word": "accent", "partOfSpeech": "noun", "definition": "The way a person pronounces words, influenced by their region.", "example": "Nancy was afraid of being teased because of her accent.", "synonyms": ["dialect", "pronunciation"], "antonyms": [] },
+    { "word": "to participate", "partOfSpeech": "verb", "definition": "To take part in an activity.", "example": "She was too shy to participate in class discussions.", "synonyms": ["to take part", "to join in", "to engage"], "antonyms": ["to withdraw", "to abstain"] },
+    { "word": "sensitive", "partOfSpeech": "adjective", "definition": "Easily hurt by the words or actions of others.", "example": "Kelly was very sensitive about remarks on her accent.", "synonyms": ["emotional", "touchy", "easily hurt"], "antonyms": ["thick-skinned", "indifferent"] },
+    { "word": "expenses", "partOfSpeech": "noun", "definition": "The money needed to pay for something.", "example": "Louise worried about the expenses of studying abroad.", "synonyms": ["costs", "fees", "charges"], "antonyms": ["income", "earnings"] },
+    { "word": "to intend", "partOfSpeech": "verb", "definition": "To plan or mean to do something.", "example": "She intends to study engineering in Germany.", "synonyms": ["to plan", "to aim", "to mean"], "antonyms": ["to abandon", "to give up"] },
+    { "word": "used to", "partOfSpeech": "phrase", "definition": "Describes a past habit or state that no longer exists.", "example": "She used to attend a small school before she moved.", "synonyms": ["formerly", "in the past"], "antonyms": [] },
+    { "word": "proud", "partOfSpeech": "adjective", "definition": "Feeling pleased and satisfied about an achievement.", "example": "His parents were proud when he passed all his exams.", "synonyms": ["pleased", "satisfied", "happy"], "antonyms": ["ashamed", "disappointed"] }
+  ],
+  "grammar": [
+    {
+      "title": "Possessive Pronouns",
+      "explanation": "Possessive pronouns replace a noun already mentioned and show ownership. They stand alone without a noun after them.",
+      "rules": ["my → mine", "his → his", "her → hers", "your → yours", "their → theirs", "our → ours"],
+      "examples": ["This pen is mine.", "Is this book yours or hers?", "The highest mark is his."]
+    },
+    {
+      "title": "Going to vs Present Progressive for Future",
+      "explanation": "Both forms can express future. Going to is used for plans and intentions; present progressive is used for fixed arrangements.",
+      "rules": ["going to + verb (base) → planned intentions: She is going to study abroad.", "Present progressive → fixed arrangements: She is leaving tomorrow at 8."],
+      "examples": ["We are going to visit Germany next year.", "They are meeting the teacher at noon."]
+    },
+    {
+      "title": "Reflexive Pronouns",
+      "explanation": "Reflexive pronouns refer back to the subject of the sentence.",
+      "rules": ["myself, yourself, himself, herself, itself, ourselves, yourselves, themselves", "Used when subject and object are the same person", "Used for emphasis: He did it himself."],
+      "examples": ["She hurt herself during the game.", "They organised the event themselves."]
+    },
+    {
+      "title": "Simple Past Tense",
+      "explanation": "The simple past describes completed actions in the past.",
+      "rules": ["Regular verbs: add -ed → worked, played", "Irregular verbs: go → went, have → had, write → wrote", "Negative: did not + base form", "Question: Did + subject + base form?"],
+      "examples": ["Nancy moved to a new school last year.", "She did not know anyone.", "Did she feel nervous?"]
+    },
+    {
+      "title": "Must / Have to / Had to",
+      "explanation": "These modal verbs express obligation.",
+      "rules": ["must / have to → present obligation", "had to → past obligation", "will have to → future obligation"],
+      "examples": ["You must wear your uniform.", "He had to repeat the year.", "She will have to work hard."]
+    },
+    {
+      "title": "Expressing Future Intentions",
+      "explanation": "Several structures express future plans and intentions.",
+      "rules": ["will + verb → decisions made at the moment of speaking", "intend to + verb → planned intention", "thinking of + -ing → considering an action"],
+      "examples": ["I will study every evening.", "Louise intends to study in Germany.", "She is thinking of renting a flat."]
+    }
+  ],
+  "exercises": {
+    "reading": [
+      {
+        "id": "m2_read_01",
+        "title": "Ken's Bad Mark",
+        "passage": "Ken was sitting at his desk staring at his test paper. He had received a very bad mark — only twelve out of twenty. He looked at his classmate's paper next to him and saw that his friend had scored nineteen. Ken felt a wave of panic. His parents had always been proud of his results and this mark would be a huge disappointment.\n\nFor a moment, Ken thought about swapping the papers so that his name would be on the higher grade. But when he noticed his teacher looking at him, he stopped. His teacher, Mr Smith, was known for being very observant. Ken felt ashamed for even thinking about cheating.\n\nAt home that evening, Ken told his mother about his bad result. Instead of getting angry, she sat beside him and said, 'I'm not angry, Ken. What matters is that you try harder next time.' Ken promised himself that he would work harder, and he was determined never to pretend to be someone he was not.",
+        "questions": [
+          { "id": "m2_read_01_q1", "question": "What mark did Ken get on his test?", "options": ["Twelve out of twenty", "Nineteen out of twenty", "Ten out of twenty", "Fifteen out of twenty"], "answer": 0, "explanation": "The passage states Ken received 'only twelve out of twenty'." },
+          { "id": "m2_read_01_q2", "question": "What did Ken consider doing with the test papers?", "options": ["Tearing them up", "Swapping them with his friend's", "Hiding them from the teacher", "Giving them to the teacher"], "answer": 1, "explanation": "Ken 'thought about swapping the papers so that his name would be on the higher grade'." },
+          { "id": "m2_read_01_q3", "question": "Why did Ken stop his plan?", "options": ["He felt it was wrong", "He noticed his teacher looking at him", "His friend caught him", "The papers were collected"], "answer": 1, "explanation": "Ken stopped 'when he noticed his teacher looking at him'." },
+          { "id": "m2_read_01_q4", "question": "How did Ken's mother react to his bad mark?", "options": ["She punished him", "She cried", "She was calm and encouraging", "She called his teacher"], "answer": 2, "explanation": "His mother said 'What matters is that you try harder next time' — calm and encouraging." },
+          { "id": "m2_read_01_q5", "question": "What did Ken promise himself at the end?", "options": ["To cheat smarter next time", "To change schools", "To work harder and be honest", "To forget about the test"], "answer": 2, "explanation": "Ken 'promised himself that he would work harder' and never pretend to be someone he was not." }
+        ]
+      },
+      {
+        "id": "m2_read_02",
+        "title": "Kelly and the New School",
+        "passage": "Kelly had moved from the south of the country to a city in the north. Everything felt strange: the weather, the buildings, and most of all, the people. On her first day at her new school, some students noticed her southern accent and began to laugh.\n\n'Listen to the way she talks!' one boy said loudly. Kelly felt her cheeks go red. She was very sensitive about her accent because back home everyone had spoken the same way.\n\nHer new teacher, Miss Thomas, heard the boy and immediately told the class that mocking someone's accent was unkind and unacceptable. She explained that people from different parts of the country had different accents and that this was something to be celebrated, not ridiculed.\n\nOver time, Kelly began to make friends. She realised that most of her classmates had not meant to be cruel — they had simply never heard a southern accent before. By the end of the term, Kelly had not only adapted to her new school but had also become one of its most popular students.",
+        "questions": [
+          { "id": "m2_read_02_q1", "question": "Why did students laugh at Kelly on her first day?", "options": ["Because of her clothes", "Because of her accent", "Because she was late", "Because she got a bad mark"], "answer": 1, "explanation": "Students 'noticed her southern accent and began to laugh'." },
+          { "id": "m2_read_02_q2", "question": "How did Kelly feel when students mocked her?", "options": ["She laughed along with them", "She felt embarrassed and hurt", "She ignored them completely", "She cried loudly"], "answer": 1, "explanation": "'Kelly felt her cheeks go red' — she was embarrassed and sensitive." },
+          { "id": "m2_read_02_q3", "question": "What did Miss Thomas say about different accents?", "options": ["They should be corrected", "They are a sign of poor education", "They should be celebrated, not ridiculed", "They make communication difficult"], "answer": 2, "explanation": "Miss Thomas said accents 'were something to be celebrated, not ridiculed'." },
+          { "id": "m2_read_02_q4", "question": "By the end of the term, what had Kelly become?", "options": ["A school bully", "A top academic student", "One of the most popular students", "A student who still felt lonely"], "answer": 2, "explanation": "Kelly 'had become one of its most popular students'." },
+          { "id": "m2_read_02_q5", "question": "Why had most classmates laughed at first?", "options": ["They were cruel by nature", "They had never heard a southern accent before", "They were jealous of Kelly", "The teacher told them to"], "answer": 1, "explanation": "Most classmates 'had simply never heard a southern accent before'." }
+        ]
+      }
+    ],
+    "fillBlanks": [
+      {
+        "id": "m2_fb_01",
+        "title": "Education — Fill in the Blanks",
+        "instruction": "Complete each paragraph using the correct words from the word bank provided.",
+        "paragraphs": [
+          {
+            "id": "m2_fb_p1",
+            "title": "Ken's Difficult Morning",
+            "text": "Ken sat at his desk and stared at his test paper. He had received a very bad {1} and felt deeply {2}. He had worked hard all week, but the exam had been more difficult than he {3}. For a moment, he thought about trying to {4} that everything was fine, but he knew his parents would eventually find out. He decided he would not {5} the result from his mother. Instead, he would be honest and tell her the truth. His teacher noticed his worried expression and walked over to his desk. She reminded him that one poor result did not {6} his entire future. Ken nodded and promised {7} that he would study harder. He {8} to ask his teacher for extra help after school. The lesson that day was about the importance of facing {9} honestly rather than hiding from them. By the time school ended, Ken felt a little more {10} about his situation.",
+            "wordBank": ["intend", "challenges", "ashamed", "pretend", "hide", "define", "himself", "expected", "mark", "confident"],
+            "blanks": {
+              "1": { "answer": "mark", "explanation": "A 'mark' is the score or grade received on a test or exam." },
+              "2": { "answer": "ashamed", "explanation": "'Ashamed' means feeling guilty or embarrassed about something." },
+              "3": { "answer": "expected", "explanation": "'Expected' is the simple past of 'expect' — what he thought would happen." },
+              "4": { "answer": "pretend", "explanation": "To 'pretend' means to act as if something is true when it is not." },
+              "5": { "answer": "hide", "explanation": "To 'hide' means to keep something secret or out of sight." },
+              "6": { "answer": "define", "explanation": "To 'define' here means to determine or shape completely." },
+              "7": { "answer": "himself", "explanation": "'Himself' is the reflexive pronoun for 'he', used when subject and object are the same." },
+              "8": { "answer": "intend", "explanation": "To 'intend' means to plan or mean to do something." },
+              "9": { "answer": "challenges", "explanation": "'Challenges' are difficulties or problems that require effort to overcome." },
+              "10": { "answer": "confident", "explanation": "'Confident' means feeling sure and positive about something." }
+            }
+          },
+          {
+            "id": "m2_fb_p2",
+            "title": "Nancy Moves to a New School",
+            "text": "Nancy {1} to attend a small school in her village where everyone knew her name. When her family moved to the city, she had to change schools and everything felt {2}. On her first day, she was too nervous to {3} in any class discussions. She was afraid the other students would {4} her about the way she spoke. Her {5} was different from theirs, and she worried they would find it strange. Nancy felt very {6} about how others saw her. Her new teacher, Mrs Green, was kind and immediately made Nancy feel {7}. Mrs Green told the class that every student {8} bring something unique to the group. Nancy slowly began to make friends and realised that her fears had been {9}. By the end of her first week, she was no longer afraid to {10} her hand and answer questions in class.",
+            "wordBank": ["taunt", "exaggerated", "welcome", "raise", "participate", "accent", "used", "unfamiliar", "sensitive", "could"],
+            "blanks": {
+              "1": { "answer": "used", "explanation": "'Used to' describes a past habit or state that no longer exists." },
+              "2": { "answer": "unfamiliar", "explanation": "'Unfamiliar' means not known or recognised; strange." },
+              "3": { "answer": "participate", "explanation": "To 'participate' means to take part in an activity." },
+              "4": { "answer": "taunt", "explanation": "To 'taunt' means to say unkind things to upset someone." },
+              "5": { "answer": "accent", "explanation": "An 'accent' is the way a person pronounces words based on their regional background." },
+              "6": { "answer": "sensitive", "explanation": "'Sensitive' means easily hurt by the words or actions of others." },
+              "7": { "answer": "welcome", "explanation": "To feel 'welcome' means to feel accepted and wanted." },
+              "8": { "answer": "could", "explanation": "'Could' here expresses ability or potential — each student is able to contribute." },
+              "9": { "answer": "exaggerated", "explanation": "'Exaggerated' means made to seem larger or worse than they really were." },
+              "10": { "answer": "raise", "explanation": "To 'raise' your hand means to lift it to signal you want to speak." }
+            }
+          },
+          {
+            "id": "m2_fb_p3",
+            "title": "Kelly and the Cruel Remarks",
+            "text": "Kelly had moved from the south and was very {1} about her accent. On her second day at the new school, a group of students began to {2} her during lunch. They copied the way she spoke and laughed loudly. Kelly felt her cheeks go red and she wanted to leave the {3} immediately. She was deeply hurt because she had never been treated that way before. She told {4} to stay calm and not to cry in front of everyone. After lunch, she went to speak to her class teacher, Mr Davis. He listened carefully and said that such behaviour was {5} and would not be tolerated. The following day, Mr Davis spoke to the whole class about the importance of {6} others with kindness. He explained that mocking someone's accent was a form of {7}. Kelly was {8} that her teacher had taken the matter seriously. Over the following weeks, the taunting {9} and Kelly began to feel more comfortable. She was no longer afraid to speak up and {10} herself freely.",
+            "wordBank": ["sensitive", "taunt", "unacceptable", "grateful", "express", "stopped", "treating", "bullying", "cafeteria", "herself"],
+            "blanks": {
+              "1": { "answer": "sensitive", "explanation": "'Sensitive' means easily hurt by the words or actions of others." },
+              "2": { "answer": "taunt", "explanation": "To 'taunt' means to say unkind things or mock someone to upset them." },
+              "3": { "answer": "cafeteria", "explanation": "The 'cafeteria' is the school dining area where students eat lunch." },
+              "4": { "answer": "herself", "explanation": "'Herself' is the reflexive pronoun for 'she', used when subject and object are the same." },
+              "5": { "answer": "unacceptable", "explanation": "'Unacceptable' means not acceptable or tolerable." },
+              "6": { "answer": "treating", "explanation": "To 'treat' someone with kindness means to behave towards them in a kind way." },
+              "7": { "answer": "bullying", "explanation": "'Bullying' is repeated unkind or aggressive behaviour intended to hurt someone." },
+              "8": { "answer": "grateful", "explanation": "'Grateful' means feeling thankful for something someone has done." },
+              "9": { "answer": "stopped", "explanation": "'Stopped' is the simple past of 'stop' — the taunting came to an end." },
+              "10": { "answer": "express", "explanation": "To 'express' yourself means to communicate your thoughts and feelings openly." }
+            }
+          },
+          {
+            "id": "m2_fb_p4",
+            "title": "Louise's Dream of Studying Abroad",
+            "text": "Louise had always dreamed of studying {1} after finishing school. She {2} to study engineering at a university in Germany and had been researching her options for over a year. She knew the {3} of living abroad would be significant — rent, food, and tuition fees all had to be considered. Her parents were very {4} of her ambition, even though they worried about the financial side. Louise decided she would apply for a {5} to help cover the costs. She spent several evenings writing her application and explaining why she {6} to pursue engineering. Her school counsellor helped her review the letter and was impressed by her {7}. Louise submitted her application and then had to wait for a {8}. She told {9} that whatever the outcome, she had done her best. A few weeks later, she received a letter confirming that she had been awarded the scholarship. Her family celebrated together, and Louise felt incredibly {10} of what she had achieved.",
+            "wordBank": ["intended", "proud", "abroad", "scholarship", "response", "herself", "determination", "intended", "expenses", "supportive"],
+            "blanks": {
+              "1": { "answer": "abroad", "explanation": "'Abroad' means in or to a foreign country." },
+              "2": { "answer": "intended", "explanation": "'Intended' is the simple past of 'intend' — she had a firm plan to study engineering." },
+              "3": { "answer": "expenses", "explanation": "'Expenses' are the costs involved in doing something." },
+              "4": { "answer": "supportive", "explanation": "'Supportive' means giving help and encouragement." },
+              "5": { "answer": "scholarship", "explanation": "A 'scholarship' is a financial award given to help a student pay for education." },
+              "6": { "answer": "intended", "explanation": "'Intended' here explains her plan — she meant to pursue engineering." },
+              "7": { "answer": "determination", "explanation": "'Determination' means firm commitment and resolve to achieve a goal." },
+              "8": { "answer": "response", "explanation": "A 'response' is an answer or reply, here from the scholarship committee." },
+              "9": { "answer": "herself", "explanation": "'Herself' is the reflexive pronoun for 'she', used for emphasis or when subject equals object." },
+              "10": { "answer": "proud", "explanation": "'Proud' means feeling pleased and satisfied about an achievement." }
+            }
+          },
+          {
+            "id": "m2_fb_p5",
+            "title": "Classroom Rules and Obligations",
+            "text": "At Ken and Nancy's school, students {1} follow a strict set of rules every day. They {2} to arrive before eight o'clock, otherwise they would receive a warning from the head teacher. In class, students {3} raise their hand before speaking and listen quietly when the teacher was explaining. In the past, the rules had been even stricter — students {4} to stand up whenever a teacher entered the room. Ken remembered that he {5} to wear a tie every single day, which he found uncomfortable. Nancy recalled that they {6} not use their phones at all during school hours. The current rules were slightly more relaxed, but students still {7} to complete all their homework on time. Missing a deadline meant they would {8} to stay after school. The teachers believed that clear expectations helped students {9} themselves and develop good habits. Both Ken and Nancy agreed that the structure had helped {10} them become more disciplined and responsible.",
+            "wordBank": ["had", "had to", "have to", "used", "had to", "were not allowed", "had", "manage", "had to", "must"],
+            "blanks": {
+              "1": { "answer": "had to", "explanation": "'Had to' expresses past obligation — the past form of 'have to'." },
+              "2": { "answer": "had to", "explanation": "'Had to' describes a past rule or requirement." },
+              "3": { "answer": "had to", "explanation": "'Had to' indicates an obligation that was enforced in the past." },
+              "4": { "answer": "used", "explanation": "'Used to' describes a past habit or custom that no longer exists." },
+              "5": { "answer": "had to", "explanation": "'Had to' expresses a past obligation — wearing a tie was required." },
+              "6": { "answer": "were not allowed", "explanation": "'Were not allowed' expresses a past prohibition — phones were forbidden." },
+              "7": { "answer": "had", "explanation": "'Had to' (with 'to' in the sentence) — students were required to complete homework." },
+              "8": { "answer": "have to", "explanation": "'Have to' expresses a present or general obligation as a consequence." },
+              "9": { "answer": "manage", "explanation": "To 'manage' yourself means to organise and control your own behaviour." },
+              "10": { "answer": "had", "explanation": "'Had' here completes 'had helped them' — the structure contributed to their discipline." }
+            }
+          },
+          {
+            "id": "m2_fb_p6",
+            "title": "A Difficult Decision",
+            "text": "After receiving her scholarship, Louise had to make several important decisions. She was {1} to rent a small flat near the university rather than stay in student halls. She had already {2} three possible flats online and made a list of questions to ask the landlords. Her friend Nancy said she was {3} of joining Louise for the first semester to help her settle in. Louise was delighted by the idea and said the spare room would be {4}. Together, they drew up a budget to make sure their {5} would not exceed what they had saved. Louise told Nancy that they {6} book their flights as soon as possible to get a cheaper price. Nancy agreed and said she would speak to her parents that same evening. The two friends felt a mix of excitement and {7} as the reality of moving abroad became clearer. Louise reminded herself that she had worked very hard and that this opportunity was {8}. She was not going to let {9} or doubt hold her back. Whatever challenges lay ahead, she was {10} to face them with courage and determination.",
+            "wordBank": ["theirs", "going", "researched", "thinking", "nervousness", "available", "expenses", "ready", "fear", "had to"],
+            "blanks": {
+              "1": { "answer": "going", "explanation": "'Going to' expresses a firm future plan — she had already decided to rent a flat." },
+              "2": { "answer": "researched", "explanation": "'Researched' is the simple past of 'research' — she had already looked at flats." },
+              "3": { "answer": "thinking", "explanation": "'Thinking of + -ing' expresses a future action being considered." },
+              "4": { "answer": "available", "explanation": "'Available' means free to be used or accessed." },
+              "5": { "answer": "expenses", "explanation": "'Expenses' are the costs involved in living and studying abroad." },
+              "6": { "answer": "had to", "explanation": "'Had to' expresses necessity — booking early was required to get a good price." },
+              "7": { "answer": "nervousness", "explanation": "'Nervousness' means the feeling of being anxious or unsure about something." },
+              "8": { "answer": "theirs", "explanation": "'Theirs' is the possessive pronoun for 'they', standing alone — it belonged to her (used loosely to mean it was hers to keep)." },
+              "9": { "answer": "fear", "explanation": "'Fear' is a feeling of worry or dread about something uncertain." },
+              "10": { "answer": "ready", "explanation": "'Ready' means fully prepared and willing." }
+            }
+          },
+          {
+            "id": "m2_fb_p7",
+            "title": "The New Student",
+            "text": "On the first day of the new school year, a new student named Adam joined the class. He had moved from another country and spoke with a noticeable {1}. Some students stared at him curiously, but no one said anything unkind. Their teacher, Miss Hall, introduced Adam to the class and asked everyone to make him feel {2}. She reminded students that they all {3} to experience what it felt like to be new at some point in their lives. Adam was quiet at first and did not {4} in the group activities. He sat by himself at lunch and tried not to draw attention to {5}. However, a student named Sara noticed that he looked lonely and decided to sit next to him. Sara had {6} to attend a different school the year before and understood how isolating it could be. She told Adam about the school clubs and encouraged him to {7} one that matched his interests. Adam felt {8} that someone had taken the time to speak to him. Miss Hall later said she was very {9} of how the class had welcomed Adam. By the end of the week, Adam had already begun to {10} himself in his new environment.",
+            "wordBank": ["accent", "welcome", "used", "himself", "join", "grateful", "proud", "settle", "participate", "had"],
+            "blanks": {
+              "1": { "answer": "accent", "explanation": "An 'accent' is the way a person pronounces words, influenced by their region or country." },
+              "2": { "answer": "welcome", "explanation": "To feel 'welcome' means to feel accepted and included." },
+              "3": { "answer": "had", "explanation": "'Had to' — students were required to experience being new at some point; 'had' completes the phrase." },
+              "4": { "answer": "participate", "explanation": "To 'participate' means to take part in an activity." },
+              "5": { "answer": "himself", "explanation": "'Himself' is the reflexive pronoun for 'he', used when subject and object are the same person." },
+              "6": { "answer": "used", "explanation": "'Used to' describes a past habit or situation — Sara had previously attended a different school." },
+              "7": { "answer": "join", "explanation": "To 'join' means to become a member of or take part in something." },
+              "8": { "answer": "grateful", "explanation": "'Grateful' means feeling thankful for a kind action." },
+              "9": { "answer": "proud", "explanation": "'Proud' means feeling pleased and satisfied about something achieved." },
+              "10": { "answer": "settle", "explanation": "To 'settle' means to become comfortable and established in a new place." }
+            }
+          },
+          {
+            "id": "m2_fb_p8",
+            "title": "Study Habits and Future Plans",
+            "text": "Ken had decided that he {1} to improve his study habits after his poor test result. He made a timetable and promised {2} that he would follow it every evening without fail. He {3} to stay up late the night before exams, but he knew that did not help him perform well. Instead, he was going to study for one hour each day and review his notes regularly. His older sister advised him to find a quiet place where he could concentrate without {4}. Ken chose the school library, where students {5} keep their phones switched off. He found that he could focus much better there and his results began to {6} significantly. His parents noticed the change and were very {7} of his new attitude. Ken also started to {8} in after-school study groups, which helped him understand difficult topics more easily. He began to feel more {9} about upcoming exams and less afraid of failing. His teacher told him that with consistent effort, success was not just a possibility — it was something he could {10} for himself.",
+            "wordBank": ["needed", "himself", "used", "distraction", "had to", "improve", "proud", "participate", "confident", "achieve"],
+            "blanks": {
+              "1": { "answer": "needed", "explanation": "'Needed' is the simple past of 'need' — he recognised the necessity to improve." },
+              "2": { "answer": "himself", "explanation": "'Himself' is the reflexive pronoun for 'he', showing that he made a promise to himself." },
+              "3": { "answer": "used", "explanation": "'Used to' describes a past habit — staying up late was something he did before." },
+              "4": { "answer": "distraction", "explanation": "A 'distraction' is something that prevents you from concentrating." },
+              "5": { "answer": "had to", "explanation": "'Had to' expresses an obligation — switching off phones was a library rule." },
+              "6": { "answer": "improve", "explanation": "To 'improve' means to get better." },
+              "7": { "answer": "proud", "explanation": "'Proud' means feeling pleased and satisfied about a positive change." },
+              "8": { "answer": "participate", "explanation": "To 'participate' means to take part in an activity." },
+              "9": { "answer": "confident", "explanation": "'Confident' means feeling sure and positive about something." },
+              "10": { "answer": "achieve", "explanation": "To 'achieve' means to successfully reach a goal through effort." }
+            }
+          },
+          {
+            "id": "m2_fb_p9",
+            "title": "A Teacher Who Made a Difference",
+            "text": "Of all the teachers at the school, Mr Hassan was the one students remembered most fondly. He never {1} a student in front of others and always found encouraging words even after a poor result. He believed that every student had the ability to {2} if given the right support. He {3} to shout or use sarcasm, unlike some of his colleagues. Instead, he would calmly {4} what had gone wrong and suggest ways to improve. Students who were {5} about speaking in class felt safe in his lessons because he never allowed others to laugh at their attempts. He was especially kind to students who had just {6} schools and were finding it difficult to adjust. Mr Hassan often told his class that making mistakes was an essential part of {7}. He also encouraged students to be {8} of their backgrounds and never to feel embarrassed about where they came from. Many years later, former students would say that Mr Hassan's lessons had helped {9} who they became. His approach proved that a teacher's attitude could deeply {10} a student's confidence and future.",
+            "wordBank": ["sensitive", "proud", "moved", "learning", "shape", "succeed", "taunt", "explain", "form", "refused"],
+            "blanks": {
+              "1": { "answer": "taunt", "explanation": "To 'taunt' means to mock or say unkind things to upset someone." },
+              "2": { "answer": "succeed", "explanation": "To 'succeed' means to achieve a desired aim or result." },
+              "3": { "answer": "refused", "explanation": "'Refused' is the simple past of 'refuse' — he chose never to shout or use sarcasm." },
+              "4": { "answer": "explain", "explanation": "To 'explain' means to make something clear by describing it in detail." },
+              "5": { "answer": "sensitive", "explanation": "'Sensitive' means easily hurt or made uncomfortable by criticism or attention." },
+              "6": { "answer": "moved", "explanation": "'Moved' is the simple past of 'move' — students who had recently changed schools." },
+              "7": { "answer": "learning", "explanation": "'Learning' is the gerund of 'learn' — mistakes are part of the process of learning." },
+              "8": { "answer": "proud", "explanation": "'Proud' means feeling pleased and satisfied about one's identity or origins." },
+              "9": { "answer": "shape", "explanation": "To 'shape' someone means to influence and form their character or future." },
+              "10": { "answer": "form", "explanation": "To 'form' here means to build or create — a teacher can form a student's confidence." }
+            }
+          },
+          {
+            "id": "m2_fb_p10",
+            "title": "Looking Ahead",
+            "text": "As the school year drew to a close, Ken, Nancy, Kelly, and Louise each reflected on everything they had {1} through. Ken had learned that honesty and hard work were more important than a single {2}. Nancy had discovered that changing schools, though frightening at first, had made her stronger and more {3}. Kelly had realised that people who {4} others are often acting out of ignorance rather than genuine cruelty. Louise was preparing to leave for Germany and was excited but also {5} about the challenges ahead. She {6} to manage her own expenses for the first time and was determined to succeed. She told her friends that she would never {7} to be someone she was not, no matter how different her new environment felt. The four friends made a promise to stay in {8} even when distance separated them. They were all {9} of how far they had come and grateful for the lessons they had learned. Whatever the future held, they were {10} to face it — together and apart — with courage, kindness, and determination.",
+            "wordBank": ["proud", "intending", "contact", "taunt", "gone", "mark", "ready", "pretend", "nervous", "adaptable"],
+            "blanks": {
+              "1": { "answer": "gone", "explanation": "'Gone through' means experienced or endured — they had faced many challenges." },
+              "2": { "answer": "mark", "explanation": "A 'mark' is the score received on a test or exam." },
+              "3": { "answer": "adaptable", "explanation": "'Adaptable' means able to adjust to new conditions or situations." },
+              "4": { "answer": "taunt", "explanation": "To 'taunt' means to say unkind things to provoke or upset someone." },
+              "5": { "answer": "nervous", "explanation": "'Nervous' means feeling anxious or worried about something uncertain." },
+              "6": { "answer": "intending", "explanation": "'Intending to' expresses a firm future plan — she had decided to manage her own finances." },
+              "7": { "answer": "pretend", "explanation": "To 'pretend' means to act as if something is true when it is not." },
+              "8": { "answer": "contact", "explanation": "To stay in 'contact' means to keep communicating with someone." },
+              "9": { "answer": "proud", "explanation": "'Proud' means feeling pleased and satisfied about what they had achieved." },
+              "10": { "answer": "ready", "explanation": "'Ready' means fully prepared and willing to do something." }
+            }
+          }
+        ]
+      }
+    ],
+    "tenses": [
+      {
+        "id": "m2_ten_01",
+        "title": "Correct Form — Education",
+        "instruction": "Read each paragraph. Write the correct form of the word given in brackets.",
+        "paragraphs": [
+          {
+            "id": "m2_ten_01_p1",
+            "title": "Ken's Test Paper",
+            "text": "Ken {1}(sit) at his desk staring at the test paper in front of him. He had received a bad mark and he felt ashamed. The highest score in the class {2}(be) his friend's, not {3}(he). Ken promised {4}(he) that he would never cheat and that he would work harder from that day on.",
+            "blanks": {
+              "1": { "answer": "was sitting", "explanation": "Past progressive describes an ongoing action at a specific moment in the past: was sitting." },
+              "2": { "answer": "was", "explanation": "Simple past of 'be' in the third person singular: was." },
+              "3": { "answer": "his", "explanation": "Possessive pronoun for 'he' standing alone without a noun: his." },
+              "4": { "answer": "himself", "explanation": "Reflexive pronoun for 'he' used when the subject and object are the same person: himself." }
+            }
+          },
+          {
+            "id": "m2_ten_01_p2",
+            "title": "A Shameful Moment",
+            "text": "Ken {1}(look) at his classmate's paper and {2}(think) about swapping them. He {3}(not/do) it in the end because his teacher, Mr Smith, {4}(notice) him. Ken {5}(feel) guilty for even considering it.",
+            "blanks": {
+              "1": { "answer": "looked", "explanation": "Simple past of 'look' — regular verb, add -ed: looked." },
+              "2": { "answer": "thought", "explanation": "Simple past of 'think' — irregular verb: thought." },
+              "3": { "answer": "did not do", "explanation": "Simple past negative: did not + base form of the verb." },
+              "4": { "answer": "noticed", "explanation": "Simple past of 'notice' — regular verb, add -d: noticed." },
+              "5": { "answer": "felt", "explanation": "Simple past of 'feel' — irregular verb: felt." }
+            }
+          },
+          {
+            "id": "m2_ten_01_p3",
+            "title": "Nancy's Fear",
+            "text": "Nancy {1}(be) afraid to change schools. She used to attend a small school where everyone {2}(know) her. She {3}(not/want) to be taunted about her accent. Her parents told her she {4}(have to) be brave and give it a try.",
+            "blanks": {
+              "1": { "answer": "was", "explanation": "Simple past of 'be' in the third person singular: was." },
+              "2": { "answer": "knew", "explanation": "Simple past of 'know' — irregular verb: knew." },
+              "3": { "answer": "did not want", "explanation": "Simple past negative: did not + base form." },
+              "4": { "answer": "had to", "explanation": "'Had to' expresses past obligation — the past form of 'have to'." }
+            }
+          },
+          {
+            "id": "m2_ten_01_p4",
+            "title": "Kelly Arrives",
+            "text": "On her first day, Kelly {1}(walk) into her new classroom and felt very nervous. Some students {2}(begin) to laugh at her southern accent. Kelly felt her cheeks go red — the laughter was not {3}(she). She told {4}(she) to stay calm and ignore the unkind remarks.",
+            "blanks": {
+              "1": { "answer": "walked", "explanation": "Simple past of 'walk' — regular verb, add -ed: walked." },
+              "2": { "answer": "began", "explanation": "Simple past of 'begin' — irregular verb: began." },
+              "3": { "answer": "hers", "explanation": "Possessive pronoun for 'she' standing alone: hers. The laughter did not belong to her." },
+              "4": { "answer": "herself", "explanation": "Reflexive pronoun for 'she': herself. Kelly is both the subject and the object." }
+            }
+          },
+          {
+            "id": "m2_ten_01_p5",
+            "title": "Miss Thomas Steps In",
+            "text": "Miss Thomas {1}(hear) the boy mocking Kelly and immediately {2}(speak) to the class. She explained that students {3}(must) respect one another's backgrounds. She added that in this classroom, every accent {4}(be) welcome and that mocking others {5}(not/be) acceptable.",
+            "blanks": {
+              "1": { "answer": "heard", "explanation": "Simple past of 'hear' — irregular verb: heard." },
+              "2": { "answer": "spoke", "explanation": "Simple past of 'speak' — irregular verb: spoke." },
+              "3": { "answer": "must", "explanation": "'Must' expresses present obligation or a strong rule: students must respect one another." },
+              "4": { "answer": "was", "explanation": "Simple past of 'be' used in reported speech: was." },
+              "5": { "answer": "was not", "explanation": "Simple past negative of 'be': was not, used in reported speech." }
+            }
+          },
+          {
+            "id": "m2_ten_01_p6",
+            "title": "Kelly Finds Friends",
+            "text": "By the end of term, Kelly {1}(make) several friends. The problems at the start of the year were not {2}(she) alone — many new students had felt the same way. Her classmates organised a welcome party {3}(they), without any teacher's help. Kelly {4}(realise) that her new school was not so different from her old one after all.",
+            "blanks": {
+              "1": { "answer": "had made", "explanation": "Past perfect 'had made' describes an action completed before a reference point in the past." },
+              "2": { "answer": "hers", "explanation": "Possessive pronoun for 'she' standing alone: hers." },
+              "3": { "answer": "themselves", "explanation": "Reflexive pronoun for 'they' used for emphasis: they organised it themselves." },
+              "4": { "answer": "realised", "explanation": "Simple past of 'realise' — regular verb, add -d: realised." }
+            }
+          },
+          {
+            "id": "m2_ten_01_p7",
+            "title": "Louise's Plan",
+            "text": "Louise {1}(intend to) study engineering in Germany after she finishes school. She {2}(think of / apply) to three universities already. The decision {3}(be) hers alone, and she {4}(make) it after careful research. Her parents said she {5}(will have to) work very hard to earn a scholarship.",
+            "blanks": {
+              "1": { "answer": "intends to", "explanation": "'Intends to + verb' expresses a firm future plan or intention." },
+              "2": { "answer": "is thinking of applying", "explanation": "'Thinking of + -ing' expresses a future action being considered." },
+              "3": { "answer": "was", "explanation": "Simple past of 'be': was." },
+              "4": { "answer": "made", "explanation": "Simple past of 'make' — irregular verb: made." },
+              "5": { "answer": "will have to", "explanation": "'Will have to' expresses a future obligation." }
+            }
+          },
+          {
+            "id": "m2_ten_01_p8",
+            "title": "School Rules Then and Now",
+            "text": "When Ken and Nancy {1}(be) in primary school, students {2}(have to) wear a uniform every day. They also {3}(must) arrive by eight o'clock or they {4}(receive) a warning. Ken remembers that the strictest rule {5}(be) no talking during exams.",
+            "blanks": {
+              "1": { "answer": "were", "explanation": "Simple past of 'be' for the third person plural: were." },
+              "2": { "answer": "had to", "explanation": "'Had to' expresses past obligation — the past form of 'have to'." },
+              "3": { "answer": "had to", "explanation": "In the past, 'had to' is used in place of 'must' to express obligation." },
+              "4": { "answer": "received", "explanation": "Simple past of 'receive' — regular verb, add -d: received." },
+              "5": { "answer": "was", "explanation": "Simple past of 'be' for a singular subject: was." }
+            }
+          },
+          {
+            "id": "m2_ten_01_p9",
+            "title": "Future Intentions",
+            "text": "Louise {1}(go to / rent) a flat near the university in Germany. She {2}(will / manage) her own expenses for the first time. Her friend Nancy said she {3}(think of / join) her for the first semester. The two girls told {4}(they) they were ready for the challenge and that the experience would be {5}(they) to remember.",
+            "blanks": {
+              "1": { "answer": "is going to rent", "explanation": "'Going to + verb' expresses a future plan that has already been decided." },
+              "2": { "answer": "will manage", "explanation": "'Will + verb' expresses a future decision or prediction." },
+              "3": { "answer": "was thinking of joining", "explanation": "'Thinking of + -ing' expresses a future action being considered." },
+              "4": { "answer": "themselves", "explanation": "Reflexive pronoun for 'they': themselves. Both girls are the subject and the object." },
+              "5": { "answer": "theirs", "explanation": "Possessive pronoun for 'they' standing alone: theirs." }
+            }
+          },
+          {
+            "id": "m2_ten_01_p10",
+            "title": "Looking Back",
+            "text": "Ken, Nancy, Kelly, and Louise all {1}(face) challenges during their school years. Ken {2}(learn) that honesty was more important than a good mark. Nancy {3}(discover) that courage {4}(be) the best remedy for fear. As for Kelly and Louise, the best memories of those years were {5}(they).",
+            "blanks": {
+              "1": { "answer": "faced", "explanation": "Simple past of 'face' — regular verb, add -d: faced." },
+              "2": { "answer": "learned", "explanation": "Simple past of 'learn' — regular verb, add -ed: learned." },
+              "3": { "answer": "discovered", "explanation": "Simple past of 'discover' — regular verb, add -ed: discovered." },
+              "4": { "answer": "was", "explanation": "Simple past of 'be' for a singular subject: was." },
+              "5": { "answer": "theirs", "explanation": "Possessive pronoun for 'they' standing alone without a following noun: theirs." }
+            }
+          }
+        ]
+      }
+    ],
+    "rearrange": [
+      {
+        "id": "m2_rear_01",
+        "title": "Rearrange the Words — Education",
+        "instruction": "Rearrange the words to form a correct sentence.",
+        "questions": [
+          { "id": "m2_rear_01_q1", "words": ["is", "This", "mine", "not", "pen"], "answer": "This pen is not mine", "explanation": "Possessive pronoun 'mine' stands alone: This pen is not mine." },
+          { "id": "m2_rear_01_q2", "words": ["move", "Nancy", "city", "last", "to", "a", "year", "did", "new"], "answer": "Nancy did move to a new city last year", "explanation": "Simple past affirmative with 'did' for emphasis." },
+          { "id": "m2_rear_01_q3", "words": ["herself", "hurt", "She", "playground", "the", "in"], "answer": "She hurt herself in the playground", "explanation": "Reflexive pronoun 'herself' used when the object refers back to the subject." },
+          { "id": "m2_rear_01_q4", "words": ["have", "to", "You", "uniform", "your", "wear"], "answer": "You have to wear your uniform", "explanation": "'Have to' expresses present obligation." },
+          { "id": "m2_rear_01_q5", "words": ["Germany", "intends", "to", "Louise", "study", "in", "to"], "answer": "Louise intends to study in Germany", "explanation": "'Intend to + verb' expresses a future plan." },
+          { "id": "m2_rear_01_q6", "words": ["Did", "the", "she", "pass", "exam"], "answer": "Did she pass the exam", "explanation": "Simple past question: Did + subject + base form." },
+          { "id": "m2_rear_01_q7", "words": ["ours", "is", "The", "best", "result"], "answer": "The best result is ours", "explanation": "Possessive pronoun 'ours' stands alone at the end." },
+          { "id": "m2_rear_01_q8", "words": ["going", "is", "He", "to", "harder", "study"], "answer": "He is going to study harder", "explanation": "'Going to + verb' expresses a future intention or plan." },
+          { "id": "m2_rear_01_q9", "words": ["not", "did", "Ken", "cheat"], "answer": "Ken did not cheat", "explanation": "Simple past negative: subject + did not + base form." },
+          { "id": "m2_rear_01_q10", "words": ["class", "the", "in", "participate", "She", "refused", "to"], "answer": "She refused to participate in the class", "explanation": "'Refuse to + verb' followed by the infinitive." }
+        ]
+      }
+    ],
+    "mcq": [
+      {
+        "id": "m2_mcq_01",
+        "title": "Grammar MCQ — Education",
+        "instruction": "Choose the correct answer.",
+        "questions": [
+          { "id": "m2_mcq_01_q1", "question": "Is this your book? — No, it is _____. (she)", "options": ["her", "hers", "she", "herself"], "answer": 1, "explanation": "'Hers' is the possessive pronoun for 'she' used alone without a noun." },
+          { "id": "m2_mcq_01_q2", "question": "Ken _____ his best friend's test paper yesterday.", "options": ["swap", "swaps", "swapped", "will swap"], "answer": 2, "explanation": "Simple past: regular verb swap + -ped = swapped." },
+          { "id": "m2_mcq_01_q3", "question": "She did the whole project _____.", "options": ["her", "hers", "herself", "she"], "answer": 2, "explanation": "Reflexive pronoun 'herself' is used for emphasis." },
+          { "id": "m2_mcq_01_q4", "question": "Students _____ wear a uniform at this school. (obligation)", "options": ["should", "might", "must", "could"], "answer": 2, "explanation": "'Must' expresses a strong obligation or rule." },
+          { "id": "m2_mcq_01_q5", "question": "Louise _____ study abroad next year. (firm plan)", "options": ["is going to", "is thinking", "might", "used to"], "answer": 0, "explanation": "'Going to' expresses a firm future plan or intention." },
+          { "id": "m2_mcq_01_q6", "question": "Nancy _____ live in a small town before she moved.", "options": ["is used to", "used to", "was used", "uses to"], "answer": 1, "explanation": "'Used to + verb' describes a past habit or state." },
+          { "id": "m2_mcq_01_q7", "question": "_____ did Kelly feel when students mocked her accent?", "options": ["What", "Who", "How", "Where"], "answer": 2, "explanation": "'How' asks about feelings or manner." },
+          { "id": "m2_mcq_01_q8", "question": "He _____ apologise to his teacher last week.", "options": ["has to", "must", "had to", "will must"], "answer": 2, "explanation": "'Had to' is the past obligation form." },
+          { "id": "m2_mcq_01_q9", "question": "Is this pencil case hers or _____? (they)", "options": ["their", "theirs", "them", "they"], "answer": 1, "explanation": "'Theirs' is the possessive pronoun for 'they' standing alone." },
+          { "id": "m2_mcq_01_q10", "question": "She is thinking _____ studying in a European university.", "options": ["to", "about", "of", "for"], "answer": 2, "explanation": "'Thinking of + -ing' is the correct structure for a future consideration." }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "m2_voc_01",
+        "title": "Vocabulary in Context — Education",
+        "instruction": "Choose the word that best fits each sentence.",
+        "questions": [
+          { "id": "m2_voc_01_q1", "question": "The teacher asked Ken to _____ the wrong answer and write the correct one.", "options": ["pretend", "erase", "taunt", "participate"], "answer": 1, "explanation": "To 'erase' means to rub out or remove writing." },
+          { "id": "m2_voc_01_q2", "question": "She was very _____ about her bad grade and tried to hide it.", "options": ["proud", "sensitive", "loud", "cool"], "answer": 1, "explanation": "'Sensitive' means easily hurt or upset." },
+          { "id": "m2_voc_01_q3", "question": "Some students began to _____ Nancy about the way she spoke.", "options": ["taunt", "erase", "pretend", "intend"], "answer": 0, "explanation": "To 'taunt' means to say unkind things to upset someone." },
+          { "id": "m2_voc_01_q4", "question": "His parents were very _____ when he won the spelling competition.", "options": ["mad", "sensitive", "proud", "used to"], "answer": 2, "explanation": "'Proud' means feeling pleased and satisfied about an achievement." },
+          { "id": "m2_voc_01_q5", "question": "Louise is worried about the _____ of renting a flat in Germany.", "options": ["accent", "mark", "expenses", "movement"], "answer": 2, "explanation": "'Expenses' are the costs involved in doing something." },
+          { "id": "m2_voc_01_q6", "question": "She was too shy to _____ in class discussions.", "options": ["erase", "participate", "pretend", "intend"], "answer": 1, "explanation": "To 'participate' means to take part in an activity." },
+          { "id": "m2_voc_01_q7", "question": "He started to _____ he was feeling well, even though he was sick.", "options": ["erase", "taunt", "pretend", "participate"], "answer": 2, "explanation": "To 'pretend' means to act as if something is true when it is not." },
+          { "id": "m2_voc_01_q8", "question": "Her foreign _____ made it hard for new classmates to understand her at first.", "options": ["accent", "mark", "expense", "location"], "answer": 0, "explanation": "An 'accent' is the way someone pronounces words based on their regional background." },
+          { "id": "m2_voc_01_q9", "question": "She _____ to leave school early to find a job.", "options": ["used", "intends", "moves", "erases"], "answer": 1, "explanation": "'Intends to' means plans to do something." },
+          { "id": "m2_voc_01_q10", "question": "He _____ attend the city school before the family moved to the countryside.", "options": ["intends to", "is thinking of", "used to", "has to"], "answer": 2, "explanation": "'Used to' describes a past habit or situation that has changed." }
+        ]
+      }
+    ],
+    "synonyms": [
+      {
+        "id": "m2_syn_01",
+        "title": "Synonyms — Education",
+        "instruction": "Choose the word closest in meaning to the word given.",
+        "questions": [
+          { "id": "m2_syn_01_q1", "question": "Choose the synonym of 'to taunt'.", "options": ["to praise", "to mock", "to help", "to ignore"], "answer": 1, "explanation": "'To mock' is a synonym of 'to taunt' — both mean to make fun of someone unkindly." },
+          { "id": "m2_syn_01_q2", "question": "Choose the synonym of 'sensitive'.", "options": ["thick-skinned", "indifferent", "touchy", "calm"], "answer": 2, "explanation": "'Touchy' is close to 'sensitive' — both describe someone easily upset." },
+          { "id": "m2_syn_01_q3", "question": "Choose the synonym of 'to participate'.", "options": ["to withdraw", "to join in", "to avoid", "to ignore"], "answer": 1, "explanation": "'To join in' is a synonym of 'to participate'." },
+          { "id": "m2_syn_01_q4", "question": "Choose the synonym of 'expenses'.", "options": ["savings", "income", "costs", "profits"], "answer": 2, "explanation": "'Costs' is a synonym of 'expenses'." },
+          { "id": "m2_syn_01_q5", "question": "Choose the synonym of 'proud'.", "options": ["ashamed", "disappointed", "pleased", "sensitive"], "answer": 2, "explanation": "'Pleased' is close to 'proud' — both express satisfaction." },
+          { "id": "m2_syn_01_q6", "question": "Choose the synonym of 'to intend'.", "options": ["to forget", "to plan", "to erase", "to pretend"], "answer": 1, "explanation": "'To plan' is a synonym of 'to intend'." },
+          { "id": "m2_syn_01_q7", "question": "Choose the synonym of 'to erase'.", "options": ["to write", "to record", "to rub out", "to copy"], "answer": 2, "explanation": "'To rub out' is a synonym of 'to erase'." },
+          { "id": "m2_syn_01_q8", "question": "Choose the synonym of 'to pretend'.", "options": ["to tell the truth", "to fake", "to forget", "to share"], "answer": 1, "explanation": "'To fake' is a synonym of 'to pretend'." },
+          { "id": "m2_syn_01_q9", "question": "Choose the synonym of 'mad'.", "options": ["calm", "proud", "angry", "shy"], "answer": 2, "explanation": "'Angry' is a synonym of 'mad' in this context." },
+          { "id": "m2_syn_01_q10", "question": "Choose the synonym of 'to move'.", "options": ["to stay", "to relocate", "to erase", "to pretend"], "answer": 1, "explanation": "'To relocate' is a synonym of 'to move' (change residence)." }
+        ]
+      }
+    ],
+    "antonyms": [
+      {
+        "id": "m2_ant_01",
+        "title": "Antonyms — Education",
+        "instruction": "Choose the word opposite in meaning to the word given.",
+        "questions": [
+          { "id": "m2_ant_01_q1", "question": "Choose the antonym of 'proud'.", "options": ["pleased", "happy", "ashamed", "sensitive"], "answer": 2, "explanation": "'Ashamed' is the opposite of 'proud'." },
+          { "id": "m2_ant_01_q2", "question": "Choose the antonym of 'to taunt'.", "options": ["to mock", "to encourage", "to tease", "to bully"], "answer": 1, "explanation": "'To encourage' is the opposite of 'to taunt'." },
+          { "id": "m2_ant_01_q3", "question": "Choose the antonym of 'sensitive'.", "options": ["emotional", "touchy", "thick-skinned", "nervous"], "answer": 2, "explanation": "'Thick-skinned' is the opposite of 'sensitive'." },
+          { "id": "m2_ant_01_q4", "question": "Choose the antonym of 'to participate'.", "options": ["to join in", "to take part", "to withdraw", "to engage"], "answer": 2, "explanation": "'To withdraw' is the opposite of 'to participate'." },
+          { "id": "m2_ant_01_q5", "question": "Choose the antonym of 'expenses'.", "options": ["costs", "fees", "income", "charges"], "answer": 2, "explanation": "'Income' is the antonym of 'expenses'." },
+          { "id": "m2_ant_01_q6", "question": "Choose the antonym of 'to erase'.", "options": ["to rub out", "to delete", "to write", "to remove"], "answer": 2, "explanation": "'To write' is the opposite of 'to erase'." },
+          { "id": "m2_ant_01_q7", "question": "Choose the antonym of 'to pretend'.", "options": ["to fake", "to act", "to feign", "to be honest"], "answer": 3, "explanation": "'To be honest' is the opposite of 'to pretend'." },
+          { "id": "m2_ant_01_q8", "question": "Choose the antonym of 'to forget'.", "options": ["to ignore", "to remember", "to misplace", "to avoid"], "answer": 1, "explanation": "'To remember' is the opposite of 'to forget'." },
+          { "id": "m2_ant_01_q9", "question": "Choose the antonym of 'to intend'.", "options": ["to plan", "to aim", "to abandon", "to mean"], "answer": 2, "explanation": "'To abandon' is the opposite of 'to intend'." },
+          { "id": "m2_ant_01_q10", "question": "Choose the antonym of 'cool' (relaxed/fashionable in school context).", "options": ["fun", "loud", "uncool", "proud"], "answer": 2, "explanation": "'Uncool' is the opposite of 'cool' in school context." }
+        ]
+      }
+    ],
+    "errorCorrection": [
+      {
+        "id": "m2_err_01",
+        "title": "Error Correction — Education",
+        "instruction": "Each sentence contains ONE error. Identify and correct it.",
+        "questions": [
+          { "id": "m2_err_01_q1", "sentence": "This book is not your — it is mine.", "correction": "This book is not yours — it is mine.", "explanation": "The possessive pronoun for 'you' standing alone is 'yours', not 'your'." },
+          { "id": "m2_err_01_q2", "sentence": "Ken swapped the test papers and gone home quickly.", "correction": "Ken swapped the test papers and went home quickly.", "explanation": "After 'and', the second verb must also be in simple past: went, not gone." },
+          { "id": "m2_err_01_q3", "sentence": "She hurted herself during the football match.", "correction": "She hurt herself during the football match.", "explanation": "'Hurt' is an irregular verb — past tense is 'hurt', not 'hurted'." },
+          { "id": "m2_err_01_q4", "sentence": "You must to wear your uniform at school.", "correction": "You must wear your uniform at school.", "explanation": "'Must' is a modal verb followed directly by the base form — no 'to'." },
+          { "id": "m2_err_01_q5", "sentence": "Nancy used to lives in a small town.", "correction": "Nancy used to live in a small town.", "explanation": "'Used to' is followed by the base form of the verb, not the third person form." },
+          { "id": "m2_err_01_q6", "sentence": "She is thinking of to study abroad.", "correction": "She is thinking of studying abroad.", "explanation": "After 'thinking of', use the gerund (-ing form), not 'to + verb'." },
+          { "id": "m2_err_01_q7", "sentence": "Did she went to the new school yesterday?", "correction": "Did she go to the new school yesterday?", "explanation": "After 'did', use the base form of the verb: go, not went." },
+          { "id": "m2_err_01_q8", "sentence": "He had to studied for hours before the exam.", "correction": "He had to study for hours before the exam.", "explanation": "'Had to' is followed by the base form: study, not studied." },
+          { "id": "m2_err_01_q9", "sentence": "Is this pencil case hers or their?", "correction": "Is this pencil case hers or theirs?", "explanation": "The possessive pronoun for 'they' standing alone is 'theirs', not 'their'." },
+          { "id": "m2_err_01_q10", "sentence": "Louise is going to studies engineering in Germany.", "correction": "Louise is going to study engineering in Germany.", "explanation": "'Going to' is followed by the base form of the verb: study, not studies." }
+        ]
+      }
+    ],
+    "mixedReview": [
+      {
+        "id": "m2_mix_01",
+        "title": "Mixed Review — Module 2",
+        "instruction": "Answer these mixed questions covering vocabulary and grammar from Module 2.",
+        "questions": [
+          { "id": "m2_mix_01_q1", "question": "Which possessive pronoun replaces 'our books'?", "options": ["our", "ours", "ourselves", "we"], "answer": 1, "explanation": "'Ours' is the possessive pronoun that replaces 'our + noun'." },
+          { "id": "m2_mix_01_q2", "question": "Nancy felt nervous because she was afraid of being _____.", "options": ["taunted", "erased", "donated", "recycled"], "answer": 0, "explanation": "Nancy feared being 'taunted' — mocked or teased about her accent." },
+          { "id": "m2_mix_01_q3", "question": "She _____ (do) her homework by herself last night.", "options": ["did", "does", "has done", "doing"], "answer": 0, "explanation": "Simple past: 'did' is the correct past form of 'do'." },
+          { "id": "m2_mix_01_q4", "question": "Which structure expresses future consideration?", "options": ["She must study.", "She used to study.", "She is thinking of studying.", "She studied."], "answer": 2, "explanation": "'Thinking of + -ing' expresses a future consideration." },
+          { "id": "m2_mix_01_q5", "question": "Students _____ obey school rules. It is an obligation.", "options": ["might", "could", "have to", "used to"], "answer": 2, "explanation": "'Have to' expresses obligation." },
+          { "id": "m2_mix_01_q6", "question": "The reflexive pronoun for 'she' is:", "options": ["her", "hers", "herself", "she"], "answer": 2, "explanation": "The reflexive pronoun for 'she' is 'herself'." },
+          { "id": "m2_mix_01_q7", "question": "Which sentence uses Simple Past correctly?", "options": ["She go to school yesterday.", "She goed to school yesterday.", "She went to school yesterday.", "She has go to school yesterday."], "answer": 2, "explanation": "'Went' is the irregular past form of 'go'." },
+          { "id": "m2_mix_01_q8", "question": "The opposite of 'proud' is:", "options": ["pleased", "happy", "ashamed", "sensitive"], "answer": 2, "explanation": "'Ashamed' is the antonym of 'proud'." },
+          { "id": "m2_mix_01_q9", "question": "Which word means 'to plan to do something'?", "options": ["to erase", "to taunt", "to intend", "to pretend"], "answer": 2, "explanation": "'To intend' means to have a plan or intention to do something." },
+          { "id": "m2_mix_01_q10", "question": "Kelly _____ attend a school in the north before moving there.", "options": ["didn't used to", "used to", "didn't use to", "never uses to"], "answer": 2, "explanation": "Negative of 'used to' is 'didn't use to + verb'." }
+        ]
+      }
+    ]
+  }
+}

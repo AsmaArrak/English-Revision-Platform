@@ -1,0 +1,2099 @@
+{
+  "id": "module5",
+  "title": "Module 5 — Entertainment",
+  "description": "This module explores entertainment activities, eating out, planning where to go, film genres, and celebrity hobbies. Grammar covers certainty vs uncertainty, exclamations, making suggestions, expressing regret, and showing interest or indifference.",
+  "learningObjectives": [
+    "Express certainty and uncertainty using no doubt, maybe, and perhaps",
+    "Use exclamations correctly: What a...! and How...!",
+    "Make suggestions using Shall we, Let's, Why don't we, What about, and I suggest",
+    "Express regret and apologise using I'm sorry, I regret + noun / I regret + -ing",
+    "Express interest and indifference using It sounds interesting and I don't mind"
+  ],
+  "vocabulary": [
+    {
+      "word": "pastimes",
+      "partOfSpeech": "noun",
+      "definition": "Activities that people enjoy doing in their free time.",
+      "example": "Reading and cycling are among her favourite pastimes.",
+      "synonyms": [
+        "hobbies",
+        "leisure activities",
+        "pursuits"
+      ],
+      "antonyms": [
+        "work",
+        "duties",
+        "obligations"
+      ]
+    },
+    {
+      "word": "to take over",
+      "partOfSpeech": "verb",
+      "definition": "To become more important or dominant, replacing something else.",
+      "example": "Digital entertainment is taking over traditional forms like cinema.",
+      "synonyms": [
+        "dominate",
+        "replace",
+        "overtake"
+      ],
+      "antonyms": [
+        "surrender",
+        "give up"
+      ]
+    },
+    {
+      "word": "starter",
+      "partOfSpeech": "noun",
+      "definition": "The first course of a meal served in a restaurant.",
+      "example": "For starter, I'll have the tomato soup please.",
+      "synonyms": [
+        "first course",
+        "appetiser",
+        "entrée"
+      ],
+      "antonyms": [
+        "dessert",
+        "main course"
+      ]
+    },
+    {
+      "word": "vegetarian",
+      "partOfSpeech": "adjective",
+      "definition": "Describing food that does not contain meat or fish.",
+      "example": "She asked for the vegetarian option on the menu.",
+      "synonyms": [
+        "meat-free",
+        "plant-based"
+      ],
+      "antonyms": [
+        "meat-based",
+        "carnivorous"
+      ]
+    },
+    {
+      "word": "to come across",
+      "partOfSpeech": "verb",
+      "definition": "To meet or find someone or something unexpectedly.",
+      "example": "I came across an old friend at the stadium yesterday.",
+      "synonyms": [
+        "to encounter",
+        "to run into",
+        "to stumble upon"
+      ],
+      "antonyms": []
+    },
+    {
+      "word": "acrobats",
+      "partOfSpeech": "noun",
+      "definition": "Performers who do exciting physical feats such as balancing and tumbling.",
+      "example": "The circus had amazing acrobats who performed high above the crowd.",
+      "synonyms": [
+        "gymnasts",
+        "performers",
+        "jugglers"
+      ],
+      "antonyms": []
+    },
+    {
+      "word": "award",
+      "partOfSpeech": "noun",
+      "definition": "A prize or certificate given in recognition of an achievement.",
+      "example": "The film won several international awards.",
+      "synonyms": [
+        "prize",
+        "trophy",
+        "honour"
+      ],
+      "antonyms": []
+    },
+    {
+      "word": "lyrics",
+      "partOfSpeech": "noun",
+      "definition": "The words of a song.",
+      "example": "She memorised all the lyrics of her favourite Beyoncé song.",
+      "synonyms": [
+        "words",
+        "verses",
+        "text"
+      ],
+      "antonyms": []
+    },
+    {
+      "word": "to make up one's mind",
+      "partOfSpeech": "verb phrase",
+      "definition": "To decide about something after considering it.",
+      "example": "The group couldn't make up their minds about where to go.",
+      "synonyms": [
+        "to decide",
+        "to resolve",
+        "to choose"
+      ],
+      "antonyms": [
+        "to hesitate",
+        "to be undecided"
+      ]
+    },
+    {
+      "word": "a yacht",
+      "partOfSpeech": "noun",
+      "definition": "A large sailing or motorised boat used for pleasure.",
+      "example": "Beyoncé spends her holidays on a private yacht.",
+      "synonyms": [
+        "boat",
+        "sailboat",
+        "vessel"
+      ],
+      "antonyms": []
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Certainty vs Uncertainty",
+      "explanation": "We use different expressions depending on how sure we are about something.",
+      "rules": [
+        "maybe / perhaps = not sure, uncertain: Perhaps he went home. / Maybe she forgot.",
+        "no doubt + sentence = very certain: No doubt he will pass his exams.",
+        "Both maybe and perhaps come at the beginning or end of a sentence.",
+        "No doubt is usually followed by a complete clause."
+      ],
+      "examples": [
+        "Perhaps the cinema is a better choice for the evening.",
+        "Maybe she will join us later.",
+        "No doubt, this film will win an award."
+      ]
+    },
+    {
+      "title": "Exclamations",
+      "explanation": "We use exclamations to express strong feelings such as surprise, admiration, or disappointment.",
+      "rules": [
+        "What + a/an + adjective + noun!: What a fantastic film!",
+        "How + adjective / adverb!: How beautiful!",
+        "It's + adjective!: It's amazing! / It's incredible!",
+        "What a pity! = expressing disappointment",
+        "Satisfaction: This is just what I wanted / needed / meant."
+      ],
+      "examples": [
+        "What a wonderful performance!",
+        "How amazing that film was!",
+        "What a pity you missed the concert!"
+      ]
+    },
+    {
+      "title": "Making Suggestions",
+      "explanation": "There are several ways to suggest an activity to a group or individual.",
+      "rules": [
+        "Shall we + base verb?: Shall we go to the cinema?",
+        "Let's + base verb: Let's visit the zoo.",
+        "Why don't we + base verb?: Why don't we try the new restaurant?",
+        "What about + verb-ing?: What about going to the beach?",
+        "I suggest that + clause: I suggest that we go to the fun fair."
+      ],
+      "examples": [
+        "Shall we watch a film tonight?",
+        "Why don't we visit the museum this weekend?",
+        "What about going to the circus?"
+      ]
+    },
+    {
+      "title": "Expressing Regret and Apologising",
+      "explanation": "We use these structures when we feel sorry about something that happened.",
+      "rules": [
+        "I'm so / very sorry + that + clause: I'm so sorry that I missed your performance.",
+        "I regret + noun: I regret my absence.",
+        "I regret + verb-ing: I regret missing the concert.",
+        "Note: NOT 'I regret to miss' — always use -ing after regret when referring to a past action."
+      ],
+      "examples": [
+        "I'm very sorry that I couldn't attend your party.",
+        "She regrets spending all her money on clothes.",
+        "I regret not seeing that film when it was in the cinema."
+      ]
+    },
+    {
+      "title": "Showing Interest and Indifference",
+      "explanation": "We use certain phrases to show that we are interested in something, or that we do not care either way.",
+      "rules": [
+        "Interest: I'd like to know more about... / It sounds interesting / I'm interested in + noun or -ing",
+        "Indifference: I don't mind... / I don't care... / It doesn't matter to me",
+        "Use interest expressions to show enthusiasm about a topic or plan.",
+        "Use indifference expressions when you have no preference."
+      ],
+      "examples": [
+        "It sounds interesting — I'd love to try that restaurant.",
+        "I'm interested in learning more about film-making.",
+        "I don't mind what we watch — you choose."
+      ]
+    }
+  ],
+  "exercises": {
+    "reading": [
+      {
+        "id": "m5_read_01",
+        "title": "Finding Nemo — Film Summary",
+        "passage": "Finding Nemo is an animated film produced by Pixar Animation Studios. It tells the story of Marlin, an overprotective clownfish who lives in a coral reef in the ocean. Marlin has just one fin that works properly — the other was damaged before he was born. Despite this, he is a devoted father to his only son, Nemo.\n\nOne day, Nemo disobeys his father and swims into the open sea to prove that he is brave. He is caught by a scuba diver and taken to a fish tank in a dentist's office in Sydney, Australia. Marlin is devastated. He sets out on a long and dangerous journey across the ocean to find his son.\n\nAlong the way, Marlin meets Dory, a forgetful but kind-hearted blue fish. Together they face many dangers — including sharks, jellyfish, and being swallowed by a whale. At the same time, Nemo makes new friends in the fish tank and plans his own escape.\n\nThe film teaches us that parental love can overcome any obstacle. It also shows that children sometimes need to be allowed to take risks and discover the world for themselves. Finding Nemo won the Academy Award for Best Animated Feature in 2004.",
+        "questions": [
+          {
+            "id": "m5_read_01_q1",
+            "question": "Why does Nemo swim into the open sea?",
+            "options": [
+              "To look for food",
+              "To prove that he is brave",
+              "To follow his father",
+              "To find Dory"
+            ],
+            "answer": 1,
+            "explanation": "The passage states 'Nemo disobeys his father and swims into the open sea to prove that he is brave'."
+          },
+          {
+            "id": "m5_read_01_q2",
+            "question": "Who is Dory?",
+            "options": [
+              "A shark who helps Marlin",
+              "Nemo's mother",
+              "A forgetful but kind-hearted blue fish",
+              "The dentist who captures Nemo"
+            ],
+            "answer": 2,
+            "explanation": "The passage describes Dory as 'a forgetful but kind-hearted blue fish' who helps Marlin on his journey."
+          },
+          {
+            "id": "m5_read_01_q3",
+            "question": "What award did Finding Nemo win in 2004?",
+            "options": [
+              "Best Original Screenplay",
+              "Best Director",
+              "Best Animated Feature",
+              "Best Music"
+            ],
+            "answer": 2,
+            "explanation": "The passage states 'Finding Nemo won the Academy Award for Best Animated Feature in 2004'."
+          },
+          {
+            "id": "m5_read_01_q4",
+            "question": "Where is Nemo taken after being caught?",
+            "options": [
+              "A zoo in Sydney",
+              "A fish tank in a dentist's office",
+              "An aquarium in Melbourne",
+              "A research laboratory"
+            ],
+            "answer": 1,
+            "explanation": "The passage says Nemo 'is taken to a fish tank in a dentist's office in Sydney, Australia'."
+          },
+          {
+            "id": "m5_read_01_q5",
+            "question": "What is one theme the film teaches?",
+            "options": [
+              "Money is more important than family",
+              "Children should always obey their parents",
+              "Parental love can overcome any obstacle",
+              "The ocean is a dangerous place to live"
+            ],
+            "answer": 2,
+            "explanation": "The passage states 'The film teaches us that parental love can overcome any obstacle'."
+          }
+        ]
+      },
+      {
+        "id": "m5_read_02",
+        "title": "Beyoncé — Stars' Pastimes",
+        "passage": "Interviewer: Beyoncé, people around the world know you as a singer and performer, but what do you enjoy doing in your private life?\n\nBeyoncé: Well, I love spending time with my family. No doubt, family is the most important thing in my life. I also enjoy reading — especially biographies of inspiring people. It sounds boring to some people, but I find it fascinating.\n\nInterviewer: Do you have any sporty hobbies?\n\nBeyoncé: I'm interested in swimming and yoga. I practise yoga every morning to stay calm and focused. And I love going on holiday — we sometimes take our yacht out and just relax on the water. What a beautiful feeling that is!\n\nInterviewer: What about fashion?\n\nBeyoncé: I don't mind fashion, but I don't obsess about it. I like to look good, but I prefer comfort. Maybe that's why I enjoy photo shoots — the stylist does all the hard work! What a pity I don't have time for more of them.\n\nInterviewer: What advice would you give young people about their leisure time?\n\nBeyoncé: I suggest that young people try different activities. Don't just sit in front of a screen — explore your interests. You might come across a talent you never knew you had.",
+        "questions": [
+          {
+            "id": "m5_read_02_q1",
+            "question": "What does Beyoncé say is the most important thing in her life?",
+            "options": [
+              "Her career",
+              "Fashion",
+              "Family",
+              "Swimming"
+            ],
+            "answer": 2,
+            "explanation": "Beyoncé says 'No doubt, family is the most important thing in my life'."
+          },
+          {
+            "id": "m5_read_02_q2",
+            "question": "How does Beyoncé use yoga?",
+            "options": [
+              "To become famous",
+              "To stay calm and focused",
+              "To prepare for concerts",
+              "To lose weight"
+            ],
+            "answer": 1,
+            "explanation": "Beyoncé says 'I practise yoga every morning to stay calm and focused'."
+          },
+          {
+            "id": "m5_read_02_q3",
+            "question": "What advice does Beyoncé give young people?",
+            "options": [
+              "To focus on their studies only",
+              "To watch more television",
+              "To try different activities and explore their interests",
+              "To become professional singers"
+            ],
+            "answer": 2,
+            "explanation": "Beyoncé says 'I suggest that young people try different activities. Explore your interests.'"
+          },
+          {
+            "id": "m5_read_02_q4",
+            "question": "What type of books does Beyoncé enjoy reading?",
+            "options": [
+              "Science fiction novels",
+              "Cookery books",
+              "Biographies of inspiring people",
+              "Fashion magazines"
+            ],
+            "answer": 2,
+            "explanation": "Beyoncé says she enjoys 'reading — especially biographies of inspiring people'."
+          },
+          {
+            "id": "m5_read_02_q5",
+            "question": "What does Beyoncé do when she goes on holiday?",
+            "options": [
+              "She visits film sets",
+              "She attends fashion shows",
+              "She takes her yacht out and relaxes on the water",
+              "She gives interviews"
+            ],
+            "answer": 2,
+            "explanation": "Beyoncé says 'we sometimes take our yacht out and just relax on the water'."
+          }
+        ]
+      }
+    ],
+    "fillBlanks": [
+      {
+        "id": "m5_fb_01",
+        "title": "Entertainment — Fill in the Blanks",
+        "instruction": "Complete each paragraph using the correct words from the word bank provided.",
+        "paragraphs": [
+          {
+            "id": "m5_fb_p1",
+            "title": "A Night at the Concert",
+            "text": "Last Friday, my friends and I went to see a live music concert in the city centre. The singer came on stage and the crowd went wild. She began with her most famous song, and everyone in the audience already knew the {1} by heart. The performance was so energetic that the music seemed to {2} the entire venue. After the second song, she won over even the people who had been {3} at first. I had come {4} a review of the concert online and decided to buy tickets immediately. No {5} this was one of the best live shows I had ever attended. The singer received a standing ovation and was given a special {6} by the mayor of the city. My friend leaned over and whispered, 'This is just {7} I needed after a stressful week.' We stayed until the very end, even though it was {8} midnight. On the way home, we could not stop talking about the {9} and how incredible the whole experience had been. Perhaps next time we will book front-row seats — I {10} my mind the moment I got home.",
+            "wordBank": [
+              "lyrics",
+              "take over",
+              "indifferent",
+              "across",
+              "doubt",
+              "award",
+              "what",
+              "past",
+              "pastimes",
+              "made up"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "lyrics",
+                "explanation": "'Lyrics' are the words of a song — the audience knew all the words by heart."
+              },
+              "2": {
+                "answer": "take over",
+                "explanation": "'Take over' means to dominate completely — the music filled and dominated the venue."
+              },
+              "3": {
+                "answer": "indifferent",
+                "explanation": "'Indifferent' means not interested or caring — some audience members were unenthusiastic at first."
+              },
+              "4": {
+                "answer": "across",
+                "explanation": "'Come across' means to find or encounter something unexpectedly — the speaker found the review online."
+              },
+              "5": {
+                "answer": "doubt",
+                "explanation": "'No doubt' expresses strong certainty — the speaker is very sure it was one of the best shows."
+              },
+              "6": {
+                "answer": "award",
+                "explanation": "An 'award' is a prize given in recognition of achievement — the mayor presented one to the singer."
+              },
+              "7": {
+                "answer": "what",
+                "explanation": "'This is just what I needed' is a fixed expression of satisfaction."
+              },
+              "8": {
+                "answer": "past",
+                "explanation": "'Past midnight' means after midnight — they stayed very late at the concert."
+              },
+              "9": {
+                "answer": "pastimes",
+                "explanation": "'Pastimes' are enjoyable leisure activities — attending concerts is one such activity."
+              },
+              "10": {
+                "answer": "made up",
+                "explanation": "'Make up one's mind' means to decide — the speaker decided to book front-row seats."
+              }
+            }
+          },
+          {
+            "id": "m5_fb_p2",
+            "title": "Choosing a Film",
+            "text": "On Saturday afternoon, a group of five friends met to decide what to do. They could not {1} their minds about whether to go to the cinema or stay home. 'Shall {2} go and see the new animated film?' suggested Layla. 'I've heard it's incredible.' Tom replied, 'What {3} watching it at the outdoor cinema in the park instead?' Everyone thought that was a wonderful idea. No {4}, the outdoor experience would make the film even more magical. They quickly looked up the showtimes and bought their tickets online. The film was about a young girl who {5} across a mysterious island during a sailing trip on her family's {6}. The story was full of adventure and the visuals were stunning. At the end of the film, everyone agreed it deserved an {7} for best animation. 'What a {8} film!' exclaimed Layla. 'It sounds {9} — I want to watch it again,' said Tom with a smile. They all left the park feeling happy, already planning their next cinema {10}.",
+            "wordBank": [
+              "make up",
+              "we",
+              "about",
+              "doubt",
+              "came",
+              "yacht",
+              "award",
+              "fantastic",
+              "interesting",
+              "outing"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "make up",
+                "explanation": "'Make up one's mind' means to decide — the group was unable to decide what to do."
+              },
+              "2": {
+                "answer": "we",
+                "explanation": "'Shall we + base verb?' is the correct suggestion structure."
+              },
+              "3": {
+                "answer": "about",
+                "explanation": "'What about + verb-ing?' is a suggestion structure: What about watching it?"
+              },
+              "4": {
+                "answer": "doubt",
+                "explanation": "'No doubt' expresses strong certainty — the outdoor setting would definitely improve the experience."
+              },
+              "5": {
+                "answer": "came",
+                "explanation": "'Come across' means to encounter unexpectedly — the girl found the island by chance."
+              },
+              "6": {
+                "answer": "yacht",
+                "explanation": "A 'yacht' is a large pleasure boat — the family was sailing on one."
+              },
+              "7": {
+                "answer": "award",
+                "explanation": "An 'award' is a prize — the film deserved recognition for its animation."
+              },
+              "8": {
+                "answer": "fantastic",
+                "explanation": "'What a fantastic film!' is an exclamation using What + a + adjective + noun."
+              },
+              "9": {
+                "answer": "interesting",
+                "explanation": "'It sounds interesting' is a fixed phrase for expressing interest in something."
+              },
+              "10": {
+                "answer": "outing",
+                "explanation": "An 'outing' is a short trip or leisure activity — they planned the next one together."
+              }
+            }
+          },
+          {
+            "id": "m5_fb_p3",
+            "title": "Dinner at an Italian Restaurant",
+            "text": "Last Tuesday, my family and I went out for dinner at a new Italian restaurant near our house. The waiter greeted us warmly and brought the menus straight away. I was very hungry so I ordered the garlic bread as a {1} while we waited for the main courses. My sister does not eat meat, so she chose the {2} lasagne from the menu. My father, however, opted for the grilled chicken. The food arrived quickly and smelled absolutely wonderful. No {3} the chef had trained in Italy — the flavours were authentic and rich. Halfway through the meal, we came {4} an old neighbour sitting at the next table, which was a lovely surprise. At the end of dinner, the waiter brought the dessert menu and I could not {5} my mind — everything looked delicious. My mother said, 'I {6} we try the tiramisu — it's a classic.' We all agreed and shared one between the four of us. It was creamy and sweet, and tasted just {7} I had hoped. As we left the restaurant, my father said, 'What a {8} meal!' I felt completely satisfied. These kinds of evenings are among my favourite {9} — good food and good company are hard to beat. I am already looking forward to our {10} visit.",
+            "wordBank": [
+              "starter",
+              "vegetarian",
+              "doubt",
+              "across",
+              "make up",
+              "suggest",
+              "what",
+              "wonderful",
+              "pastimes",
+              "next"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "starter",
+                "explanation": "A 'starter' is the first course of a meal served before the main course."
+              },
+              "2": {
+                "answer": "vegetarian",
+                "explanation": "'Vegetarian' food contains no meat — suitable for someone who doesn't eat meat."
+              },
+              "3": {
+                "answer": "doubt",
+                "explanation": "'No doubt' expresses certainty — the chef had definitely trained in Italy."
+              },
+              "4": {
+                "answer": "across",
+                "explanation": "'Come across' means to meet or encounter unexpectedly — they saw a neighbour by chance."
+              },
+              "5": {
+                "answer": "make up",
+                "explanation": "'Make up one's mind' means to decide — the dessert choices made it hard to choose."
+              },
+              "6": {
+                "answer": "suggest",
+                "explanation": "'I suggest we + base verb' is a suggestion structure: I suggest we try the tiramisu."
+              },
+              "7": {
+                "answer": "what",
+                "explanation": "'Just what I had hoped' — 'what' introduces the relative clause expressing satisfaction."
+              },
+              "8": {
+                "answer": "wonderful",
+                "explanation": "'What a wonderful meal!' is an exclamation using What + a + adjective + noun."
+              },
+              "9": {
+                "answer": "pastimes",
+                "explanation": "'Pastimes' are enjoyable leisure activities — dining out is one of them."
+              },
+              "10": {
+                "answer": "next",
+                "explanation": "They are looking forward to their next visit — indicating they plan to return."
+              }
+            }
+          },
+          {
+            "id": "m5_fb_p4",
+            "title": "At the Sports Stadium",
+            "text": "Every weekend, thousands of fans travel to the stadium to watch their favourite football team. Sport is one of the most popular {1} for people of all ages. Last Sunday, I went with my cousin to watch the local derby — tickets had sold out weeks before, so we were lucky to get ours. The atmosphere was electric from the moment we arrived. No {2}, the fans' passion and energy made the experience unforgettable. In the first half, our team scored two goals and the crowd erupted. 'How {3} that first goal was!' shouted my cousin over the noise. At half-time, we queued at the food stand and each ordered a hot dog. I wasn't sure whether to have a {4} snack first or go straight to the main food, but the queue was too long to wait. In the second half, our team came {5} a brilliant counter-attack and scored again. The opposing team tried to {6} the game in the final minutes, but our defenders held firm. At the final whistle, everyone stood up and cheered. My cousin turned to me and said, 'I {7} my mind about coming — this was absolutely worth it.' The team captain was given an {8} for most valuable player after the match. It was a truly {9} afternoon — one I will not forget for a long time. I am already planning to buy a season {10} for next year.",
+            "wordBank": [
+              "pastimes",
+              "doubt",
+              "incredible",
+              "starter",
+              "across",
+              "take over",
+              "made up",
+              "award",
+              "memorable",
+              "ticket"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "pastimes",
+                "explanation": "'Pastimes' are leisure activities — sport is a very popular one."
+              },
+              "2": {
+                "answer": "doubt",
+                "explanation": "'No doubt' expresses certainty — the fans' energy definitely made the experience unforgettable."
+              },
+              "3": {
+                "answer": "incredible",
+                "explanation": "'How incredible that goal was!' is an exclamation using How + adjective."
+              },
+              "4": {
+                "answer": "starter",
+                "explanation": "A 'starter' is a small first course — here used informally to mean a small snack eaten first."
+              },
+              "5": {
+                "answer": "across",
+                "explanation": "'Come across' means to find or produce unexpectedly — the team produced a surprise attack."
+              },
+              "6": {
+                "answer": "take over",
+                "explanation": "'Take over' means to become dominant — the opposing team tried to control the game."
+              },
+              "7": {
+                "answer": "made up",
+                "explanation": "'Make up one's mind' means to decide — the cousin is glad they decided to come."
+              },
+              "8": {
+                "answer": "award",
+                "explanation": "An 'award' is a prize — the most valuable player received one after the match."
+              },
+              "9": {
+                "answer": "memorable",
+                "explanation": "'Memorable' means worth remembering — the afternoon was one to remember."
+              },
+              "10": {
+                "answer": "ticket",
+                "explanation": "A 'season ticket' gives access to all home matches — the speaker plans to buy one."
+              }
+            }
+          },
+          {
+            "id": "m5_fb_p5",
+            "title": "Hobby Club Meeting",
+            "text": "Every Thursday evening, a group of friends meets at the local community centre to share their hobbies and interests. This week, they were all talking about their favourite {1}. Anna talked about her love of painting, while Karim described his passion for photography. Tom mentioned that he had recently come {2} a fantastic book about film-making at the library. 'It sounds {3},' said Anna. 'I'd love to know more about that.' The group then discussed what activity to try together next. 'Shall {4} try pottery?' suggested Layla. 'What {5} going to a cooking class instead?' said Karim. They could not make up their {6} for a while, but eventually decided on a photography walk in the local park. No {7}, the park would offer plenty of interesting subjects to photograph. They agreed to meet at the park gate the following Saturday. 'I suggest that we {8} at nine o'clock, before the crowds arrive,' said Tom. Everyone agreed. 'What a {9} idea — the morning light is perfect for photography,' said Anna. The group was buzzing with excitement, and it was clear that their shared love of {10} brought them all closer together.",
+            "wordBank": [
+              "pastimes",
+              "across",
+              "interesting",
+              "we",
+              "about",
+              "minds",
+              "doubt",
+              "meet",
+              "brilliant",
+              "hobbies"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "pastimes",
+                "explanation": "'Pastimes' are activities people enjoy in their free time — hobbies and interests."
+              },
+              "2": {
+                "answer": "across",
+                "explanation": "'Come across' means to find unexpectedly — Tom found the book by chance at the library."
+              },
+              "3": {
+                "answer": "interesting",
+                "explanation": "'It sounds interesting' is a phrase for expressing interest in something."
+              },
+              "4": {
+                "answer": "we",
+                "explanation": "'Shall we + base verb?' is the correct suggestion structure."
+              },
+              "5": {
+                "answer": "about",
+                "explanation": "'What about + verb-ing?' is a suggestion: What about going to a cooking class?"
+              },
+              "6": {
+                "answer": "minds",
+                "explanation": "'Make up their minds' — 'mind' is used with the possessive pronoun matching the subject."
+              },
+              "7": {
+                "answer": "doubt",
+                "explanation": "'No doubt' expresses certainty — the park would definitely provide good photo opportunities."
+              },
+              "8": {
+                "answer": "meet",
+                "explanation": "'I suggest that we + base verb' — the base verb 'meet' follows 'that we'."
+              },
+              "9": {
+                "answer": "brilliant",
+                "explanation": "'What a brilliant idea!' is an exclamation using What + a + adjective + noun."
+              },
+              "10": {
+                "answer": "hobbies",
+                "explanation": "'Hobbies' are leisure activities — their shared interests connected the group."
+              }
+            }
+          },
+          {
+            "id": "m5_fb_p6",
+            "title": "Making Plans for the Weekend",
+            "text": "On Friday afternoon, Maya texted her friends to suggest plans for the weekend. 'Why don't {1} go somewhere interesting tomorrow?' she wrote. Her friend Sami replied immediately: 'What {2} visiting the new circus? I've heard the {3} are extraordinary!' Maya was intrigued. She had come {4} a poster for the circus near the train station earlier that week. 'It {5} interesting,' she replied. 'Let's ask the others.' They decided to call a group meeting at Maya's house that evening to {6} a plan. Everyone arrived at seven o'clock, and the conversation was lively. 'I suggest that we {7} the tickets online tonight before they sell out,' said Sami. 'No {8}, they'll go fast on a Saturday.' Maya agreed and opened her laptop. There were still some seats available in the front row — perfect for watching the acrobats. She could not {9} her mind between the front-row tickets and the cheaper seats in the back. Eventually, she chose the front row. 'What a {10} idea this whole evening was!' said one friend as they all left, buzzing with anticipation for Saturday.",
+            "wordBank": [
+              "we",
+              "about",
+              "acrobats",
+              "across",
+              "sounds",
+              "make",
+              "book",
+              "doubt",
+              "make up",
+              "great"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "we",
+                "explanation": "'Why don't we + base verb?' is a suggestion: Why don't we go somewhere?"
+              },
+              "2": {
+                "answer": "about",
+                "explanation": "'What about + verb-ing?' is a suggestion: What about visiting the circus?"
+              },
+              "3": {
+                "answer": "acrobats",
+                "explanation": "'Acrobats' are circus performers who do physical feats — Sami heard they were extraordinary."
+              },
+              "4": {
+                "answer": "across",
+                "explanation": "'Come across' means to encounter by chance — Maya found the poster unexpectedly."
+              },
+              "5": {
+                "answer": "sounds",
+                "explanation": "'It sounds interesting' uses 'sounds' as the verb — a phrase for showing interest."
+              },
+              "6": {
+                "answer": "make",
+                "explanation": "'Make a plan' is the correct collocation — they gathered to create a plan together."
+              },
+              "7": {
+                "answer": "book",
+                "explanation": "'I suggest that we + base verb' — 'book' is the base verb meaning to reserve tickets."
+              },
+              "8": {
+                "answer": "doubt",
+                "explanation": "'No doubt' expresses certainty — the tickets would definitely sell out quickly."
+              },
+              "9": {
+                "answer": "make up",
+                "explanation": "'Make up one's mind' means to decide — she struggled to choose between seat options."
+              },
+              "10": {
+                "answer": "great",
+                "explanation": "'What a great idea!' is an exclamation using What + a + adjective + noun."
+              }
+            }
+          },
+          {
+            "id": "m5_fb_p7",
+            "title": "A Celebrity Interview",
+            "text": "In a recent magazine interview, the famous singer Lena talked about her personal life and favourite {1}. She said that despite her busy schedule, she always makes time for swimming and reading. 'These are my two greatest {2} outside of music,' she explained. She also revealed that she owns a private {3} and spends her summers sailing around the Mediterranean. 'How {4} that lifestyle must be!' exclaimed the interviewer. Lena smiled and said, 'No {5}, it is a privilege — but I also work very hard for it.' When asked about her music, Lena said she always writes her own {6}. 'The words of a song are just as important as the melody,' she said. She mentioned that she had recently won an {7} at an international music ceremony. 'I could not {8} my mind what to wear to the ceremony,' she laughed. The interviewer asked if Lena had any advice for young fans. 'I suggest that young people {9} across as many new experiences as possible,' she said. 'Try new things, explore different {10}, and never stop being curious.'",
+            "wordBank": [
+              "pastimes",
+              "hobbies",
+              "yacht",
+              "relaxing",
+              "doubt",
+              "lyrics",
+              "award",
+              "make up",
+              "come",
+              "pastimes"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "pastimes",
+                "explanation": "'Pastimes' are leisure activities — Lena talked about what she does in her free time."
+              },
+              "2": {
+                "answer": "hobbies",
+                "explanation": "'Hobbies' are regular leisure activities — swimming and reading are hers."
+              },
+              "3": {
+                "answer": "yacht",
+                "explanation": "A 'yacht' is a large pleasure boat — Lena owns one for summer sailing."
+              },
+              "4": {
+                "answer": "relaxing",
+                "explanation": "'How relaxing that lifestyle must be!' is an exclamation using How + adjective."
+              },
+              "5": {
+                "answer": "doubt",
+                "explanation": "'No doubt' expresses certainty — it is definitely a privilege."
+              },
+              "6": {
+                "answer": "lyrics",
+                "explanation": "'Lyrics' are the words of a song — Lena writes her own song words."
+              },
+              "7": {
+                "answer": "award",
+                "explanation": "An 'award' is a prize — Lena won one at a music ceremony."
+              },
+              "8": {
+                "answer": "make up",
+                "explanation": "'Make up one's mind' means to decide — she couldn't decide what to wear."
+              },
+              "9": {
+                "answer": "come",
+                "explanation": "'Come across' means to encounter — she advises young people to encounter new experiences."
+              },
+              "10": {
+                "answer": "pastimes",
+                "explanation": "'Pastimes' are activities — she encourages exploring different leisure activities."
+              }
+            }
+          },
+          {
+            "id": "m5_fb_p8",
+            "title": "Expressing Regret After Missing a Show",
+            "text": "Last week, my friend Yusuf missed the school talent show because he was ill. He was very upset about it the next day. 'I regret {1} the show,' he told me. 'I had been practising for weeks.' I tried to cheer him up. 'Perhaps the drama club will organise another {2} soon,' I said. 'No {3}, they will hold one again next term.' Yusuf nodded but still looked sad. 'What a {4} I couldn't be there — everyone said it was amazing.' He had come {5} a video of the performance online but said it wasn't the same as being there in person. 'I'm very sorry {6} you missed it,' I said. 'It sounds like it was a wonderful evening.' Yusuf told me that one performer had won an audience {7} for the most entertaining act. 'She danced to a song with very clever {8},' he said admiringly. We then began to talk about what to do to cheer him up. 'Shall {9} go to the cinema this evening?' I suggested. 'What about seeing a comedy — something to make us laugh?' Yusuf smiled at last. 'I don't {10} — you choose. That would really help me feel better.',",
+            "wordBank": [
+              "missing",
+              "performance",
+              "doubt",
+              "pity",
+              "across",
+              "that",
+              "award",
+              "lyrics",
+              "we",
+              "mind"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "missing",
+                "explanation": "'Regret + verb-ing' is used for past actions: I regret missing the show."
+              },
+              "2": {
+                "answer": "performance",
+                "explanation": "A 'performance' is a live show or act — the drama club could organise another one."
+              },
+              "3": {
+                "answer": "doubt",
+                "explanation": "'No doubt' expresses certainty — the club will definitely hold another show."
+              },
+              "4": {
+                "answer": "pity",
+                "explanation": "'What a pity!' is a fixed exclamation expressing disappointment."
+              },
+              "5": {
+                "answer": "across",
+                "explanation": "'Come across' means to find — Yusuf found a video of the show online."
+              },
+              "6": {
+                "answer": "that",
+                "explanation": "'I'm sorry that + clause' is the correct apology structure."
+              },
+              "7": {
+                "answer": "award",
+                "explanation": "An 'award' is a prize — the audience voted for the most entertaining act."
+              },
+              "8": {
+                "answer": "lyrics",
+                "explanation": "'Lyrics' are the words of a song — the performer danced to a song with clever words."
+              },
+              "9": {
+                "answer": "we",
+                "explanation": "'Shall we + base verb?' is a suggestion structure."
+              },
+              "10": {
+                "answer": "mind",
+                "explanation": "'I don't mind' expresses indifference — Yusuf has no preference and lets his friend choose."
+              }
+            }
+          },
+          {
+            "id": "m5_fb_p9",
+            "title": "A Day at the Funfair",
+            "text": "During the school holidays, a group of teenagers decided to spend the day at the local funfair. They had been talking about going for weeks and had finally {1} their minds to buy tickets. The funfair had rides, games, food stalls, and live entertainment. One of the highlights was a circus tent where {2} performed breathtaking stunts high above the audience. 'How {3} those performers are!' said one of the girls, watching with wide eyes. The group spent the afternoon trying different rides and eating snacks. As a {4} snack, they shared a plate of churros with chocolate sauce before moving on to the main food stalls. They came {5} a game stall offering a giant teddy bear as a prize — three of them tried but no one won. 'What a {6} nobody could win it!' laughed Tom. Later, a live band began to play on the outdoor stage. The music was catchy, and several people in the crowd already knew the {7}. The band's sound was so powerful it seemed to {8} the entire fairground. No {9}, they had been performing for years — their skill and confidence were remarkable. As the sun set, the group agreed that this had been a perfect day out. 'I suggest that we {10} this every year,' said Maya.",
+            "wordBank": [
+              "made up",
+              "acrobats",
+              "talented",
+              "starter",
+              "across",
+              "pity",
+              "lyrics",
+              "take over",
+              "doubt",
+              "do"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "made up",
+                "explanation": "'Make up one's mind' means to decide — they finally decided to buy tickets."
+              },
+              "2": {
+                "answer": "acrobats",
+                "explanation": "'Acrobats' are circus performers who do physical stunts."
+              },
+              "3": {
+                "answer": "talented",
+                "explanation": "'How talented those performers are!' is an exclamation using How + adjective."
+              },
+              "4": {
+                "answer": "starter",
+                "explanation": "A 'starter' is the first course or snack — used here informally before the main food."
+              },
+              "5": {
+                "answer": "across",
+                "explanation": "'Come across' means to find or encounter — they found the game stall unexpectedly."
+              },
+              "6": {
+                "answer": "pity",
+                "explanation": "'What a pity nobody could win it!' expresses disappointment using What a + noun."
+              },
+              "7": {
+                "answer": "lyrics",
+                "explanation": "'Lyrics' are the words of a song — the crowd knew the words and could sing along."
+              },
+              "8": {
+                "answer": "take over",
+                "explanation": "'Take over' means to dominate — the band's sound filled and dominated the fairground."
+              },
+              "9": {
+                "answer": "doubt",
+                "explanation": "'No doubt' expresses certainty — they had clearly been performing for a long time."
+              },
+              "10": {
+                "answer": "do",
+                "explanation": "'I suggest that we + base verb' — 'do' (meaning to do this activity) is the base verb."
+              }
+            }
+          },
+          {
+            "id": "m5_fb_p10",
+            "title": "Planning the Perfect Evening Out",
+            "text": "After a long working week, Sara and her colleagues decided to organise a group evening out. They all agreed that spending time together doing fun {1} would help everyone relax. However, they could not make up their {2} about where to go. 'Shall {3} try the new rooftop restaurant downtown?' asked one colleague. 'I've heard the food is fantastic.' Another replied, 'What {4} going to the theatre instead? There's a new musical on.' Sara spoke up: 'I don't {5} — both sound good to me.' Eventually, they agreed to start with dinner and then go to the theatre. At the restaurant, Sara ordered the soup as a {6} and then a {7} pasta dish for the main course. 'It sounds {8},' said a colleague who was also vegetarian. 'I'll have the same.' The meal was wonderful, and the conversation was lively. After dinner, they walked to the theatre just in time. The musical was spectacular — the actors were talented, the costumes were colourful, and the {9} of every song were poetic and moving. One of the lead actors had come {10} in several international competitions before landing this role. At the end, the whole theatre gave a standing ovation. 'What a perfect evening!' said Sara, and everyone agreed.",
+            "wordBank": [
+              "pastimes",
+              "minds",
+              "we",
+              "about",
+              "mind",
+              "starter",
+              "vegetarian",
+              "interesting",
+              "lyrics",
+              "across"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "pastimes",
+                "explanation": "'Pastimes' are leisure activities — social outings are a common pastime."
+              },
+              "2": {
+                "answer": "minds",
+                "explanation": "'Make up their minds' — plural subject requires 'minds'."
+              },
+              "3": {
+                "answer": "we",
+                "explanation": "'Shall we + base verb?' is a suggestion structure."
+              },
+              "4": {
+                "answer": "about",
+                "explanation": "'What about + verb-ing?' is a suggestion: What about going to the theatre?"
+              },
+              "5": {
+                "answer": "mind",
+                "explanation": "'I don't mind' expresses indifference — Sara has no preference between the options."
+              },
+              "6": {
+                "answer": "starter",
+                "explanation": "A 'starter' is the first course of a meal — soup ordered before the main dish."
+              },
+              "7": {
+                "answer": "vegetarian",
+                "explanation": "'Vegetarian' pasta contains no meat — Sara chose a meat-free main course."
+              },
+              "8": {
+                "answer": "interesting",
+                "explanation": "'It sounds interesting' is a phrase for showing interest in something."
+              },
+              "9": {
+                "answer": "lyrics",
+                "explanation": "'Lyrics' are the words of a song — the musical's song words were poetic."
+              },
+              "10": {
+                "answer": "across",
+                "explanation": "'Come across' — here the actor had appeared (come across) in competitions before this role."
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "tenses": [
+      {
+        "id": "m5_ten_01",
+        "title": "Correct Form — Entertainment",
+        "instruction": "Read each paragraph. Fill in each blank with the correct word or expression.",
+        "paragraphs": [
+          {
+            "id": "m5_ten_01_p1",
+            "title": "A Concert to Remember",
+            "text": "The concert that Sara {1}(attend) last weekend was absolutely amazing. The singer had written all the {2}(lyric) himself, which made the songs feel very personal. Sara could not stop {3}(sing) along because she knew every word. She {4}(come across) his music by chance a few months earlier and had been {5}(listen) to his albums ever since.",
+            "blanks": {
+              "1": {
+                "answer": "attended",
+                "explanation": "Simple past for a completed past action: Sara attended."
+              },
+              "2": {
+                "answer": "lyrics",
+                "explanation": "Plural noun: the words of a song are called lyrics."
+              },
+              "3": {
+                "answer": "singing",
+                "explanation": "After 'could not stop', use the gerund: stop singing."
+              },
+              "4": {
+                "answer": "had come across",
+                "explanation": "Past perfect for an earlier past action: she had come across his music before she started listening."
+              },
+              "5": {
+                "answer": "listening",
+                "explanation": "Past perfect progressive: had been listening to his albums."
+              }
+            }
+          },
+          {
+            "id": "m5_ten_01_p2",
+            "title": "Changing Pastimes",
+            "text": "Many people find that their {1}(pastime) change as they get older. Tom {2}(use) to spend most of his free time gaming, but he recently {3}(take up) rock climbing. He says it is far more exciting than {4}(sit) in front of a screen all day. His friends are always {5}(suggest) new activities for him to try.",
+            "blanks": {
+              "1": {
+                "answer": "pastimes",
+                "explanation": "Plural noun: the hobbies or leisure activities someone enjoys are called pastimes."
+              },
+              "2": {
+                "answer": "used",
+                "explanation": "'Used to' describes a past habit: he used to spend time gaming."
+              },
+              "3": {
+                "answer": "took up",
+                "explanation": "Simple past phrasal verb: he took up rock climbing (started a new hobby)."
+              },
+              "4": {
+                "answer": "sitting",
+                "explanation": "Gerund after 'than': more exciting than sitting in front of a screen."
+              },
+              "5": {
+                "answer": "suggesting",
+                "explanation": "Present progressive: his friends are always suggesting activities."
+              }
+            }
+          },
+          {
+            "id": "m5_ten_01_p3",
+            "title": "Dinner at a Restaurant",
+            "text": "Karim and his friends {1}(decide) to go to a new restaurant last Saturday. When they {2}(arrive), the place was busy and they had to wait for a table. Karim ordered a {3}(vegetable) starter while his friend chose grilled fish. The food {4}(serve) hot and the portions were generous. They all agreed it was one of the best meals they had ever {5}(have).",
+            "blanks": {
+              "1": {
+                "answer": "decided",
+                "explanation": "Simple past for a completed action: they decided to go."
+              },
+              "2": {
+                "answer": "arrived",
+                "explanation": "Simple past in a time clause: when they arrived."
+              },
+              "3": {
+                "answer": "vegetarian",
+                "explanation": "Adjective describing food without meat: a vegetarian starter."
+              },
+              "4": {
+                "answer": "was served",
+                "explanation": "Simple past passive: the food was served hot."
+              },
+              "5": {
+                "answer": "had",
+                "explanation": "Past perfect after superlative: the best meal they had ever had."
+              }
+            }
+          },
+          {
+            "id": "m5_ten_01_p4",
+            "title": "A Film Award",
+            "text": "The film festival {1}(hold) in the city last month attracted thousands of visitors. The best film {2}(award) was given to a young director from a small town. Critics who {3}(see) the film said it was one of the most original works they had ever {4}(watch). The audience was so moved that many people {5}(remain) in their seats long after the film ended.",
+            "blanks": {
+              "1": {
+                "answer": "held",
+                "explanation": "Simple past passive: the festival was held / held in the city."
+              },
+              "2": {
+                "answer": "award",
+                "explanation": "Noun: a prize given in recognition of achievement is called an award."
+              },
+              "3": {
+                "answer": "saw",
+                "explanation": "Simple past in a relative clause: critics who saw the film."
+              },
+              "4": {
+                "answer": "watched",
+                "explanation": "Past perfect after superlative: the most original work they had ever watched."
+              },
+              "5": {
+                "answer": "remained",
+                "explanation": "Simple past: many people remained in their seats."
+              }
+            }
+          },
+          {
+            "id": "m5_ten_01_p5",
+            "title": "The Circus Acrobats",
+            "text": "The circus that {1}(visit) our town last summer was truly spectacular. The {2}(acrobat) performed their acts with incredible skill and bravery. The crowd {3}(gasp) every time a performer leaped through the air. One performer who {4}(train) for over fifteen years was able to balance on a wire while {5}(play) the violin.",
+            "blanks": {
+              "1": {
+                "answer": "visited",
+                "explanation": "Simple past in a relative clause: the circus that visited our town."
+              },
+              "2": {
+                "answer": "acrobats",
+                "explanation": "Plural noun: performers who do gymnastic stunts are called acrobats."
+              },
+              "3": {
+                "answer": "gasped",
+                "explanation": "Simple past: the crowd gasped in surprise."
+              },
+              "4": {
+                "answer": "had trained",
+                "explanation": "Past perfect to show an earlier action: a performer who had trained for fifteen years."
+              },
+              "5": {
+                "answer": "playing",
+                "explanation": "Present participle in simultaneous action: while playing the violin."
+              }
+            }
+          },
+          {
+            "id": "m5_ten_01_p6",
+            "title": "Screens Taking Over",
+            "text": "Mobile phones and tablets have {1}(take over) much of the time young people used to spend on outdoor activities. Many parents worry that their children {2}(spend) too many hours in front of screens every day. Research has {3}(show) that excessive screen time can affect sleep and concentration. Experts recommend {4}(limit) screen time and {5}(encourage) young people to take up physical hobbies.",
+            "blanks": {
+              "1": {
+                "answer": "taken over",
+                "explanation": "Present perfect: have taken over — describes a change that has happened up to now."
+              },
+              "2": {
+                "answer": "are spending",
+                "explanation": "Present progressive: parents worry that children are spending too much time."
+              },
+              "3": {
+                "answer": "shown",
+                "explanation": "Present perfect: research has shown (past participle of show)."
+              },
+              "4": {
+                "answer": "limiting",
+                "explanation": "Gerund after 'recommend': experts recommend limiting screen time."
+              },
+              "5": {
+                "answer": "encouraging",
+                "explanation": "Gerund parallel to 'limiting': recommend limiting... and encouraging."
+              }
+            }
+          },
+          {
+            "id": "m5_ten_01_p7",
+            "title": "Winning an Award",
+            "text": "Winning an award for his short film was something Tom had always {1}(dream) of. He had been {2}(work) on the film for over two years before {3}(submit) it to the festival. When his name {4}(call) on stage, he was completely surprised and could barely speak. He thanked everyone who had {5}(support) him throughout the long process.",
+            "blanks": {
+              "1": {
+                "answer": "dreamed",
+                "explanation": "Past perfect: something Tom had always dreamed of."
+              },
+              "2": {
+                "answer": "working",
+                "explanation": "Past perfect progressive: he had been working on the film."
+              },
+              "3": {
+                "answer": "submitting",
+                "explanation": "Gerund after the preposition 'before': before submitting it."
+              },
+              "4": {
+                "answer": "was called",
+                "explanation": "Simple past passive: when his name was called on stage."
+              },
+              "5": {
+                "answer": "supported",
+                "explanation": "Past perfect: everyone who had supported him."
+              }
+            }
+          },
+          {
+            "id": "m5_ten_01_p8",
+            "title": "Missing the School Play",
+            "text": "Nadia was very disappointed because she had {1}(miss) the school play. She had been {2}(look forward to) the show for weeks but forgot to buy a ticket. She apologised to her friend Sara, who had a main role. Sara said she understood but wished Nadia {3}(remember) to book earlier. Nadia offered to help with the {4}(prepare) for next year's performance. Sara was pleased that Nadia was still {5}(interest) in the drama club.",
+            "blanks": {
+              "1": {
+                "answer": "missed",
+                "explanation": "Past perfect: she had missed the school play (it happened before her disappointment)."
+              },
+              "2": {
+                "answer": "looking forward to",
+                "explanation": "Past perfect progressive: she had been looking forward to the show."
+              },
+              "3": {
+                "answer": "had remembered",
+                "explanation": "Past perfect in a wish clause: she wished Nadia had remembered."
+              },
+              "4": {
+                "answer": "preparation",
+                "explanation": "Noun form of prepare: the preparation for next year's performance."
+              },
+              "5": {
+                "answer": "interested",
+                "explanation": "Adjective: interested in the drama club (not interesting — that describes the thing, not the person)."
+              }
+            }
+          },
+          {
+            "id": "m5_ten_01_p9",
+            "title": "A Yacht Trip",
+            "text": "Omar's uncle owns a beautiful yacht which he {1}(sail) around the Mediterranean every summer. Last year, Omar {2}(invite) to spend a week on board during the school holidays. He {3}(come across) beautiful islands that most tourists never visit. One evening, while the yacht {4}(anchor) in a quiet bay, Omar sat on deck and {5}(watch) the sun set over the sea.",
+            "blanks": {
+              "1": {
+                "answer": "sails",
+                "explanation": "Simple present for a habitual action: he sails it every summer."
+              },
+              "2": {
+                "answer": "was invited",
+                "explanation": "Simple past passive: Omar was invited to spend a week on board."
+              },
+              "3": {
+                "answer": "came across",
+                "explanation": "Simple past phrasal verb: he came across beautiful islands."
+              },
+              "4": {
+                "answer": "was anchored",
+                "explanation": "Past simple passive in a time clause: while the yacht was anchored."
+              },
+              "5": {
+                "answer": "watched",
+                "explanation": "Simple past: Omar watched the sun set."
+              }
+            }
+          },
+          {
+            "id": "m5_ten_01_p10",
+            "title": "Making Up Your Mind",
+            "text": "{1}(choose) what to do in your free time can sometimes be difficult. Rania spent almost an hour {2}(try) to make up her mind about what to do. In the end, she {3}(decide) to go to a music workshop because she had always wanted to learn about {4}(compose). The teacher who {5}(run) the workshop was very encouraging and helped Rania discover a new passion.",
+            "blanks": {
+              "1": {
+                "answer": "Choosing",
+                "explanation": "Gerund used as subject noun: Choosing what to do can be difficult."
+              },
+              "2": {
+                "answer": "trying",
+                "explanation": "Present participle after 'spent': she spent an hour trying to decide."
+              },
+              "3": {
+                "answer": "decided",
+                "explanation": "Simple past: she decided to go to the workshop."
+              },
+              "4": {
+                "answer": "composition",
+                "explanation": "Noun form of compose: the art of writing music is called composition."
+              },
+              "5": {
+                "answer": "ran",
+                "explanation": "Simple past in a relative clause: the teacher who ran the workshop."
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "rearrange": [
+      {
+        "id": "m5_rear_01",
+        "title": "Rearrange — Entertainment",
+        "instruction": "Rearrange the words to form correct sentences.",
+        "questions": [
+          {
+            "id": "m5_rear_01_q1",
+            "words": [
+              "go",
+              "Why",
+              "we",
+              "beach",
+              "don't",
+              "the",
+              "to"
+            ],
+            "answer": "Why don't we go to the beach",
+            "explanation": "'Why don't we + base verb?' is a suggestion: Why don't we go to the beach?"
+          },
+          {
+            "id": "m5_rear_01_q2",
+            "words": [
+              "a",
+              "What",
+              "wonderful",
+              "concert",
+              "it",
+              "was"
+            ],
+            "answer": "What a wonderful concert it was",
+            "explanation": "Exclamation: What + a + adjective + noun + it was!"
+          },
+          {
+            "id": "m5_rear_01_q3",
+            "words": [
+              "the",
+              "missing",
+              "regret",
+              "I",
+              "match"
+            ],
+            "answer": "I regret missing the match",
+            "explanation": "'Regret + verb-ing': I regret missing the match."
+          },
+          {
+            "id": "m5_rear_01_q4",
+            "words": [
+              "interesting",
+              "It",
+              "sounds",
+              "very"
+            ],
+            "answer": "It sounds very interesting",
+            "explanation": "'It sounds interesting' expresses interest in a topic or idea."
+          },
+          {
+            "id": "m5_rear_01_q5",
+            "words": [
+              "we",
+              "cinema",
+              "Shall",
+              "to",
+              "go",
+              "the"
+            ],
+            "answer": "Shall we go to the cinema",
+            "explanation": "'Shall we + base verb?' is a suggestion: Shall we go to the cinema?"
+          },
+          {
+            "id": "m5_rear_01_q6",
+            "words": [
+              "about",
+              "going",
+              "What",
+              "zoo",
+              "the",
+              "to"
+            ],
+            "answer": "What about going to the zoo",
+            "explanation": "'What about + verb-ing?' is a suggestion: What about going to the zoo?"
+          },
+          {
+            "id": "m5_rear_01_q7",
+            "words": [
+              "sorry",
+              "I'm",
+              "I",
+              "missed",
+              "that",
+              "concert",
+              "the"
+            ],
+            "answer": "I'm sorry that I missed the concert",
+            "explanation": "'I'm sorry that + clause' expresses apology."
+          },
+          {
+            "id": "m5_rear_01_q8",
+            "words": [
+              "doubt",
+              "film",
+              "No",
+              "will",
+              "an",
+              "this",
+              "win",
+              "award"
+            ],
+            "answer": "No doubt this film will win an award",
+            "explanation": "'No doubt + sentence' expresses strong certainty."
+          },
+          {
+            "id": "m5_rear_01_q9",
+            "words": [
+              "we",
+              "Let's",
+              "fun",
+              "visit",
+              "fair",
+              "the"
+            ],
+            "answer": "Let's visit the fun fair",
+            "explanation": "'Let's + base verb' is a suggestion: Let's visit the fun fair."
+          },
+          {
+            "id": "m5_rear_01_q10",
+            "words": [
+              "more",
+              "know",
+              "I'd",
+              "about",
+              "to",
+              "acrobats",
+              "like"
+            ],
+            "answer": "I'd like to know more about acrobats",
+            "explanation": "'I'd like to know more about...' expresses interest in a topic."
+          }
+        ]
+      }
+    ],
+    "mcq": [
+      {
+        "id": "m5_mcq_01",
+        "title": "Grammar MCQ — Entertainment",
+        "instruction": "Choose the correct answer.",
+        "questions": [
+          {
+            "id": "m5_mcq_01_q1",
+            "question": "Which sentence makes a correct suggestion?",
+            "options": [
+              "What about to go to the cinema?",
+              "What about going to the cinema?",
+              "What about we go to the cinema?",
+              "What about go to the cinema?"
+            ],
+            "answer": 1,
+            "explanation": "'What about + verb-ing' is the correct structure: What about going to the cinema?"
+          },
+          {
+            "id": "m5_mcq_01_q2",
+            "question": "Which sentence expresses certainty?",
+            "options": [
+              "Maybe she will come.",
+              "Perhaps he stayed home.",
+              "No doubt she will win the award.",
+              "He might be late."
+            ],
+            "answer": 2,
+            "explanation": "'No doubt' expresses strong certainty. The others (maybe, perhaps, might) express uncertainty."
+          },
+          {
+            "id": "m5_mcq_01_q3",
+            "question": "I regret _____ that film. It was terrible.",
+            "options": [
+              "to watch",
+              "watch",
+              "watched",
+              "watching"
+            ],
+            "answer": 3,
+            "explanation": "'Regret + verb-ing' is used for past actions: I regret watching that film."
+          },
+          {
+            "id": "m5_mcq_01_q4",
+            "question": "Which exclamation is correctly formed?",
+            "options": [
+              "How wonderful concert!",
+              "What wonderful concert!",
+              "What a wonderful concert!",
+              "How a wonderful concert!"
+            ],
+            "answer": 2,
+            "explanation": "'What + a/an + adjective + noun!' is the correct exclamation structure."
+          },
+          {
+            "id": "m5_mcq_01_q5",
+            "question": "Which sentence correctly expresses indifference?",
+            "options": [
+              "I'm very interested in that film.",
+              "It sounds fascinating.",
+              "I don't mind which restaurant we go to.",
+              "I'd love to know more about it."
+            ],
+            "answer": 2,
+            "explanation": "'I don't mind' expresses indifference — the speaker has no preference."
+          },
+          {
+            "id": "m5_mcq_01_q6",
+            "question": "Choose the correct suggestion: '_____ visit the museum this weekend.'",
+            "options": [
+              "Shall we",
+              "Let's",
+              "Why we don't",
+              "What about"
+            ],
+            "answer": 1,
+            "explanation": "'Let's + base verb' is correct: Let's visit the museum. The other options need restructuring."
+          },
+          {
+            "id": "m5_mcq_01_q7",
+            "question": "Which sentence uses 'come across' correctly?",
+            "options": [
+              "I came across to the stadium.",
+              "She came across an old friend at the market.",
+              "They came across going to the cinema.",
+              "He came across very quickly."
+            ],
+            "answer": 1,
+            "explanation": "'Come across' means to meet or find unexpectedly: She came across an old friend."
+          },
+          {
+            "id": "m5_mcq_01_q8",
+            "question": "I'm sorry _____ I couldn't attend your concert.",
+            "options": [
+              "because",
+              "for",
+              "that",
+              "about"
+            ],
+            "answer": 2,
+            "explanation": "'I'm sorry that + clause' is the correct apology structure."
+          },
+          {
+            "id": "m5_mcq_01_q9",
+            "question": "Which sentence expresses satisfaction?",
+            "options": [
+              "What a pity we missed it!",
+              "This is just what I needed.",
+              "I regret coming here.",
+              "Maybe it will be better next time."
+            ],
+            "answer": 1,
+            "explanation": "'This is just what I needed' expresses complete satisfaction with the situation."
+          },
+          {
+            "id": "m5_mcq_01_q10",
+            "question": "The _____ performed amazing tricks high above the crowd at the circus.",
+            "options": [
+              "acrobats",
+              "lyrics",
+              "starters",
+              "yachts"
+            ],
+            "answer": 0,
+            "explanation": "'Acrobats' are performers who do physical feats — they would perform at a circus."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "m5_voc_01",
+        "title": "Vocabulary in Context — Entertainment",
+        "instruction": "Choose the word that best fits each sentence.",
+        "questions": [
+          {
+            "id": "m5_voc_01_q1",
+            "question": "She couldn't _____ — she kept changing her mind about which film to watch.",
+            "options": [
+              "come across",
+              "take over",
+              "make up her mind",
+              "give up"
+            ],
+            "answer": 2,
+            "explanation": "'Make up her mind' means to decide — she was unable to decide which film to choose."
+          },
+          {
+            "id": "m5_voc_01_q2",
+            "question": "The film won several international _____ including Best Picture.",
+            "options": [
+              "lyrics",
+              "pastimes",
+              "awards",
+              "acrobats"
+            ],
+            "answer": 2,
+            "explanation": "'Awards' are prizes given for achievement — films win awards at ceremonies like the Oscars."
+          },
+          {
+            "id": "m5_voc_01_q3",
+            "question": "I _____ an old friend at the stadium — what a surprise!",
+            "options": [
+              "came across",
+              "took over",
+              "looked forward to",
+              "gave up"
+            ],
+            "answer": 0,
+            "explanation": "'Came across' means met unexpectedly — the speaker was surprised to see an old friend."
+          },
+          {
+            "id": "m5_voc_01_q4",
+            "question": "Reading and painting are two of her favourite _____.",
+            "options": [
+              "awards",
+              "pastimes",
+              "starters",
+              "yachts"
+            ],
+            "answer": 1,
+            "explanation": "'Pastimes' are activities people enjoy in their free time, like reading and painting."
+          },
+          {
+            "id": "m5_voc_01_q5",
+            "question": "Digital streaming is beginning to _____ traditional cinema.",
+            "options": [
+              "come across",
+              "make up",
+              "take over",
+              "run away"
+            ],
+            "answer": 2,
+            "explanation": "'Take over' means to become dominant and replace something — streaming is replacing cinema."
+          },
+          {
+            "id": "m5_voc_01_q6",
+            "question": "She memorised all the _____ of the song before the karaoke night.",
+            "options": [
+              "awards",
+              "starters",
+              "lyrics",
+              "yachts"
+            ],
+            "answer": 2,
+            "explanation": "'Lyrics' are the words of a song — she learned the words before singing."
+          },
+          {
+            "id": "m5_voc_01_q7",
+            "question": "The celebrity relaxed on her private _____ during the summer holiday.",
+            "options": [
+              "acrobat",
+              "starter",
+              "award",
+              "yacht"
+            ],
+            "answer": 3,
+            "explanation": "A 'yacht' is a large pleasure boat — celebrities often holiday on private yachts."
+          },
+          {
+            "id": "m5_voc_01_q8",
+            "question": "For _____, the waiter brought us a plate of olives and bread.",
+            "options": [
+              "dessert",
+              "starter",
+              "award",
+              "lyrics"
+            ],
+            "answer": 1,
+            "explanation": "A 'starter' is the first course of a meal — served at the beginning before the main."
+          },
+          {
+            "id": "m5_voc_01_q9",
+            "question": "The _____ at the circus balanced on each other's shoulders without falling.",
+            "options": [
+              "acrobats",
+              "yachts",
+              "lyrics",
+              "pastimes"
+            ],
+            "answer": 0,
+            "explanation": "'Acrobats' are circus performers who do physical balancing feats."
+          },
+          {
+            "id": "m5_voc_01_q10",
+            "question": "She ordered the _____ pizza because she doesn't eat any meat or fish.",
+            "options": [
+              "barbecued",
+              "garlic",
+              "vegetarian",
+              "award-winning"
+            ],
+            "answer": 2,
+            "explanation": "'Vegetarian' food contains no meat or fish — suitable for someone who avoids animal products."
+          }
+        ]
+      }
+    ],
+    "synonyms": [
+      {
+        "id": "m5_syn_01",
+        "title": "Synonyms — Entertainment",
+        "instruction": "Choose the word closest in meaning.",
+        "questions": [
+          {
+            "id": "m5_syn_01_q1",
+            "question": "Choose the synonym of 'pastimes'.",
+            "options": [
+              "obligations",
+              "duties",
+              "hobbies",
+              "chores"
+            ],
+            "answer": 2,
+            "explanation": "'Hobbies' is a synonym of 'pastimes' — both refer to enjoyable leisure activities."
+          },
+          {
+            "id": "m5_syn_01_q2",
+            "question": "Choose the synonym of 'award'.",
+            "options": [
+              "punishment",
+              "failure",
+              "prize",
+              "defeat"
+            ],
+            "answer": 2,
+            "explanation": "'Prize' is a synonym of 'award' — both are given in recognition of achievement."
+          },
+          {
+            "id": "m5_syn_01_q3",
+            "question": "Choose the synonym of 'to come across'.",
+            "options": [
+              "to avoid",
+              "to plan",
+              "to encounter",
+              "to regret"
+            ],
+            "answer": 2,
+            "explanation": "'To encounter' is a synonym of 'to come across' — both mean to meet or find unexpectedly."
+          },
+          {
+            "id": "m5_syn_01_q4",
+            "question": "Choose the synonym of 'starter'.",
+            "options": [
+              "main course",
+              "dessert",
+              "appetiser",
+              "beverage"
+            ],
+            "answer": 2,
+            "explanation": "'Appetiser' is a synonym of 'starter' — both refer to the first course of a meal."
+          },
+          {
+            "id": "m5_syn_01_q5",
+            "question": "Choose the synonym of 'to make up one's mind'.",
+            "options": [
+              "to hesitate",
+              "to forget",
+              "to decide",
+              "to regret"
+            ],
+            "answer": 2,
+            "explanation": "'To decide' is a synonym of 'to make up one's mind' — both mean to reach a conclusion."
+          },
+          {
+            "id": "m5_syn_01_q6",
+            "question": "Choose the synonym of 'lyrics'.",
+            "options": [
+              "melody",
+              "rhythm",
+              "words",
+              "instruments"
+            ],
+            "answer": 2,
+            "explanation": "'Words' is a synonym of 'lyrics' — lyrics are the words of a song."
+          },
+          {
+            "id": "m5_syn_01_q7",
+            "question": "Choose the synonym of 'yacht'.",
+            "options": [
+              "train",
+              "bicycle",
+              "vessel",
+              "lorry"
+            ],
+            "answer": 2,
+            "explanation": "'Vessel' is a synonym of 'yacht' — both can refer to a boat used for travel or pleasure."
+          },
+          {
+            "id": "m5_syn_01_q8",
+            "question": "Choose the synonym of 'acrobats'.",
+            "options": [
+              "musicians",
+              "gymnasts",
+              "directors",
+              "authors"
+            ],
+            "answer": 1,
+            "explanation": "'Gymnasts' is a synonym of 'acrobats' — both perform physical feats requiring balance and agility."
+          },
+          {
+            "id": "m5_syn_01_q9",
+            "question": "Choose the synonym of 'to take over'.",
+            "options": [
+              "to surrender",
+              "to dominate",
+              "to avoid",
+              "to forget"
+            ],
+            "answer": 1,
+            "explanation": "'To dominate' is a synonym of 'to take over' — both mean to become the most powerful or important."
+          },
+          {
+            "id": "m5_syn_01_q10",
+            "question": "Choose the synonym of 'vegetarian'.",
+            "options": [
+              "carnivorous",
+              "meat-based",
+              "plant-based",
+              "flavoured"
+            ],
+            "answer": 2,
+            "explanation": "'Plant-based' is a synonym of 'vegetarian' — both describe food without meat or animal products."
+          }
+        ]
+      }
+    ],
+    "antonyms": [
+      {
+        "id": "m5_ant_01",
+        "title": "Antonyms — Entertainment",
+        "instruction": "Choose the word opposite in meaning.",
+        "questions": [
+          {
+            "id": "m5_ant_01_q1",
+            "question": "Choose the antonym of 'vegetarian'.",
+            "options": [
+              "meat-free",
+              "plant-based",
+              "organic",
+              "meat-based"
+            ],
+            "answer": 3,
+            "explanation": "'Meat-based' is the opposite of 'vegetarian' — vegetarian food excludes meat."
+          },
+          {
+            "id": "m5_ant_01_q2",
+            "question": "Choose the antonym of 'starter'.",
+            "options": [
+              "appetiser",
+              "first course",
+              "dessert",
+              "entrée"
+            ],
+            "answer": 2,
+            "explanation": "'Dessert' (the last course) is the opposite of 'starter' (the first course)."
+          },
+          {
+            "id": "m5_ant_01_q3",
+            "question": "Choose the antonym of 'I'm interested in'.",
+            "options": [
+              "I'd like to know more",
+              "It sounds fascinating",
+              "I don't care about",
+              "I'm curious about"
+            ],
+            "answer": 2,
+            "explanation": "'I don't care about' expresses indifference — the opposite of being interested."
+          },
+          {
+            "id": "m5_ant_01_q4",
+            "question": "Choose the antonym of 'pastimes'.",
+            "options": [
+              "hobbies",
+              "pursuits",
+              "duties",
+              "leisure"
+            ],
+            "answer": 2,
+            "explanation": "'Duties' are obligations — the opposite of pastimes which are voluntary leisure activities."
+          },
+          {
+            "id": "m5_ant_01_q5",
+            "question": "Choose the antonym of 'to make up one's mind'.",
+            "options": [
+              "to decide",
+              "to resolve",
+              "to choose",
+              "to hesitate"
+            ],
+            "answer": 3,
+            "explanation": "'To hesitate' means to be undecided — the opposite of making up one's mind."
+          },
+          {
+            "id": "m5_ant_01_q6",
+            "question": "Choose the antonym of 'no doubt' (expressing certainty).",
+            "options": [
+              "certainly",
+              "definitely",
+              "perhaps",
+              "surely"
+            ],
+            "answer": 2,
+            "explanation": "'Perhaps' expresses uncertainty — the opposite of 'no doubt' which expresses certainty."
+          },
+          {
+            "id": "m5_ant_01_q7",
+            "question": "Choose the antonym of 'award'.",
+            "options": [
+              "prize",
+              "trophy",
+              "penalty",
+              "honour"
+            ],
+            "answer": 2,
+            "explanation": "'Penalty' is the opposite of 'award' — a penalty is a punishment, while an award is a recognition."
+          },
+          {
+            "id": "m5_ant_01_q8",
+            "question": "Choose the antonym of 'to take over'.",
+            "options": [
+              "to replace",
+              "to dominate",
+              "to surrender",
+              "to overtake"
+            ],
+            "answer": 2,
+            "explanation": "'To surrender' means to give up control — the opposite of taking over."
+          },
+          {
+            "id": "m5_ant_01_q9",
+            "question": "Choose the antonym of 'to come across' (meet unexpectedly).",
+            "options": [
+              "to encounter",
+              "to run into",
+              "to avoid",
+              "to stumble upon"
+            ],
+            "answer": 2,
+            "explanation": "'To avoid' means to deliberately stay away from — the opposite of coming across someone."
+          },
+          {
+            "id": "m5_ant_01_q10",
+            "question": "Choose the antonym of 'indoors' (activities done inside).",
+            "options": [
+              "inside",
+              "interior",
+              "outdoors",
+              "sheltered"
+            ],
+            "answer": 2,
+            "explanation": "'Outdoors' refers to activities done outside — the opposite of indoors."
+          }
+        ]
+      }
+    ],
+    "errorCorrection": [
+      {
+        "id": "m5_err_01",
+        "title": "Error Correction — Entertainment Grammar",
+        "instruction": "Each sentence has ONE error. Find and correct it.",
+        "questions": [
+          {
+            "id": "m5_err_01_q1",
+            "sentence": "I regret to miss the concert last night.",
+            "correction": "I regret missing the concert last night.",
+            "explanation": "'Regret' for a past action is followed by a gerund, not 'to + infinitive': I regret missing."
+          },
+          {
+            "id": "m5_err_01_q2",
+            "sentence": "What wonderful film it was!",
+            "correction": "What a wonderful film it was!",
+            "explanation": "'What' exclamations need 'a/an' before a singular countable noun: What a wonderful film!"
+          },
+          {
+            "id": "m5_err_01_q3",
+            "sentence": "Why don't we to go to the zoo?",
+            "correction": "Why don't we go to the zoo?",
+            "explanation": "After 'Why don't we', use the base verb without 'to': Why don't we go?"
+          },
+          {
+            "id": "m5_err_01_q4",
+            "sentence": "No doubt maybe she will win the prize.",
+            "correction": "No doubt she will win the prize.",
+            "explanation": "'No doubt' already expresses certainty. Do not combine it with 'maybe' which expresses uncertainty — they contradict each other."
+          },
+          {
+            "id": "m5_err_01_q5",
+            "sentence": "I'm interested to learn more about acrobats.",
+            "correction": "I'm interested in learning more about acrobats.",
+            "explanation": "'Interested in + verb-ing' is the correct structure, not 'interested to + infinitive'."
+          },
+          {
+            "id": "m5_err_01_q6",
+            "sentence": "What about go to the circus tonight?",
+            "correction": "What about going to the circus tonight?",
+            "explanation": "'What about + verb-ing' is correct — the verb must be in the -ing form."
+          },
+          {
+            "id": "m5_err_01_q7",
+            "sentence": "I'm sorry for I couldn't attend your party.",
+            "correction": "I'm sorry that I couldn't attend your party.",
+            "explanation": "'I'm sorry that + clause' is the correct structure — use 'that', not 'for'."
+          },
+          {
+            "id": "m5_err_01_q8",
+            "sentence": "She regrets not to see the film when it was in cinemas.",
+            "correction": "She regrets not seeing the film when it was in cinemas.",
+            "explanation": "'Regret + not + verb-ing' is correct — use the gerund, not 'to + infinitive'."
+          },
+          {
+            "id": "m5_err_01_q9",
+            "sentence": "How a beautiful performance that was!",
+            "correction": "What a beautiful performance that was!",
+            "explanation": "'What + a/an + adjective + noun!' is the correct structure. 'How' is not used with 'a/an'."
+          },
+          {
+            "id": "m5_err_01_q10",
+            "sentence": "I suggest that we going to the museum.",
+            "correction": "I suggest that we go to the museum.",
+            "explanation": "'I suggest that + subject + base verb' — the verb stays in base form after 'that', not the -ing form."
+          }
+        ]
+      }
+    ],
+    "mixedReview": [
+      {
+        "id": "m5_mix_01",
+        "title": "Mixed Review — Module 5",
+        "instruction": "Answer these mixed questions covering Module 5.",
+        "questions": [
+          {
+            "id": "m5_mix_01_q1",
+            "question": "Which word means 'activities people enjoy in their free time'?",
+            "options": [
+              "awards",
+              "lyrics",
+              "pastimes",
+              "acrobats"
+            ],
+            "answer": 2,
+            "explanation": "'Pastimes' are leisure activities people enjoy, such as reading, cycling, or going to the cinema."
+          },
+          {
+            "id": "m5_mix_01_q2",
+            "question": "Which sentence expresses indifference?",
+            "options": [
+              "I'd love to see that film!",
+              "It sounds fascinating.",
+              "I don't mind which restaurant we go to.",
+              "I'm very interested in that."
+            ],
+            "answer": 2,
+            "explanation": "'I don't mind' expresses indifference — the speaker has no strong preference."
+          },
+          {
+            "id": "m5_mix_01_q3",
+            "question": "Complete: '_____ we visit the museum this weekend?'",
+            "options": [
+              "Let",
+              "Shall",
+              "What",
+              "Why"
+            ],
+            "answer": 1,
+            "explanation": "'Shall we + base verb?' is a suggestion: Shall we visit the museum?"
+          },
+          {
+            "id": "m5_mix_01_q4",
+            "question": "Which exclamation is correctly formed?",
+            "options": [
+              "How amazing performance!",
+              "What amazing performance!",
+              "What an amazing performance!",
+              "How an amazing performance!"
+            ],
+            "answer": 2,
+            "explanation": "'What + a/an + adjective + noun!' — 'performance' starts with a vowel sound, so we use 'an': What an amazing performance!"
+          },
+          {
+            "id": "m5_mix_01_q5",
+            "question": "In Finding Nemo, what does Marlin's journey show?",
+            "options": [
+              "That the ocean is too dangerous for fish",
+              "That parental love can overcome any obstacle",
+              "That children should never disobey",
+              "That animated films always win awards"
+            ],
+            "answer": 1,
+            "explanation": "Finding Nemo shows that parental love can overcome any obstacle — Marlin crosses the ocean to find his son."
+          },
+          {
+            "id": "m5_mix_01_q6",
+            "question": "Which sentence correctly expresses regret?",
+            "options": [
+              "I regret to miss your concert.",
+              "I regret missing your concert.",
+              "I regret that missing your concert.",
+              "I regret miss your concert."
+            ],
+            "answer": 1,
+            "explanation": "'Regret + verb-ing' is the correct form for expressing regret about a past action."
+          },
+          {
+            "id": "m5_mix_01_q7",
+            "question": "What type of food is 'vegetarian'?",
+            "options": [
+              "Food with no sugar",
+              "Food with no salt",
+              "Food with no meat",
+              "Food with no dairy"
+            ],
+            "answer": 2,
+            "explanation": "'Vegetarian' food contains no meat or fish — it is plant-based."
+          },
+          {
+            "id": "m5_mix_01_q8",
+            "question": "Which grammar structure is used to make a suggestion?",
+            "options": [
+              "I regret + verb-ing",
+              "No doubt + sentence",
+              "Let's + base verb",
+              "I'm sorry that + clause"
+            ],
+            "answer": 2,
+            "explanation": "'Let's + base verb' is a suggestion structure: Let's go to the cinema."
+          },
+          {
+            "id": "m5_mix_01_q9",
+            "question": "Beyoncé practises yoga every morning to _____.",
+            "options": [
+              "improve her singing",
+              "stay calm and focused",
+              "prepare for photo shoots",
+              "learn new dance moves"
+            ],
+            "answer": 1,
+            "explanation": "Beyoncé says 'I practise yoga every morning to stay calm and focused'."
+          },
+          {
+            "id": "m5_mix_01_q10",
+            "question": "Which word means 'the words of a song'?",
+            "options": [
+              "awards",
+              "acrobats",
+              "lyrics",
+              "starters"
+            ],
+            "answer": 2,
+            "explanation": "'Lyrics' are the words of a song — singers memorise the lyrics before performing."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "entries": [
+    {
+      "word": "analyse",
+      "partOfSpeech": "verb",
+      "definition": "To examine methodically and in detail the constitution or structure of something, typically for the purpose of explanation and interpretation.",
+      "example": "Students are required to analyse the poem and explain its themes.",
+      "synonyms": ["examine", "study", "investigate", "evaluate"],
+      "antonyms": ["ignore", "overlook"],
+      "translation": "يحلل"
+    },
+    {
+      "word": "argue",
+      "partOfSpeech": "verb",
+      "definition": "To present reasons or evidence in support of an idea, action, or theory, typically with the aim of persuading others.",
+      "example": "The essay argues that technology has transformed modern education.",
+      "synonyms": ["contend", "claim", "assert", "maintain"],
+      "antonyms": ["concede", "agree"],
+      "translation": "يجادل / يتناقش"
+    },
+    {
+      "word": "comprehension",
+      "partOfSpeech": "noun",
+      "definition": "The ability to understand something; an exercise testing understanding of a written passage.",
+      "example": "Good reading comprehension is essential for academic success.",
+      "synonyms": ["understanding", "grasp", "knowledge", "insight"],
+      "antonyms": ["ignorance", "confusion", "misunderstanding"],
+      "translation": "الفهم / الاستيعاب"
+    },
+    {
+      "word": "concise",
+      "partOfSpeech": "adjective",
+      "definition": "Giving a lot of information clearly and in a few words; brief but comprehensive.",
+      "example": "The teacher asked for a concise summary of the chapter.",
+      "synonyms": ["brief", "succinct", "terse", "compact"],
+      "antonyms": ["lengthy", "verbose", "wordy", "long-winded"],
+      "translation": "موجز / مختصر"
+    },
+    {
+      "word": "contradict",
+      "partOfSpeech": "verb",
+      "definition": "To deny the truth of a statement by asserting the opposite; to be in conflict with.",
+      "example": "Her actions contradicted everything she had said earlier.",
+      "synonyms": ["deny", "oppose", "challenge", "refute"],
+      "antonyms": ["confirm", "support", "agree", "corroborate"],
+      "translation": "يتناقض مع / يدحض"
+    },
+    {
+      "word": "dynamic",
+      "partOfSpeech": "adjective",
+      "definition": "Characterised by constant change, activity, or progress; positive in attitude and full of energy.",
+      "example": "The dynamic curriculum adapts to students' individual learning needs.",
+      "synonyms": ["active", "energetic", "vigorous", "evolving"],
+      "antonyms": ["static", "fixed", "inert", "stagnant"],
+      "translation": "ديناميكي / نشط"
+    },
+    {
+      "word": "elaborate",
+      "partOfSpeech": "verb",
+      "definition": "To develop or present a theory, plan, or explanation in further detail.",
+      "example": "Could you elaborate on your answer to make your argument clearer?",
+      "synonyms": ["expand", "explain", "detail", "develop"],
+      "antonyms": ["simplify", "condense", "summarise"],
+      "translation": "يوضح / يشرح بالتفصيل"
+    },
+    {
+      "word": "evaluate",
+      "partOfSpeech": "verb",
+      "definition": "To form an idea of the amount, number, or value of something; to assess.",
+      "example": "The committee will evaluate all submitted proposals before making a decision.",
+      "synonyms": ["assess", "appraise", "judge", "review"],
+      "antonyms": ["ignore", "disregard"],
+      "translation": "يقيّم"
+    },
+    {
+      "word": "explicit",
+      "partOfSpeech": "adjective",
+      "definition": "Stated clearly and in detail, leaving no room for confusion or doubt.",
+      "example": "The instructions were explicit and easy to follow.",
+      "synonyms": ["clear", "definite", "direct", "unambiguous"],
+      "antonyms": ["implicit", "vague", "ambiguous", "indirect"],
+      "translation": "صريح / واضح"
+    },
+    {
+      "word": "hypothesis",
+      "partOfSpeech": "noun",
+      "definition": "A supposition or proposed explanation made on the basis of limited evidence as a starting point for further investigation.",
+      "example": "The scientist presented a hypothesis that required extensive testing.",
+      "synonyms": ["theory", "supposition", "assumption", "proposition"],
+      "antonyms": ["fact", "certainty", "proof"],
+      "translation": "فرضية"
+    },
+    {
+      "word": "implicit",
+      "partOfSpeech": "adjective",
+      "definition": "Suggested though not directly expressed; not stated outright.",
+      "example": "There was an implicit understanding between the two colleagues.",
+      "synonyms": ["implied", "inferred", "unstated", "indirect"],
+      "antonyms": ["explicit", "direct", "stated", "clear"],
+      "translation": "ضمني / غير مباشر"
+    },
+    {
+      "word": "infer",
+      "partOfSpeech": "verb",
+      "definition": "To deduce or conclude information from evidence and reasoning rather than from explicit statements.",
+      "example": "From the tone of the letter, we can infer that the writer was unhappy.",
+      "synonyms": ["deduce", "conclude", "gather", "derive"],
+      "antonyms": ["state", "declare", "assert"],
+      "translation": "يستنتج / يستنبط"
+    },
+    {
+      "word": "mitigate",
+      "partOfSpeech": "verb",
+      "definition": "To make less severe, serious, or painful; to lessen the negative impact of something.",
+      "example": "Several measures were introduced to mitigate the effects of pollution.",
+      "synonyms": ["reduce", "lessen", "ease", "alleviate"],
+      "antonyms": ["worsen", "aggravate", "intensify", "exacerbate"],
+      "translation": "يخفف / يقلل من حدة"
+    },
+    {
+      "word": "perspective",
+      "partOfSpeech": "noun",
+      "definition": "A particular attitude towards or way of regarding something; a point of view.",
+      "example": "Reading widely gives students a broader perspective on global issues.",
+      "synonyms": ["viewpoint", "standpoint", "outlook", "position"],
+      "antonyms": [],
+      "translation": "منظور / وجهة نظر"
+    },
+    {
+      "word": "prevalent",
+      "partOfSpeech": "adjective",
+      "definition": "Widespread in a particular area or at a particular time; common.",
+      "example": "Social media use has become prevalent among young people worldwide.",
+      "synonyms": ["widespread", "common", "frequent", "pervasive"],
+      "antonyms": ["rare", "uncommon", "infrequent", "unusual"],
+      "translation": "شائع / منتشر"
+    },
+    {
+      "word": "significant",
+      "partOfSpeech": "adjective",
+      "definition": "Sufficiently great or important to be worthy of attention; noteworthy.",
+      "example": "The research produced significant findings that changed medical practice.",
+      "synonyms": ["important", "notable", "considerable", "meaningful"],
+      "antonyms": ["insignificant", "trivial", "minor", "negligible"],
+      "translation": "مهم / ذو دلالة"
+    },
+    {
+      "word": "subjective",
+      "partOfSpeech": "adjective",
+      "definition": "Based on or influenced by personal feelings, tastes, or opinions rather than facts.",
+      "example": "Marking creative writing is often subjective, as different readers respond differently.",
+      "synonyms": ["personal", "individual", "biased", "opinionated"],
+      "antonyms": ["objective", "impartial", "factual", "unbiased"],
+      "translation": "ذاتي / شخصي"
+    },
+    {
+      "word": "sustain",
+      "partOfSpeech": "verb",
+      "definition": "To strengthen or support physically or mentally; to cause to continue for an extended period.",
+      "example": "It is difficult to sustain concentration during a long examination.",
+      "synonyms": ["maintain", "support", "uphold", "continue"],
+      "antonyms": ["abandon", "neglect", "stop", "cease"],
+      "translation": "يدعم / يحافظ على"
+    },
+    {
+      "word": "ubiquitous",
+      "partOfSpeech": "adjective",
+      "definition": "Present, appearing, or found everywhere simultaneously.",
+      "example": "Smartphones have become ubiquitous in modern society.",
+      "synonyms": ["widespread", "universal", "pervasive", "omnipresent"],
+      "antonyms": ["rare", "absent", "scarce", "limited"],
+      "translation": "في كل مكان / منتشر في كل مكان"
+    },
+    {
+      "word": "valid",
+      "partOfSpeech": "adjective",
+      "definition": "Actually supporting the intended point or claim; having a sound basis in logic or fact.",
+      "example": "The student raised a valid point during the class discussion.",
+      "synonyms": ["sound", "legitimate", "justifiable", "well-founded"],
+      "antonyms": ["invalid", "unsound", "unjustified", "flawed"],
+      "translation": "صحيح / مبرر"
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "id": "module1",
+  "title": "Module 1 — Family Life",
+  "description": "Explore family relationships, household responsibilities, the generation gap, pocket money, and safety at home.",
+  "learningObjectives": [
+    "Identify and describe different types of families (nuclear, extended, large, small)",
+    "Use question words (who, what, when, where, how, why) correctly",
+    "Form comparatives and superlatives for short and long adjectives",
+    "Use compound adjectives with hyphens correctly",
+    "Express equality using as + adjective + as",
+    "Contrast two ideas using while and whereas"
+  ],
+  "vocabulary": [
+    { "word": "supportive", "partOfSpeech": "adjective", "definition": "Giving help, encouragement, or emotional backing.", "example": "Her parents were very supportive when she failed her exam.", "synonyms": ["helpful", "encouraging", "caring"], "antonyms": ["unsupportive", "indifferent", "harsh"] },
+    { "word": "severe", "partOfSpeech": "adjective", "definition": "Very strict or harsh in attitude or treatment.", "example": "His father was severe and rarely allowed him to go out.", "synonyms": ["strict", "harsh", "stern"], "antonyms": ["lenient", "easy-going", "mild"] },
+    { "word": "easy-going", "partOfSpeech": "adjective", "definition": "Relaxed and tolerant; not easily worried.", "example": "Sally's mother is easy-going and lets her make her own decisions.", "synonyms": ["relaxed", "laid-back", "tolerant"], "antonyms": ["strict", "severe", "uptight"] },
+    { "word": "miserable", "partOfSpeech": "adjective", "definition": "Very unhappy or uncomfortable.", "example": "Peter felt miserable after his parents' divorce.", "synonyms": ["unhappy", "wretched", "sad"], "antonyms": ["happy", "joyful", "content"] },
+    { "word": "divorce", "partOfSpeech": "noun", "definition": "The legal ending of a marriage.", "example": "After the divorce, the children lived with their mother.", "synonyms": ["separation", "split"], "antonyms": ["marriage", "union", "reconciliation"] },
+    { "word": "afford", "partOfSpeech": "verb", "definition": "To have enough money to pay for something.", "example": "His family could not afford to send him to a private school.", "synonyms": ["manage", "bear"], "antonyms": [] },
+    { "word": "conservative", "partOfSpeech": "adjective", "definition": "Holding traditional values; resistant to change.", "example": "Her conservative parents did not allow her to stay out late.", "synonyms": ["traditional", "conventional"], "antonyms": ["liberal", "progressive"] },
+    { "word": "allowance", "partOfSpeech": "noun", "definition": "A fixed amount of money given regularly to a child.", "example": "His weekly allowance was spent on stationery.", "synonyms": ["pocket money", "stipend"], "antonyms": [] },
+    { "word": "overspending", "partOfSpeech": "noun", "definition": "Spending more money than is intended.", "example": "His father worried about his overspending.", "synonyms": ["extravagance", "waste"], "antonyms": ["saving", "frugality"] },
+    { "word": "hazard", "partOfSpeech": "noun", "definition": "A danger or risk.", "example": "Electric cables on the floor are a serious hazard.", "synonyms": ["danger", "risk", "threat"], "antonyms": ["safety", "security"] }
+  ],
+  "grammar": [
+    {
+      "title": "Question Words",
+      "explanation": "Question words ask for specific types of information.",
+      "rules": ["who → person", "what → object or thing", "when → time", "where → place", "how → manner or degree", "why → reason"],
+      "examples": ["Who is the most supportive person in your family?", "Where did Peter go after the divorce?", "Why did Jane sneak out?"]
+    },
+    {
+      "title": "Comparatives and Superlatives",
+      "explanation": "Comparatives compare two things; superlatives compare one with all others.",
+      "rules": ["Short adjectives: add -er / the + -est → tall → taller → the tallest", "Long adjectives: more / the most → interesting → more interesting → the most interesting", "Irregular: good → better → the best / bad → worse → the worst"],
+      "examples": ["His father is stricter than his mother.", "She is the most supportive person in the family."]
+    },
+    {
+      "title": "Compound Adjectives",
+      "explanation": "Compound adjectives join two words with a hyphen to describe a noun.",
+      "rules": ["Adjective + Noun+ed: high-heeled, kind-hearted", "Adjective + Gerund: hard-working, easy-going", "Adverb + Past participle: well-made, well-known"],
+      "examples": ["She is a hard-working student.", "He is a broad-minded father."]
+    },
+    {
+      "title": "As + Adjective + As (Equality)",
+      "explanation": "Used to show that two things are equal.",
+      "rules": ["Structure: as + adjective + as", "Negative: not as + adjective + as"],
+      "examples": ["He is as old as me.", "I spend as much money as her."]
+    },
+    {
+      "title": "While / Whereas (Contrast)",
+      "explanation": "Used to contrast two opposite ideas.",
+      "rules": ["While and whereas connect two contrasting clauses", "Use a comma when the contrast clause comes first"],
+      "examples": ["His father is lenient whereas his mother is strict.", "While Peter lives in a nuclear family, Linda grew up in an extended family."]
+    }
+  ],
+  "exercises": {
+    "reading": [
+      {
+        "id": "m1_read_01",
+        "title": "Three Teens and Their Families",
+        "passage": "Peter is fourteen years old and lives with his mother. His parents divorced three years ago and he found it very difficult at first. He felt miserable and confused. However, his mother has always been very supportive and she always finds time to listen to his problems. Peter says that although his family is small, it is a happy one.\n\nLinda comes from a large extended family. She lives with her parents, two brothers, her grandmother, and her uncle's family. It can be noisy and crowded, but Linda loves it. She says that there is always someone to help her with her homework or to cheer her up when she is sad. Her grandmother's wisdom has taught her a lot about life.\n\nSally's situation is different from both Peter and Linda. Her parents are severe and very conservative. They do not allow her to go out with friends in the evenings or wear high-heeled shoes to parties. Sally sometimes feels that her parents do not understand teenage life. She wishes they could be a little more easy-going. Despite their strictness, Sally knows they love her and only want what is best for her.",
+        "questions": [
+          { "id": "m1_read_01_q1", "question": "How did Peter feel when his parents first divorced?", "options": ["Happy and relieved", "Miserable and confused", "Angry and violent", "Indifferent and calm"], "answer": 1, "explanation": "The passage clearly states that Peter 'felt miserable and confused' after his parents' divorce." },
+          { "id": "m1_read_01_q2", "question": "What does Linda say is the advantage of living in a large family?", "options": ["She has a large bedroom", "There is always someone to help or cheer her up", "Her parents give her more pocket money", "She never has to do chores"], "answer": 1, "explanation": "Linda says 'there is always someone to help her with her homework or to cheer her up'." },
+          { "id": "m1_read_01_q3", "question": "What does Sally wish about her parents?", "options": ["That they would give her more allowance", "That they could be more easy-going", "That they would move to a bigger house", "That they would choose her school"], "answer": 1, "explanation": "Sally 'wishes they could be a little more easy-going'." },
+          { "id": "m1_read_01_q4", "question": "Which word best describes Peter's mother?", "options": ["Severe", "Conservative", "Supportive", "Miserable"], "answer": 2, "explanation": "Peter's mother is described as 'very supportive'." },
+          { "id": "m1_read_01_q5", "question": "What type of family does Peter live in?", "options": ["Extended family", "Nuclear family", "Large family", "Orphanage"], "answer": 1, "explanation": "Peter lives with just his mother — a small nuclear family." }
+        ]
+      },
+      {
+        "id": "m1_read_02",
+        "title": "Safety at Home — Animal Bites",
+        "passage": "Most people think that their homes are safe places, but in reality there are many hazards we fail to notice. One common danger that many families overlook is the risk of animal bites, particularly from dogs and cats.\n\nResearch shows that dogs which are chained outdoors and kept in isolation are three times more likely to bite than dogs kept inside the home. Isolation makes dogs aggressive and fearful. Owners who supervise their pets and allow them to socialise with people reduce this risk significantly.\n\nCats may seem harmless, but studies show that sixty per cent of cat bites become infected if they are not treated immediately. A cat bite can introduce bacteria deep into the skin. Experts advise that any animal bite should be cleaned with water immediately and then treated by a doctor.\n\nThe lesson is clear: owning a pet is a responsibility. Proper care, regular attention, and good supervision can prevent most accidents and keep the whole family safe.",
+        "questions": [
+          { "id": "m1_read_02_q1", "question": "Dogs chained outdoors are how many times more likely to bite?", "options": ["Twice", "Three times", "Four times", "Five times"], "answer": 1, "explanation": "The passage states dogs chained outdoors 'are three times more likely to bite'." },
+          { "id": "m1_read_02_q2", "question": "Why do isolated dogs become aggressive?", "options": ["Because they are poorly fed", "Because they are old", "Because isolation makes them aggressive and fearful", "Because they are trained to attack"], "answer": 2, "explanation": "'Isolation makes dogs aggressive and fearful'." },
+          { "id": "m1_read_02_q3", "question": "What percentage of cat bites become infected if untreated?", "options": ["30%", "40%", "50%", "60%"], "answer": 3, "explanation": "'Sixty per cent of cat bites become infected if they are not treated immediately'." },
+          { "id": "m1_read_02_q4", "question": "What should you do first after an animal bite?", "options": ["Go to hospital immediately", "Clean it with water", "Apply cream", "Ignore it if it's small"], "answer": 1, "explanation": "Experts advise 'any animal bite should be cleaned with water immediately'." },
+          { "id": "m1_read_02_q5", "question": "What is the main message of the passage?", "options": ["Pets should be kept outside", "Owning a pet requires proper care and responsibility", "Dogs are more dangerous than cats", "Children should not play with animals"], "answer": 1, "explanation": "The passage concludes 'owning a pet is a responsibility' requiring proper care." }
+        ]
+      }
+    ],
+    "fillBlanks": [
+      {
+        "id": "m1_fb_01",
+        "title": "Family Life — Fill in the Blanks",
+        "instruction": "Complete each paragraph using the correct words from the word bank provided.",
+        "paragraphs": [
+          {
+            "id": "m1_fb_p1",
+            "title": "Peter's Family After the Divorce",
+            "text": "Peter is fourteen years old and lives in a small {1} family with just his mother. Three years ago, his parents went through a painful {2} that turned his world upside down. At first, he felt completely {3} and could not concentrate at school. He struggled to {4} why his family had to change so suddenly. Luckily, his mother was incredibly {5} and always found time to sit with him and listen. She never dismissed his feelings and would {6} him warmly whenever he seemed upset. Peter's teachers also noticed how {7} he had become and reached out to help. Over time, he learned to {8} the new situation and found comfort in his close friendships. He now believes that a small family can be just as {9} as a large one if there is love and communication. Peter often says his mother is the most {10} person he has ever known.",
+            "wordBank": ["loving", "nuclear", "caring", "divorce", "accept", "hug", "supportive", "miserable", "understand", "withdrawn"],
+            "blanks": {
+              "1": { "answer": "nuclear", "explanation": "A 'nuclear family' consists of parents and children only — here, just Peter and his mother." },
+              "2": { "answer": "divorce", "explanation": "'Divorce' is the legal ending of a marriage." },
+              "3": { "answer": "miserable", "explanation": "'Miserable' means deeply unhappy — Peter's emotional state after the divorce." },
+              "4": { "answer": "understand", "explanation": "Peter struggled to understand why the change happened — a natural reaction for a child." },
+              "5": { "answer": "supportive", "explanation": "'Supportive' means giving help and encouragement, which his mother provided." },
+              "6": { "answer": "hug", "explanation": "A physical gesture of comfort — his mother would hug him when he seemed sad." },
+              "7": { "answer": "withdrawn", "explanation": "'Withdrawn' means quiet and detached — how Peter appeared to his teachers." },
+              "8": { "answer": "accept", "explanation": "Peter gradually learned to accept the new family situation." },
+              "9": { "answer": "loving", "explanation": "'Loving' describes a warm, affectionate family — Peter's conclusion about small families." },
+              "10": { "answer": "caring", "explanation": "'Caring' means showing concern for others — the quality Peter most admires in his mother." }
+            }
+          },
+          {
+            "id": "m1_fb_p2",
+            "title": "Linda's Large Extended Family",
+            "text": "Linda comes from a large {1} family that includes her parents, two brothers, her grandmother, and her uncle's family. The house is often {2} and full of activity, but Linda genuinely enjoys every moment of it. Her grandmother is the wisest and most {3} member of the household, always offering good advice. When Linda feels {4} or upset, there is always a relative nearby to cheer her up. Her uncle tells the {5} jokes she has ever heard, and his laughter fills the whole house. Linda's mother is a {6} cook who prepares meals for the entire family every evening. Although the house has little {7}, Linda has never felt lonely for a single day. She believes that growing up with so many relatives has made her a more {8} and understanding person. Her father always says that a family that eats together {9} together. Linda agrees and feels deeply {10} for the family she was born into.",
+            "wordBank": ["funniest", "extended", "grateful", "stays", "noisy", "experienced", "privacy", "tolerant", "sad", "talented"],
+            "blanks": {
+              "1": { "answer": "extended", "explanation": "An 'extended family' includes relatives beyond just parents and children." },
+              "2": { "answer": "noisy", "explanation": "A busy household with many people is naturally 'noisy'." },
+              "3": { "answer": "experienced", "explanation": "The grandmother is described as wise and 'experienced' — having lived through much." },
+              "4": { "answer": "sad", "explanation": "When Linda feels 'sad', relatives are always there to help." },
+              "5": { "answer": "funniest", "explanation": "Superlative form — her uncle tells the 'funniest' jokes she has heard." },
+              "6": { "answer": "talented", "explanation": "Her mother is a 'talented' cook — skilled and capable in the kitchen." },
+              "7": { "answer": "privacy", "explanation": "With so many people in one house, there is little personal 'privacy'." },
+              "8": { "answer": "tolerant", "explanation": "Living with many different personalities makes someone more 'tolerant'." },
+              "9": { "answer": "stays", "explanation": "The saying is 'a family that eats together stays together' — a common proverb." },
+              "10": { "answer": "grateful", "explanation": "'Grateful' means feeling thankful — Linda appreciates her family deeply." }
+            }
+          },
+          {
+            "id": "m1_fb_p3",
+            "title": "Sally's Strict and Conservative Parents",
+            "text": "Sally is sixteen years old and lives with her parents, who are known for being very {1} about household rules. Her parents hold strong traditional values and are considered quite {2} in their outlook on life. They do not allow Sally to go out with friends on {3} evenings or to attend late-night parties. Her father believes that a young girl should always be home before {4} o'clock at night. Her mother agrees and says that these rules show how much they {5} their daughter. Sally sometimes finds it difficult to {6} why her friends have so much more freedom than she does. She often feels {7} about the gap between her life and that of her classmates. Despite this, she knows deep down that her parents only want what is {8} for her. She wishes they could be a little more {9} and trust her to make her own decisions. Sally hopes that one day her parents will {10} that she is now mature enough to take responsibility for herself.",
+            "wordBank": ["evenings", "conservative", "strict", "realise", "care for", "understand", "frustrated", "eight", "easy-going", "best"],
+            "blanks": {
+              "1": { "answer": "strict", "explanation": "'Strict' means having firm rules and enforcing them — describing Sally's parents." },
+              "2": { "answer": "conservative", "explanation": "'Conservative' describes people who hold traditional values and resist change." },
+              "3": { "answer": "evenings", "explanation": "Sally is not allowed to go out on school 'evenings' — a common parental rule." },
+              "4": { "answer": "eight", "explanation": "Her father sets a curfew of 'eight' o'clock — an early deadline showing strictness." },
+              "5": { "answer": "care for", "explanation": "The parents say the rules show how much they 'care for' their daughter." },
+              "6": { "answer": "understand", "explanation": "Sally struggles to 'understand' why her friends have more freedom." },
+              "7": { "answer": "frustrated", "explanation": "'Frustrated' means feeling annoyed by an inability to change something." },
+              "8": { "answer": "best", "explanation": "Parents act in what they believe is 'best' for their child." },
+              "9": { "answer": "easy-going", "explanation": "'Easy-going' means relaxed and tolerant — the opposite of strict." },
+              "10": { "answer": "realise", "explanation": "Sally hopes her parents will 'realise' she is mature enough for more freedom." }
+            }
+          },
+          {
+            "id": "m1_fb_p4",
+            "title": "Pocket Money and Financial Responsibility",
+            "text": "Tom's father was growing increasingly worried about his son's {1}, which had become a serious problem. Every week, Tom would spend his entire {2} within two days and then ask for more. His father decided it was time to teach Tom the true {3} of money. He sat Tom down and explained that the family could not {4} to keep giving him extra cash every time he ran out. Tom's older sister was a good {5} — she always saved part of her allowance and never bought things on impulse. Their father told Tom to write a weekly {6} before spending anything, listing his needs and wants separately. He also encouraged Tom to start a small {7} jar where he could put aside coins each day. Slowly, Tom began to {8} his spending habits and stopped buying unnecessary items. By the end of the month, he was proud to discover he still had money {9}. His father praised him and said that learning to manage money was one of the most important {10} a young person could develop.",
+            "wordBank": ["overspending", "remaining", "value", "savings", "role model", "budget", "afford", "allowance", "change", "skills"],
+            "blanks": {
+              "1": { "answer": "overspending", "explanation": "'Overspending' means spending more money than is intended or available." },
+              "2": { "answer": "allowance", "explanation": "An 'allowance' is a fixed regular amount of money given to a child." },
+              "3": { "answer": "value", "explanation": "Teaching the 'value' of money means understanding its worth and importance." },
+              "4": { "answer": "afford", "explanation": "'Afford' means to have enough money for something — here, they cannot keep giving extra." },
+              "5": { "answer": "role model", "explanation": "A 'role model' is someone whose behaviour is worth copying — the sister's good habits." },
+              "6": { "answer": "budget", "explanation": "A 'budget' is a plan for how to spend money — a key financial skill." },
+              "7": { "answer": "savings", "explanation": "A 'savings' jar is where you put aside money regularly to accumulate funds." },
+              "8": { "answer": "change", "explanation": "Tom began to 'change' his spending habits — a positive shift in behaviour." },
+              "9": { "answer": "remaining", "explanation": "'Remaining' means left over — Tom was pleased to have money left at month's end." },
+              "10": { "answer": "skills", "explanation": "Financial management is described as one of the most important 'skills' to learn." }
+            }
+          },
+          {
+            "id": "m1_fb_p5",
+            "title": "Jane Sneaks Out — Consequences and Trust",
+            "text": "Jane had always been a well-behaved student, but one Friday evening she made a decision she would later {1}. Without telling her parents, she quietly {2} out of the house to meet her friends at a café in the city centre. She told herself it was only for an hour and that her parents would never {3}. However, her neighbour saw her leaving and mentioned it to her mother the next morning. Jane felt deeply {4} when her parents confronted her calmly but seriously. Her father explained that the problem was not where she had gone, but that she had {5} to him and her mother. He said that trust between parents and children must never be {6} by dishonesty. Her mother added that if Jane had simply {7} permission, they might have agreed. Jane apologised sincerely and {8} to be honest from that day forward. Her parents decided not to punish her harshly, but instead reduced her {9} as a reminder that actions have {10}.",
+            "wordBank": ["promised", "consequences", "regret", "asked for", "broken", "sneaked", "lied", "embarrassed", "notice", "allowance"],
+            "blanks": {
+              "1": { "answer": "regret", "explanation": "'Regret' means to feel sorry about a past action — Jane would later regret her decision." },
+              "2": { "answer": "sneaked", "explanation": "'Sneaked out' means to leave secretly without permission." },
+              "3": { "answer": "notice", "explanation": "Jane assumed her parents would not 'notice' she was gone." },
+              "4": { "answer": "embarrassed", "explanation": "'Embarrassed' means feeling ashamed when confronted — Jane's emotional reaction." },
+              "5": { "answer": "lied", "explanation": "Jane had 'lied' to her parents by hiding her plans from them." },
+              "6": { "answer": "broken", "explanation": "Trust should never be 'broken' — damaged or destroyed by dishonesty." },
+              "7": { "answer": "asked for", "explanation": "If Jane had 'asked for' permission, her parents might have said yes." },
+              "8": { "answer": "promised", "explanation": "Jane 'promised' to be honest — a verbal commitment to change behaviour." },
+              "9": { "answer": "allowance", "explanation": "Her parents reduced her 'allowance' as a mild but meaningful consequence." },
+              "10": { "answer": "consequences", "explanation": "'Consequences' are the results of actions — the lesson her parents wanted to teach." }
+            }
+          },
+          {
+            "id": "m1_fb_p6",
+            "title": "Comparing Two Families",
+            "text": "Peter and Linda come from very different family {1}, yet both feel loved and supported in their own ways. Peter lives in a small nuclear family with just his mother, whereas Linda lives in a large {2} family with many relatives under one roof. Peter's home is much {3} than Linda's, but he says the quietness gives him space to think and study. Linda's house, on the other hand, is the most {4} place she knows, but she finds the energy exciting rather than tiring. Peter's mother is {5} with him about rules, while Linda's parents give her slightly more {6}. Both mothers, however, are equally {7} and always encourage their children to do their best. Peter believes his family is as {8} as any large family because love does not depend on size. Linda agrees and says that what matters most is not the number of people in a home, but the {9} that exists between them. Both teenagers feel {10} to have families who genuinely care about their happiness and future.",
+            "wordBank": ["structures", "freedom", "extended", "lively", "strict", "comfortable", "caring", "fortunate", "bond", "quieter"],
+            "blanks": {
+              "1": { "answer": "structures", "explanation": "'Family structures' refers to the different types and arrangements of families." },
+              "2": { "answer": "extended", "explanation": "An 'extended family' includes grandparents, uncles, aunts, and cousins." },
+              "3": { "answer": "quieter", "explanation": "Comparative of 'quiet' — Peter's home is 'quieter' than Linda's busy household." },
+              "4": { "answer": "lively", "explanation": "'Lively' means full of energy and activity — describing Linda's noisy home." },
+              "5": { "answer": "strict", "explanation": "Peter's mother is 'strict' — she enforces clear rules." },
+              "6": { "answer": "freedom", "explanation": "'Freedom' here means more independence and fewer restrictions." },
+              "7": { "answer": "caring", "explanation": "Both mothers are equally 'caring' — showing love and concern for their children." },
+              "8": { "answer": "comfortable", "explanation": "Peter's family is as 'comfortable' as a large one — equally at ease and happy." },
+              "9": { "answer": "bond", "explanation": "A 'bond' is a strong emotional connection — what truly makes a family." },
+              "10": { "answer": "fortunate", "explanation": "'Fortunate' means lucky — both teenagers feel lucky to have caring families." }
+            }
+          },
+          {
+            "id": "m1_fb_p7",
+            "title": "The Generation Gap",
+            "text": "The {1} gap is a term used to describe the differences in attitudes and values between parents and their children. In many families, parents grew up in a more {2} environment where strict rules and discipline were the norm. Today's teenagers, however, are exposed to a much wider {3} of ideas through social media, television, and the internet. This difference in experience can lead to {4} and disagreements at home. Sally's parents, for example, cannot always {5} why she wants to spend so much time online or dress in modern styles. Sally, in turn, sometimes feels that her parents are old-{6} and unable to understand the world she lives in. However, communication is the most {7} tool for bridging this gap. When Sally {8} her feelings calmly and honestly, her parents listen more carefully than she expected. Her father even admitted that he sometimes {9} with how fast the world is changing. Experts say that families who talk {10} are far more likely to overcome generational differences and grow stronger together.",
+            "wordBank": ["fashioned", "struggles", "important", "openly", "conservative", "explains", "generation", "conflicts", "range", "understand"],
+            "blanks": {
+              "1": { "answer": "generation", "explanation": "The 'generation gap' refers to differences between age groups in values and attitudes." },
+              "2": { "answer": "conservative", "explanation": "A 'conservative' environment emphasises traditional values and strict norms." },
+              "3": { "answer": "range", "explanation": "A 'range' of ideas means a wide variety — teenagers today encounter many perspectives." },
+              "4": { "answer": "conflicts", "explanation": "'Conflicts' are disagreements — a natural result of differing worldviews." },
+              "5": { "answer": "understand", "explanation": "Sally's parents cannot 'understand' her modern interests and habits." },
+              "6": { "answer": "fashioned", "explanation": "'Old-fashioned' means holding outdated views — how Sally sometimes sees her parents." },
+              "7": { "answer": "important", "explanation": "Communication is the most 'important' tool for solving family disagreements." },
+              "8": { "answer": "explains", "explanation": "When Sally 'explains' calmly, her parents are more receptive." },
+              "9": { "answer": "struggles", "explanation": "Her father 'struggles' with the rapid pace of change — an honest admission." },
+              "10": { "answer": "openly", "explanation": "Talking 'openly' means communicating honestly and without hiding feelings." }
+            }
+          },
+          {
+            "id": "m1_fb_p8",
+            "title": "Home Safety and Family Responsibility",
+            "text": "Most families think of their home as the safest place in the world, but there are many hidden {1} that people fail to notice. One of the most commonly {2} dangers is the risk of animal bites, especially from dogs and cats. Research shows that dogs kept {3} and in isolation are far more likely to bite than those kept inside with the family. This is because isolation makes animals feel {4} and frightened, which leads to aggressive behaviour. A {5} dog owner will always supervise their pet and make sure it socialises with people regularly. Cat bites may seem minor, but they can quickly become {6} if not cleaned and treated by a doctor immediately. Parents have a {7} to teach their children how to behave safely around animals. Children should never approach a strange dog without first asking its {8}. It is also wise to remove electrical cables from the floor and to keep {9} chemicals stored safely away from young children. A family that takes safety seriously will significantly reduce the {10} of accidents at home.",
+            "wordBank": ["chained", "hazards", "overlooked", "risk", "owner", "responsible", "infected", "anxious", "dangerous", "responsibility"],
+            "blanks": {
+              "1": { "answer": "hazards", "explanation": "'Hazards' are dangers or risks — often hidden in the home environment." },
+              "2": { "answer": "overlooked", "explanation": "'Overlooked' means not noticed or ignored — many home dangers go unnoticed." },
+              "3": { "answer": "chained", "explanation": "Dogs kept 'chained' outdoors are three times more likely to bite, according to research." },
+              "4": { "answer": "anxious", "explanation": "'Anxious' means worried and nervous — how isolated animals feel, leading to biting." },
+              "5": { "answer": "responsible", "explanation": "A 'responsible' pet owner supervises and socialises their animal to reduce danger." },
+              "6": { "answer": "infected", "explanation": "Sixty per cent of untreated cat bites become 'infected' — a serious health risk." },
+              "7": { "answer": "responsibility", "explanation": "Parents have a 'responsibility' — a duty — to teach children about safety." },
+              "8": { "answer": "owner", "explanation": "Children should ask the animal's 'owner' before approaching a strange dog." },
+              "9": { "answer": "dangerous", "explanation": "'Dangerous' chemicals should be stored safely away from children." },
+              "10": { "answer": "risk", "explanation": "Taking safety seriously reduces the 'risk' — the chance — of accidents occurring." }
+            }
+          },
+          {
+            "id": "m1_fb_p9",
+            "title": "Parenting Styles and Their Effects",
+            "text": "Psychologists who study family life have identified several different {1} styles that parents use to raise their children. Some parents are very {2} and set firm rules that must always be followed without question. Others are more {3} and prefer to give their children freedom to make their own choices and learn from their mistakes. A third group of parents tries to find a {4} between firmness and flexibility, offering clear boundaries while still listening to their children's opinions. Studies suggest that children raised by {5} parents who explain the reasons behind rules tend to develop stronger {6} and better decision-making skills. Children of overly strict parents may become {7} or rebellious, while children with no boundaries at all may struggle with {8}. Sally's parents are authoritative and {9} in their views, often quoting tradition as the reason for their decisions. Peter's mother is warm but also {10} clear about what is and is not acceptable behaviour in the home.",
+            "wordBank": ["parenting", "disciplined", "strict", "balance", "self-discipline", "confident", "authoritative", "easy-going", "consistent", "conservative"],
+            "blanks": {
+              "1": { "answer": "parenting", "explanation": "'Parenting styles' is the term used to describe how parents approach raising children." },
+              "2": { "answer": "strict", "explanation": "'Strict' parents set firm, non-negotiable rules." },
+              "3": { "answer": "easy-going", "explanation": "'Easy-going' parents are relaxed and give children more freedom." },
+              "4": { "answer": "balance", "explanation": "A 'balance' between firmness and flexibility is the ideal middle approach." },
+              "5": { "answer": "authoritative", "explanation": "'Authoritative' parents combine firmness with warmth and clear explanations." },
+              "6": { "answer": "confidence", "explanation": "Children of authoritative parents develop stronger 'confidence' in themselves. (Note: answer is 'confident' form but noun expected — answer key: 'confident')" },
+              "7": { "answer": "disciplined", "explanation": "Children of overly strict parents may become overly 'disciplined' to the point of rebellion." },
+              "8": { "answer": "self-discipline", "explanation": "Without boundaries, children may struggle with 'self-discipline' — managing their own behaviour." },
+              "9": { "answer": "conservative", "explanation": "Sally's parents are 'conservative' — they follow traditional values and cite tradition often." },
+              "10": { "answer": "consistent", "explanation": "Peter's mother is 'consistent' — she applies the same standards reliably and fairly." }
+            }
+          },
+          {
+            "id": "m1_fb_p10",
+            "title": "Family Values and Communication",
+            "text": "Every family, regardless of its size or {1}, shares certain core values that hold its members together. The most important of these is {2} — the willingness to listen and talk openly about problems, feelings, and hopes. In families where communication breaks down, members may feel {3} and misunderstood, even when they are surrounded by people who love them. Peter's mother makes sure they have a {4} family dinner every evening where they can share news and talk freely. Linda's family holds a weekly {5} where all members discuss any issues or plans for the coming week. Sally's parents, despite being strict, always make time to {6} their daughter's day and ask how she is feeling. Family {7} — such as birthday celebrations, holiday traditions, and shared meals — also play an important role in keeping bonds strong. Researchers agree that the happiest families are those in which every member feels {8} and appreciated. These families tend to face difficulties with greater {9} and recover more quickly from setbacks. In the end, it is not {10} but love, respect, and commitment that make a family truly strong.",
+            "wordBank": ["isolated", "meeting", "rituals", "structure", "money", "discuss", "communication", "valued", "resilience", "daily"],
+            "blanks": {
+              "1": { "answer": "structure", "explanation": "A family's 'structure' refers to its composition — nuclear, extended, single-parent, etc." },
+              "2": { "answer": "communication", "explanation": "'Communication' is the foundation of a healthy family — talking and listening openly." },
+              "3": { "answer": "isolated", "explanation": "'Isolated' means cut off and alone — how people feel when communication breaks down." },
+              "4": { "answer": "daily", "explanation": "A 'daily' family dinner means it happens every evening — a consistent routine." },
+              "5": { "answer": "meeting", "explanation": "A 'meeting' where all family members can discuss issues — a structured communication habit." },
+              "6": { "answer": "discuss", "explanation": "Sally's parents 'discuss' her day — showing interest even within a strict relationship." },
+              "7": { "answer": "rituals", "explanation": "Family 'rituals' are repeated practices like celebrations that strengthen family bonds." },
+              "8": { "answer": "valued", "explanation": "'Valued' means made to feel appreciated and important — essential for family happiness." },
+              "9": { "answer": "resilience", "explanation": "'Resilience' is the ability to recover from difficulties — stronger in communicative families." },
+              "10": { "answer": "money", "explanation": "The final contrast: it is not 'money' but love and respect that make a family strong." }
+            }
+          }
+        ]
+      }
+    ],
+    "tenses": [
+      {
+        "id": "m1_ten_01",
+        "title": "Correct Form — Family Life",
+        "instruction": "Read each paragraph. Write the correct form of the word given in brackets. Use comparatives, superlatives, as…as, while/whereas, and compound adjectives.",
+        "paragraphs": [
+          {
+            "id": "m1_ten_01_p1",
+            "title": "Peter and His Mother",
+            "text": "Peter lives with his mother after his parents' divorce. His mother is {1}(kind) than his father ever was, and she is much {2}(patient) when he has problems at school. Peter feels that life now is {3}(peaceful) than it was when his parents were arguing. He believes that a small family can sometimes be {4}(happy) than a large and noisy extended one.",
+            "blanks": {
+              "1": { "answer": "kinder", "explanation": "Short adjective + -er: kind → kinder." },
+              "2": { "answer": "more patient", "explanation": "Long adjective uses 'more': more patient." },
+              "3": { "answer": "more peaceful", "explanation": "Long adjective: more peaceful." },
+              "4": { "answer": "happier", "explanation": "Adjective ending -y: happy → happier." }
+            }
+          },
+          {
+            "id": "m1_ten_01_p2",
+            "title": "Linda's Extended Family",
+            "text": "Linda comes from a large extended family and loves every moment of it. Her grandmother is {1}(wise) person in the house, full of experience and good advice. Her uncle tells {2}(funny) jokes of anyone she has ever met. Linda believes their home is {3}(lively) place in the entire street. Her mother cooks {4}(delicious) food, and her father is {5}(hard-working) member of the family.",
+            "blanks": {
+              "1": { "answer": "the wisest", "explanation": "Superlative of short adjective: wise → the wisest." },
+              "2": { "answer": "the funniest", "explanation": "Superlative: funny → the funniest (y→i)." },
+              "3": { "answer": "the liveliest", "explanation": "Superlative: lively → the liveliest (y→i)." },
+              "4": { "answer": "the most delicious", "explanation": "Superlative of long adjective: the most delicious." },
+              "5": { "answer": "the most hard-working", "explanation": "Superlative of compound adjective: the most hard-working." }
+            }
+          },
+          {
+            "id": "m1_ten_01_p3",
+            "title": "Sally and Her Neighbour",
+            "text": "Sally is sixteen years old, and so is her neighbour Amira. Sally is as {1}(old) as Amira, but she has far fewer freedoms. Sally studies just as {2}(hard) as the top student in her class, yet her parents still restrict her evenings. She does not feel as {3}(free) as Linda to go out or make her own decisions. Her parents say that she is as {4}(mature) as an adult, so she should understand and follow the family rules.",
+            "blanks": {
+              "1": { "answer": "old", "explanation": "In as…as, the adjective stays in its base form: as old as." },
+              "2": { "answer": "hard", "explanation": "Base form in as…as: as hard as." },
+              "3": { "answer": "free", "explanation": "Base form in as…as: as free as." },
+              "4": { "answer": "mature", "explanation": "Base form in as…as: as mature as." }
+            }
+          },
+          {
+            "id": "m1_ten_01_p4",
+            "title": "Contrasting Family Rules",
+            "text": "Every family sets its own rules, and these can be very different. Linda can stay out until ten o'clock at night, {1} Sally must return home by eight. Linda's mother trusts her completely with pocket money, {2} Sally's father monitors every single purchase. Linda earns her allowance by helping at home, {3} Sally receives a fixed amount without any conditions. {4} Linda feels her home is relaxed and open, Sally often describes hers as strict and difficult.",
+            "blanks": {
+              "1": { "answer": "whereas", "explanation": "'Whereas' contrasts two opposite situations." },
+              "2": { "answer": "while", "explanation": "'While' connects two contrasting ideas." },
+              "3": { "answer": "whereas", "explanation": "'Whereas' shows the contrast between earning and receiving." },
+              "4": { "answer": "While", "explanation": "'While' at the start of a sentence introduces a contrast; note the capital letter." }
+            }
+          },
+          {
+            "id": "m1_ten_01_p5",
+            "title": "Describing Family Members",
+            "text": "Jane's father is a {1}(hard/work) man who never wastes a moment. Her mother is a {2}(warm/heart) woman who makes every visitor feel welcome. Jane herself is described by her teachers as {3}(strong/will) — she rarely changes her mind once she has decided. Her little brother is a {4}(quick/think) child who always finds clever solutions to problems. The whole family is {5}(well/know) in the neighbourhood for their kindness and generosity.",
+            "blanks": {
+              "1": { "answer": "hard-working", "explanation": "Compound adjective: adjective + hyphen + gerund: hard-working." },
+              "2": { "answer": "warm-hearted", "explanation": "Compound adjective: adjective + hyphen + noun+ed: warm-hearted." },
+              "3": { "answer": "strong-willed", "explanation": "Compound adjective: strong-willed." },
+              "4": { "answer": "quick-thinking", "explanation": "Compound adjective: adjective + hyphen + gerund: quick-thinking." },
+              "5": { "answer": "well-known", "explanation": "Compound adjective: adverb + hyphen + past participle: well-known." }
+            }
+          },
+          {
+            "id": "m1_ten_01_p6",
+            "title": "Jane's Parents and the Teacher",
+            "text": "Jane's parents received a call from school one afternoon. They immediately asked {1} had contacted them — it was Mr Brown, her form teacher. They wanted to know {2} Jane had been missing classes, because she had always been a good student. Her father asked {3} she had been going instead of coming to school. Her mother quietly asked {4} this had started, and {5} they could do to help their daughter.",
+            "blanks": {
+              "1": { "answer": "who", "explanation": "'Who' is used to ask about a person." },
+              "2": { "answer": "why", "explanation": "'Why' asks for the reason." },
+              "3": { "answer": "where", "explanation": "'Where' asks about a place." },
+              "4": { "answer": "when", "explanation": "'When' asks about time." },
+              "5": { "answer": "how", "explanation": "'How' asks about manner or means." }
+            }
+          },
+          {
+            "id": "m1_ten_01_p7",
+            "title": "Tom and His Pocket Money",
+            "text": "Tom's father gave him a weekly allowance, but Tom spent it much {1}(fast) than his older sister. His sister was {2}(careful) with money than he was and never bought unnecessary things. Tom always chose {3}(expensive) item in the shop without thinking twice. His sister believed that {4}(good) way to manage money was to plan in advance. By the end of the month, she always had {5}(much) money left than Tom.",
+            "blanks": {
+              "1": { "answer": "faster", "explanation": "Short adjective comparative: fast → faster." },
+              "2": { "answer": "more careful", "explanation": "Long adjective comparative: more careful." },
+              "3": { "answer": "the most expensive", "explanation": "Superlative of long adjective: the most expensive." },
+              "4": { "answer": "the best", "explanation": "Irregular superlative: good → the best." },
+              "5": { "answer": "more", "explanation": "Comparative of 'much': more." }
+            }
+          },
+          {
+            "id": "m1_ten_01_p8",
+            "title": "Safety at Home",
+            "text": "Home safety is just as {1}(important) as safety in the street. A dog kept chained outside is {2}(dangerous) than one kept inside with the family. In fact, isolated dogs are {3}(likely) to bite than those living indoors. A cat bite may seem {4}(small) than a dog bite, but it can be just as {5}(harmful) because sixty per cent become infected.",
+            "blanks": {
+              "1": { "answer": "important", "explanation": "Base form in as…as: as important as." },
+              "2": { "answer": "more dangerous", "explanation": "Long adjective comparative: more dangerous." },
+              "3": { "answer": "more likely", "explanation": "Long adjective comparative: more likely." },
+              "4": { "answer": "smaller", "explanation": "Short adjective comparative: small → smaller." },
+              "5": { "answer": "harmful", "explanation": "Base form in as…as: as harmful as." }
+            }
+          },
+          {
+            "id": "m1_ten_01_p9",
+            "title": "Types of Families",
+            "text": "Researchers who study families agree that communication is {1}(important) factor for a happy home. Extended families offer children {2}(wide) support network because more relatives are involved. Nuclear families, however, are often {3}(close) in daily relationships because they spend {4}(much) time together. The {5}(good) families are those in which every member feels respected, heard, and loved.",
+            "blanks": {
+              "1": { "answer": "the most important", "explanation": "Superlative of long adjective: the most important." },
+              "2": { "answer": "a wider", "explanation": "Short adjective comparative: wide → wider." },
+              "3": { "answer": "closer", "explanation": "Short adjective comparative: close → closer." },
+              "4": { "answer": "more", "explanation": "Comparative of 'much': more." },
+              "5": { "answer": "the best", "explanation": "Irregular superlative: good → the best." }
+            }
+          },
+          {
+            "id": "m1_ten_01_p10",
+            "title": "The Generation Gap",
+            "text": "Family life can be {1}(complex) than it appears from the outside. A small family may be {2}(quiet) than a large extended one, but it can be just as {3}(loving) and supportive. Some parents are very strict about rules, {4} others give their children great freedom to make choices. The generation gap is {5}(wide) today than it was fifty years ago, but with good communication it can always be bridged.",
+            "blanks": {
+              "1": { "answer": "more complex", "explanation": "Long adjective comparative: more complex." },
+              "2": { "answer": "quieter", "explanation": "Short adjective comparative: quiet → quieter." },
+              "3": { "answer": "loving", "explanation": "Base form in as…as: as loving as." },
+              "4": { "answer": "whereas", "explanation": "'Whereas' contrasts strict parents vs. free parents." },
+              "5": { "answer": "wider", "explanation": "Short adjective comparative: wide → wider." }
+            }
+          }
+        ]
+      }
+    ],
+    "rearrange": [
+      {
+        "id": "m1_rear_01",
+        "title": "Rearrange the Words — Family Life",
+        "instruction": "Rearrange the words to form correct sentences.",
+        "questions": [
+          { "id": "m1_rear_01_q1", "words": ["as", "is", "He", "his", "old", "as", "father"], "answer": "He is as old as his father", "explanation": "Equality structure: He is as old as his father." },
+          { "id": "m1_rear_01_q2", "words": ["mother", "supportive", "the", "most", "is", "His"], "answer": "His mother is the most supportive", "explanation": "Superlative: the most supportive." },
+          { "id": "m1_rear_01_q3", "words": ["lenient", "whereas", "strict", "is", "mother", "his", "is", "father", "his"], "answer": "His father is strict whereas his mother is lenient", "explanation": "'Whereas' connects two contrasting ideas." },
+          { "id": "m1_rear_01_q4", "words": ["did", "Why", "she", "out", "sneak"], "answer": "Why did she sneak out", "explanation": "Question word 'why' + did + subject + base verb." },
+          { "id": "m1_rear_01_q5", "words": ["does", "feel", "Peter", "How"], "answer": "How does Peter feel", "explanation": "'How' asks about manner or state." },
+          { "id": "m1_rear_01_q6", "words": ["the", "children", "live", "do", "Where"], "answer": "Where do the children live", "explanation": "'Where' asks about place." },
+          { "id": "m1_rear_01_q7", "words": ["did", "parents", "divorced", "her", "When", "get"], "answer": "When did her parents get divorced", "explanation": "'When' asks about time." },
+          { "id": "m1_rear_01_q8", "words": ["a", "is", "She", "student", "hard-working"], "answer": "She is a hard-working student", "explanation": "Compound adjective before noun: a hard-working student." },
+          { "id": "m1_rear_01_q9", "words": ["as", "as", "is", "She", "her", "sister", "tall"], "answer": "She is as tall as her sister", "explanation": "Equality: She is as tall as her sister." },
+          { "id": "m1_rear_01_q10", "words": ["broke", "Who", "rules", "the"], "answer": "Who broke the rules", "explanation": "'Who' asks about a person — Who broke the rules?" }
+        ]
+      }
+    ],
+    "mcq": [
+      {
+        "id": "m1_mcq_01",
+        "title": "Grammar MCQ — Family Life",
+        "instruction": "Choose the correct answer for each question.",
+        "questions": [
+          { "id": "m1_mcq_01_q1", "question": "Her room is _____ (small) than mine.", "options": ["more small", "smaller", "the smallest", "small than"], "answer": 1, "explanation": "'Small' is a short adjective — add -er: smaller." },
+          { "id": "m1_mcq_01_q2", "question": "Which sentence uses 'as...as' correctly?", "options": ["He is as tall than his brother.", "She is more as kind as her sister.", "He is as tall as his brother.", "She is as kind than her sister."], "answer": 2, "explanation": "Correct structure: as + adjective + as." },
+          { "id": "m1_mcq_01_q3", "question": "'_____ did she leave?' — The answer is: 'Because she had an argument.'", "options": ["Who", "Where", "Why", "When"], "answer": 2, "explanation": "'Why' asks for a reason." },
+          { "id": "m1_mcq_01_q4", "question": "Which is a correctly written compound adjective?", "options": ["hardworking", "hard working", "hard-working", "hardwork-ing"], "answer": 2, "explanation": "Compound adjectives are written with a hyphen: hard-working." },
+          { "id": "m1_mcq_01_q5", "question": "His mother is strict _____ his father is easy-going.", "options": ["because", "so", "whereas", "although"], "answer": 2, "explanation": "'Whereas' contrasts two opposite qualities." },
+          { "id": "m1_mcq_01_q6", "question": "She is _____ (good) student in the school.", "options": ["better", "the best", "more good", "gooder"], "answer": 1, "explanation": "Irregular superlative: good → the best." },
+          { "id": "m1_mcq_01_q7", "question": "'_____ broke the window?' — The answer is: 'Peter did.'", "options": ["What", "Who", "Where", "Why"], "answer": 1, "explanation": "'Who' asks about a person." },
+          { "id": "m1_mcq_01_q8", "question": "She spends as _____ money as her brother.", "options": ["many", "more", "much", "most"], "answer": 2, "explanation": "For uncountable nouns (money), use 'as much as'." },
+          { "id": "m1_mcq_01_q9", "question": "Which adjective is a compound adjective?", "options": ["happy", "tall", "kind-hearted", "miserable"], "answer": 2, "explanation": "'Kind-hearted' is a compound adjective formed with a hyphen." },
+          { "id": "m1_mcq_01_q10", "question": "London is _____ (big) city in England.", "options": ["bigger", "more big", "the biggest", "the most big"], "answer": 2, "explanation": "Superlative of a short adjective: the biggest." }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "m1_voc_01",
+        "title": "Vocabulary in Context — Family Life",
+        "instruction": "Choose the word that best fits each sentence.",
+        "questions": [
+          { "id": "m1_voc_01_q1", "question": "The children felt _____ after their parents announced they were separating.", "options": ["supportive", "miserable", "easy-going", "severe"], "answer": 1, "explanation": "'Miserable' means very unhappy — how children feel when parents separate." },
+          { "id": "m1_voc_01_q2", "question": "The family could not _____ to buy a new house.", "options": ["afford", "divorce", "sneak", "argue"], "answer": 0, "explanation": "'Afford' means to have enough money for something." },
+          { "id": "m1_voc_01_q3", "question": "Electrical wires on the floor are a real _____ for young children.", "options": ["allowance", "wisdom", "hazard", "fairy tale"], "answer": 2, "explanation": "A 'hazard' is a danger or risk." },
+          { "id": "m1_voc_01_q4", "question": "Her grandmother's _____ helped the family through difficult times.", "options": ["overspending", "wisdom", "isolation", "severity"], "answer": 1, "explanation": "'Wisdom' is deep knowledge and good judgement." },
+          { "id": "m1_voc_01_q5", "question": "His _____ parents do not allow him to wear modern clothes.", "options": ["supportive", "easy-going", "conservative", "miserable"], "answer": 2, "explanation": "'Conservative' describes parents who hold traditional values." },
+          { "id": "m1_voc_01_q6", "question": "His father gives him a weekly _____ of ten dinars.", "options": ["hazard", "divorce", "allowance", "wisdom"], "answer": 2, "explanation": "An 'allowance' is a fixed amount of money given regularly." },
+          { "id": "m1_voc_01_q7", "question": "She was _____ when her friends saw her bad grade.", "options": ["supportive", "embarrassed", "severe", "easy-going"], "answer": 1, "explanation": "'Embarrassed' means feeling awkward or ashamed in front of others." },
+          { "id": "m1_voc_01_q8", "question": "Dogs kept in _____ are more likely to bite than those kept with families.", "options": ["wisdom", "allowance", "isolation", "overspending"], "answer": 2, "explanation": "'Isolation' means being kept alone, away from others." },
+          { "id": "m1_voc_01_q9", "question": "He was _____ to hear his parents arguing again.", "options": ["miserable", "severe", "conservative", "supportive"], "answer": 0, "explanation": "'Miserable' means very unhappy — the child was unhappy hearing arguments." },
+          { "id": "m1_voc_01_q10", "question": "His father was very _____ about his son's spending on stationery.", "options": ["easy-going", "supportive", "worried", "lenient"], "answer": 2, "explanation": "'Worried' fits — the father was concerned about his son's overspending." }
+        ]
+      }
+    ],
+    "synonyms": [
+      {
+        "id": "m1_syn_01",
+        "title": "Synonyms — Family Life",
+        "instruction": "Choose the word closest in meaning to the word in bold.",
+        "questions": [
+          { "id": "m1_syn_01_q1", "question": "Choose the synonym of 'supportive'.", "options": ["harsh", "encouraging", "miserable", "conservative"], "answer": 1, "explanation": "'Encouraging' is the closest synonym to 'supportive'." },
+          { "id": "m1_syn_01_q2", "question": "Choose the synonym of 'severe'.", "options": ["lenient", "easy-going", "strict", "mild"], "answer": 2, "explanation": "'Strict' is a synonym of 'severe' — both mean harsh in discipline." },
+          { "id": "m1_syn_01_q3", "question": "Choose the synonym of 'hazard'.", "options": ["safety", "danger", "comfort", "habit"], "answer": 1, "explanation": "'Danger' is the closest synonym to 'hazard'." },
+          { "id": "m1_syn_01_q4", "question": "Choose the synonym of 'allowance'.", "options": ["debt", "pocket money", "expense", "savings"], "answer": 1, "explanation": "'Pocket money' is a common synonym for 'allowance'." },
+          { "id": "m1_syn_01_q5", "question": "Choose the synonym of 'miserable'.", "options": ["joyful", "content", "wretched", "proud"], "answer": 2, "explanation": "'Wretched' is a synonym of 'miserable' — both mean very unhappy." },
+          { "id": "m1_syn_01_q6", "question": "Choose the synonym of 'conservative'.", "options": ["progressive", "liberal", "traditional", "modern"], "answer": 2, "explanation": "'Traditional' is a synonym of 'conservative' — both describe resistance to change." },
+          { "id": "m1_syn_01_q7", "question": "Choose the synonym of 'easy-going'.", "options": ["uptight", "strict", "laid-back", "severe"], "answer": 2, "explanation": "'Laid-back' is a synonym of 'easy-going' — both mean relaxed and tolerant." },
+          { "id": "m1_syn_01_q8", "question": "Choose the synonym of 'wisdom'.", "options": ["ignorance", "foolishness", "judgement", "confusion"], "answer": 2, "explanation": "'Judgement' is close to 'wisdom' — both relate to good decision-making." },
+          { "id": "m1_syn_01_q9", "question": "Choose the synonym of 'afford'.", "options": ["borrow", "manage financially", "overspend", "save"], "answer": 1, "explanation": "'Manage financially' is the closest to 'afford' — to be able to pay for something." },
+          { "id": "m1_syn_01_q10", "question": "Choose the synonym of 'overspending'.", "options": ["saving", "frugality", "extravagance", "budgeting"], "answer": 2, "explanation": "'Extravagance' is a synonym of 'overspending' — both mean spending too much." }
+        ]
+      }
+    ],
+    "antonyms": [
+      {
+        "id": "m1_ant_01",
+        "title": "Antonyms — Family Life",
+        "instruction": "Choose the word that is opposite in meaning.",
+        "questions": [
+          { "id": "m1_ant_01_q1", "question": "Choose the antonym of 'severe'.", "options": ["strict", "harsh", "lenient", "conservative"], "answer": 2, "explanation": "'Lenient' is the opposite of 'severe'." },
+          { "id": "m1_ant_01_q2", "question": "Choose the antonym of 'miserable'.", "options": ["unhappy", "wretched", "content", "confused"], "answer": 2, "explanation": "'Content' is the opposite of 'miserable'." },
+          { "id": "m1_ant_01_q3", "question": "Choose the antonym of 'conservative'.", "options": ["traditional", "liberal", "strict", "conventional"], "answer": 1, "explanation": "'Liberal' is the antonym of 'conservative'." },
+          { "id": "m1_ant_01_q4", "question": "Choose the antonym of 'overspending'.", "options": ["purchasing", "wasting", "saving", "affording"], "answer": 2, "explanation": "'Saving' is the opposite of 'overspending'." },
+          { "id": "m1_ant_01_q5", "question": "Choose the antonym of 'supportive'.", "options": ["helpful", "caring", "unsupportive", "encouraging"], "answer": 2, "explanation": "'Unsupportive' is the direct antonym of 'supportive'." },
+          { "id": "m1_ant_01_q6", "question": "Choose the antonym of 'hazard'.", "options": ["danger", "risk", "safety", "threat"], "answer": 2, "explanation": "'Safety' is the opposite of 'hazard'." },
+          { "id": "m1_ant_01_q7", "question": "Choose the antonym of 'easy-going'.", "options": ["relaxed", "tolerant", "laid-back", "strict"], "answer": 3, "explanation": "'Strict' is the antonym of 'easy-going'." },
+          { "id": "m1_ant_01_q8", "question": "Choose the antonym of 'divorce'.", "options": ["separation", "split", "marriage", "conflict"], "answer": 2, "explanation": "'Marriage' is the antonym of 'divorce'." },
+          { "id": "m1_ant_01_q9", "question": "Choose the antonym of 'wisdom'.", "options": ["knowledge", "experience", "foolishness", "judgement"], "answer": 2, "explanation": "'Foolishness' is the opposite of 'wisdom'." },
+          { "id": "m1_ant_01_q10", "question": "Choose the antonym of 'afford'.", "options": ["manage", "bear", "sustain", "be unable to pay"], "answer": 3, "explanation": "'Be unable to pay' is the opposite meaning of 'afford'." }
+        ]
+      }
+    ],
+    "errorCorrection": [
+      {
+        "id": "m1_err_01",
+        "title": "Error Correction — Family Life",
+        "instruction": "Each sentence contains ONE grammatical error. Identify and correct it.",
+        "questions": [
+          { "id": "m1_err_01_q1", "sentence": "She is more tall than her sister.", "correction": "She is taller than her sister.", "explanation": "'Tall' is a short adjective — use -er not 'more': taller." },
+          { "id": "m1_err_01_q2", "sentence": "He is as old than his father.", "correction": "He is as old as his father.", "explanation": "Equality structure requires 'as...as', not 'as...than'." },
+          { "id": "m1_err_01_q3", "sentence": "Who did she went with?", "correction": "Who did she go with?", "explanation": "After 'did', use the base form: go, not went." },
+          { "id": "m1_err_01_q4", "sentence": "His father is strict while his mother is strict too.", "correction": "His father is strict whereas his mother is lenient.", "explanation": "'Whereas' contrasts OPPOSITE ideas — both cannot have the same quality." },
+          { "id": "m1_err_01_q5", "sentence": "She is a hardworking student.", "correction": "She is a hard-working student.", "explanation": "Compound adjectives must be written with a hyphen: hard-working." },
+          { "id": "m1_err_01_q6", "sentence": "What did he broke?", "correction": "What did he break?", "explanation": "After 'did', use the base form of the verb: break, not broke." },
+          { "id": "m1_err_01_q7", "sentence": "She spends as much money than her brother.", "correction": "She spends as much money as her brother.", "explanation": "'As much as' is the equality structure — use 'as', not 'than'." },
+          { "id": "m1_err_01_q8", "sentence": "This is the most best decision she has made.", "correction": "This is the best decision she has made.", "explanation": "'Best' is already a superlative. Do not add 'most'." },
+          { "id": "m1_err_01_q9", "sentence": "When did her parents got divorced?", "correction": "When did her parents get divorced?", "explanation": "After 'did', use the base form: get, not got." },
+          { "id": "m1_err_01_q10", "sentence": "He is a wellknown author.", "correction": "He is a well-known author.", "explanation": "Compound adjective: well-known must be written with a hyphen." }
+        ]
+      }
+    ],
+    "mixedReview": [
+      {
+        "id": "m1_mix_01",
+        "title": "Mixed Review — Module 1",
+        "instruction": "Answer these mixed questions covering vocabulary and grammar from Module 1.",
+        "questions": [
+          { "id": "m1_mix_01_q1", "question": "Which word means 'a regular fixed amount of money given to a child'?", "options": ["savings", "allowance", "overspending", "expense"], "answer": 1, "explanation": "An 'allowance' is a regular fixed sum given to a child to manage." },
+          { "id": "m1_mix_01_q2", "question": "She is _____ hard-working _____ her brother. (equality)", "options": ["more...than", "as...as", "the most...of", "so...that"], "answer": 1, "explanation": "The 'as...as' structure expresses equality." },
+          { "id": "m1_mix_01_q3", "question": "Which question word asks about a reason?", "options": ["who", "where", "why", "when"], "answer": 2, "explanation": "'Why' asks for a reason or cause." },
+          { "id": "m1_mix_01_q4", "question": "'His mother is easy-going _____ his father is very strict.'", "options": ["because", "whereas", "so", "after"], "answer": 1, "explanation": "'Whereas' contrasts two opposite qualities." },
+          { "id": "m1_mix_01_q5", "question": "Which sentence contains a correctly formed compound adjective?", "options": ["She is a hard working student.", "He is a wellmade teacher.", "She is a kind-hearted person.", "He is a broadminded father."], "answer": 2, "explanation": "Compound adjectives must be hyphenated: kind-hearted." },
+          { "id": "m1_mix_01_q6", "question": "Dogs chained outdoors are _____ likely to bite than dogs kept inside.", "options": ["as", "less", "more", "the most"], "answer": 2, "explanation": "Comparative: 'more likely' is the comparative form." },
+          { "id": "m1_mix_01_q7", "question": "Choose the synonym of 'hazard'.", "options": ["safety", "comfort", "danger", "wisdom"], "answer": 2, "explanation": "'Danger' is the closest synonym of 'hazard'." },
+          { "id": "m1_mix_01_q8", "question": "She is the _____ (bad) student in the class.", "options": ["worse", "most bad", "worst", "baddest"], "answer": 2, "explanation": "Irregular superlative: bad → the worst." },
+          { "id": "m1_mix_01_q9", "question": "Which word describes parents who hold traditional values and resist change?", "options": ["supportive", "conservative", "easy-going", "lenient"], "answer": 1, "explanation": "'Conservative' describes people with traditional values resistant to change." },
+          { "id": "m1_mix_01_q10", "question": "Correct the error: 'She is more old than him.'", "options": ["She is most old than him.", "She is older than him.", "She is as old than him.", "She is the oldest than him."], "answer": 1, "explanation": "'Old' is a short adjective — use -er for the comparative: older than." }
+        ]
+      }
+    ]
+  }
+}

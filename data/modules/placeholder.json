@@ -1,0 +1,720 @@
+{
+  "id": "placeholder",
+  "title": "Placeholder Module",
+  "description": "This module is a structural placeholder. All content here will be replaced with your actual curriculum. The data schema demonstrated here is what the platform uses to render all exercises, vocabulary, and grammar sections.",
+  "learningObjectives": [
+    "Understand how module data files are structured",
+    "See all supported exercise types rendered correctly",
+    "Explore the vocabulary and grammar section format"
+  ],
+  "vocabulary": [
+    {
+      "word": "placeholder",
+      "partOfSpeech": "noun",
+      "definition": "A symbol or piece of text used to indicate that something will be inserted in its place.",
+      "example": "The form had a placeholder in the name field.",
+      "synonyms": ["substitute", "stand-in", "proxy"],
+      "antonyms": ["original", "actual", "real"]
+    },
+    {
+      "word": "curriculum",
+      "partOfSpeech": "noun",
+      "definition": "The subjects making up a course of study in a school or college.",
+      "example": "The school updated its curriculum to include digital literacy.",
+      "synonyms": ["syllabus", "programme", "course"],
+      "antonyms": []
+    },
+    {
+      "word": "architecture",
+      "partOfSpeech": "noun",
+      "definition": "The complex or carefully designed structure of something.",
+      "example": "The software architecture allows easy extension.",
+      "synonyms": ["structure", "design", "framework"],
+      "antonyms": ["chaos", "disorder"]
+    },
+    {
+      "word": "dynamic",
+      "partOfSpeech": "adjective",
+      "definition": "Characterised by constant change, activity, or progress.",
+      "example": "The platform renders content dynamically from data files.",
+      "synonyms": ["active", "energetic", "evolving"],
+      "antonyms": ["static", "fixed", "inert"]
+    },
+    {
+      "word": "comprehension",
+      "partOfSpeech": "noun",
+      "definition": "The ability to understand something; a test of reading understanding.",
+      "example": "The students completed a reading comprehension exercise.",
+      "synonyms": ["understanding", "grasp", "knowledge"],
+      "antonyms": ["ignorance", "confusion", "misunderstanding"]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Placeholder Grammar Note 1",
+      "explanation": "This grammar note is a placeholder. Replace this with your actual grammar rule, explanation, and examples drawn from the curriculum.",
+      "rules": [
+        "Rule 1: Replace this with an actual grammar rule.",
+        "Rule 2: Each rule should be concise and clear.",
+        "Rule 3: Rules should be based on the actual exam syllabus."
+      ],
+      "examples": [
+        "Example sentence demonstrating the grammar rule.",
+        "Another example showing a different application of the rule."
+      ]
+    },
+    {
+      "title": "Placeholder Grammar Note 2",
+      "explanation": "Second placeholder grammar section. Add as many grammar notes as your module requires. Each is rendered as a collapsible section on the module overview page.",
+      "rules": [
+        "Rule A: Replace this with your grammar content.",
+        "Rule B: The system supports unlimited grammar notes per module."
+      ],
+      "examples": [
+        "Placeholder example sentence A.",
+        "Placeholder example sentence B."
+      ]
+    }
+  ],
+  "exercises": {
+    "reading": [
+      {
+        "id": "read_01",
+        "title": "Reading Exercise 1",
+        "passage": "This is a placeholder reading passage. Replace it with an actual text drawn from your curriculum materials. The passage should be appropriate for the module's difficulty level and topic. It should be long enough to support several comprehension questions. When you replace this content, ensure the passage introduces key vocabulary from the module's word list and relates to the module's learning objectives.\n\nA second paragraph can be added here to extend the passage. Reading passages in academic English exams typically run between 150 and 400 words. The questions should test a range of skills including identifying main ideas, understanding vocabulary in context, making inferences, and recognising the author's purpose.",
+        "questions": [
+          {
+            "id": "read_01_q1",
+            "question": "What is the main purpose of this placeholder passage?",
+            "options": [
+              "To demonstrate the reading exercise data structure",
+              "To teach advanced grammar rules",
+              "To provide vocabulary definitions",
+              "To test mathematical ability"
+            ],
+            "answer": 0,
+            "explanation": "The passage explicitly states it is a placeholder to demonstrate the data structure. When you replace this content, ensure each question targets a specific reading skill."
+          },
+          {
+            "id": "read_01_q2",
+            "question": "According to the passage, how long should reading passages typically be?",
+            "options": [
+              "Between 50 and 100 words",
+              "Between 150 and 400 words",
+              "Exactly 200 words",
+              "More than 500 words"
+            ],
+            "answer": 1,
+            "explanation": "The passage states that reading passages in academic English exams typically run between 150 and 400 words. This is a detail question testing careful reading."
+          },
+          {
+            "id": "read_01_q3",
+            "question": "Which of the following best describes the tone of the passage?",
+            "options": [
+              "Persuasive and emotional",
+              "Humorous and informal",
+              "Instructional and informative",
+              "Critical and negative"
+            ],
+            "answer": 2,
+            "explanation": "The passage is written in an instructional, informative tone, guiding the developer on how to use the platform. Replace this with a tone question relevant to your actual curriculum passage."
+          }
+        ]
+      },
+      {
+        "id": "read_02",
+        "title": "Reading Exercise 2",
+        "passage": "This is a second placeholder reading passage. In the actual curriculum, this would be a different text on a different aspect of the module's theme. Each reading exercise should use a unique passage — no two exercises should share the same text.\n\nWhen writing or sourcing reading passages for your curriculum, consider using authentic texts such as newspaper articles, academic excerpts, or adapted literary passages. This reflects the style of real English language examinations and prepares students for genuine reading challenges.\n\nThe questions accompanying each passage should progress from literal comprehension at the start to higher-order inferential questions towards the end. This scaffolded approach builds students' analytical reading skills progressively.",
+        "questions": [
+          {
+            "id": "read_02_q1",
+            "question": "What does the passage suggest about sourcing reading texts?",
+            "options": [
+              "All texts should be invented by the teacher",
+              "Texts should be from television scripts",
+              "Authentic texts like articles or academic excerpts are recommended",
+              "Only simplified texts should be used"
+            ],
+            "answer": 2,
+            "explanation": "The passage recommends using authentic texts such as newspaper articles, academic excerpts, or adapted literary passages to reflect the style of real examinations."
+          },
+          {
+            "id": "read_02_q2",
+            "question": "What is meant by a 'scaffolded approach' in the context of this passage?",
+            "options": [
+              "Using construction-related vocabulary",
+              "Starting with easier questions and progressing to harder ones",
+              "Using only multiple-choice questions",
+              "Providing a word bank for every question"
+            ],
+            "answer": 1,
+            "explanation": "In the context of reading comprehension, a scaffolded approach means structuring questions to move from literal (easier) to inferential (harder) tasks, building skills progressively."
+          }
+        ]
+      }
+    ],
+    "fillBlanks": [
+      {
+        "id": "fb_01",
+        "title": "Fill in the Blanks 1",
+        "instruction": "Complete the paragraph by filling in each blank with the most appropriate word from the word bank. Each word is used only once.",
+        "text": "The {1} module is a structural {2} that will be replaced with actual curriculum content. Each fill-in-the-blanks exercise contains a {3} with several missing words. Students use the {4} provided below to complete the text.",
+        "wordBank": ["placeholder", "word bank", "paragraph", "current"],
+        "blanks": {
+          "1": {
+            "answer": "current",
+            "explanation": "'Current' correctly describes the module being viewed. Fill-in-the-blanks tests vocabulary knowledge in context."
+          },
+          "2": {
+            "answer": "placeholder",
+            "explanation": "'Placeholder' is the correct word here — it means a temporary stand-in for real content."
+          },
+          "3": {
+            "answer": "paragraph",
+            "explanation": "'Paragraph' is the correct structural term for the body of text containing the blanks."
+          },
+          "4": {
+            "answer": "word bank",
+            "explanation": "'Word bank' is the list of words provided to help students complete fill-in-the-blanks exercises."
+          }
+        }
+      },
+      {
+        "id": "fb_02",
+        "title": "Fill in the Blanks 2",
+        "instruction": "Fill in the blanks using the words from the word bank below. Pay attention to the context of each sentence.",
+        "text": "English language {1} require students to demonstrate both {2} and grammatical accuracy. When completing a fill-in-the-blanks task, it is important to read the entire {3} before choosing any answers. The surrounding words provide {4} clues that help identify the correct answer.",
+        "wordBank": ["context", "examinations", "vocabulary", "paragraph"],
+        "blanks": {
+          "1": {
+            "answer": "examinations",
+            "explanation": "'Examinations' fits the plural noun slot here, referring to English language tests. The verb 'require' confirms a plural subject is needed."
+          },
+          "2": {
+            "answer": "vocabulary",
+            "explanation": "'Vocabulary' pairs logically with 'grammatical accuracy' — both are core components tested in English language examinations."
+          },
+          "3": {
+            "answer": "paragraph",
+            "explanation": "'Paragraph' is the logical unit of text to read before choosing answers in a fill-in-the-blanks exercise."
+          },
+          "4": {
+            "answer": "context",
+            "explanation": "'Context clues' is a standard academic term for the information surrounding a blank that helps identify the correct word."
+          }
+        }
+      }
+    ],
+    "tenses": [
+      {
+        "id": "tense_01",
+        "title": "Tense and Form Exercise 1",
+        "instruction": "Choose the correct tense or verb form for each gap in the paragraph.",
+        "text": "Every year, thousands of students {1} their English language examinations. Last year, the pass rate {2} significantly compared to previous years. At the moment, teachers {3} new teaching methods to improve results. By next June, the school {4} a new curriculum for all students.",
+        "choices": {
+          "1": {
+            "options": ["sit", "sat", "are sitting", "will sit"],
+            "answer": "sit",
+            "explanation": "The adverb 'every year' signals a habitual action, requiring the present simple tense. With 'thousands of students' (third person plural), use the base form 'sit' without -s."
+          },
+          "2": {
+            "options": ["rises", "rose", "has risen", "is rising"],
+            "answer": "rose",
+            "explanation": "'Last year' is a definite past time marker, requiring the simple past tense. 'Rose' is the irregular past form of 'rise'."
+          },
+          "3": {
+            "options": ["try", "tried", "are trying", "have tried"],
+            "answer": "are trying",
+            "explanation": "'At the moment' signals an action in progress right now, requiring the present continuous (to be + -ing)."
+          },
+          "4": {
+            "options": ["introduces", "introduced", "will have introduced", "is introducing"],
+            "answer": "will have introduced",
+            "explanation": "'By next June' with a completed future action requires the future perfect tense (will have + past participle)."
+          }
+        }
+      },
+      {
+        "id": "tense_02",
+        "title": "Tense and Form Exercise 2",
+        "instruction": "Select the correct verb form for each blank. Consider the time expression given in each sentence.",
+        "text": "She {1} English for five years by the time she takes the exam. Her teacher {2} her every week since September. Yesterday, she {3} a full practice paper. She {4} the exam confidently if she continues to prepare.",
+        "choices": {
+          "1": {
+            "options": ["studies", "studied", "will have studied", "has studied"],
+            "answer": "will have studied",
+            "explanation": "'By the time she takes the exam' points to a future point where an action will be completed. This requires the future perfect: will have + past participle."
+          },
+          "2": {
+            "options": ["helps", "helped", "has been helping", "is helping"],
+            "answer": "has been helping",
+            "explanation": "'Since September' indicates an action that started in the past and continues to the present, requiring the present perfect continuous."
+          },
+          "3": {
+            "options": ["completes", "completed", "has completed", "is completing"],
+            "answer": "completed",
+            "explanation": "'Yesterday' is a definite past time marker. Use the simple past tense: 'completed'."
+          },
+          "4": {
+            "options": ["passes", "passed", "will pass", "is passing"],
+            "answer": "will pass",
+            "explanation": "The conditional clause 'if she continues' introduces a first conditional structure. The result clause uses will + base form: 'will pass'."
+          }
+        }
+      }
+    ],
+    "rearrange": [
+      {
+        "id": "rearrange_01",
+        "title": "Sentence Rearrangement 1",
+        "instruction": "Rearrange the words to form a grammatically correct and meaningful sentence.",
+        "exercises": [
+          {
+            "id": "rearrange_01_s1",
+            "scrambled": ["students", "every", "day", "hard", "should", "study"],
+            "answer": "Students should study hard every day.",
+            "explanation": "The correct order follows Subject + Modal verb + Base verb + Adverb + Time expression. 'Should' is a modal verb requiring the base form 'study'."
+          },
+          {
+            "id": "rearrange_01_s2",
+            "scrambled": ["the", "library", "she", "books", "returned", "to", "the"],
+            "answer": "She returned the books to the library.",
+            "explanation": "Subject + Verb + Object + Prepositional phrase. The verb 'returned' is transitive, requiring a direct object ('the books') before the prepositional phrase ('to the library')."
+          },
+          {
+            "id": "rearrange_01_s3",
+            "scrambled": ["has", "been", "teaching", "he", "ten", "for", "years"],
+            "answer": "He has been teaching for ten years.",
+            "explanation": "Subject + Present perfect continuous (has been + -ing) + Duration phrase. 'For ten years' is a duration of time, paired correctly with the present perfect continuous."
+          }
+        ]
+      },
+      {
+        "id": "rearrange_02",
+        "title": "Sentence Rearrangement 2",
+        "instruction": "Put the words in the correct order to make a grammatically correct sentence.",
+        "exercises": [
+          {
+            "id": "rearrange_02_s1",
+            "scrambled": ["never", "I", "such", "seen", "have", "a", "book", "interesting"],
+            "answer": "I have never seen such an interesting book.",
+            "explanation": "Frequency adverbs like 'never' come between the auxiliary verb and the main verb in perfect tenses. The correct order: Subject + have + never + past participle + object."
+          },
+          {
+            "id": "rearrange_02_s2",
+            "scrambled": ["the", "exams", "students", "carefully", "should", "their", "prepare", "for"],
+            "answer": "Students should carefully prepare for their exams.",
+            "explanation": "Adverbs of manner ('carefully') are placed between the modal and the main verb or directly before the verb. Both 'should carefully prepare' and 'should prepare carefully' are acceptable in English."
+          }
+        ]
+      }
+    ],
+    "mcq": [
+      {
+        "id": "mcq_01",
+        "title": "Grammar Multiple Choice 1",
+        "instruction": "Choose the grammatically correct option for each question.",
+        "questions": [
+          {
+            "id": "mcq_01_q1",
+            "question": "Which sentence is grammatically correct?",
+            "options": [
+              "She don't like studying late at night.",
+              "She doesn't like studying late at night.",
+              "She not like studying late at night.",
+              "She not likes studying late at night."
+            ],
+            "answer": 1,
+            "explanation": "With third-person singular subjects (she/he/it), use 'doesn't' (does not) in negative sentences in the present simple. The main verb returns to its base form after 'doesn't'."
+          },
+          {
+            "id": "mcq_01_q2",
+            "question": "Choose the sentence that uses the present perfect correctly.",
+            "options": [
+              "I have seen that film yesterday.",
+              "I saw that film since Monday.",
+              "I have seen that film three times.",
+              "I seen that film already."
+            ],
+            "answer": 2,
+            "explanation": "The present perfect is used for experiences without a definite past time. 'Three times' expresses unspecified experience. Options A and B mix the present perfect with definite past time markers, which is incorrect. Option D is missing the auxiliary 'have'."
+          },
+          {
+            "id": "mcq_01_q3",
+            "question": "Which option correctly completes the sentence: 'If I _____ more time, I would study harder.'",
+            "options": [
+              "have",
+              "had",
+              "will have",
+              "would have"
+            ],
+            "answer": 1,
+            "explanation": "This is a second conditional sentence (hypothetical present/future situation). The if-clause uses the simple past ('had'), and the result clause uses 'would + base verb'. The second conditional expresses an unlikely or imaginary scenario."
+          }
+        ]
+      },
+      {
+        "id": "mcq_02",
+        "title": "Grammar Multiple Choice 2",
+        "instruction": "Select the best answer for each grammar question.",
+        "questions": [
+          {
+            "id": "mcq_02_q1",
+            "question": "Which sentence uses the passive voice correctly?",
+            "options": [
+              "The teacher was explained the grammar by the book.",
+              "The report was written by the student.",
+              "The exam has been took yesterday.",
+              "She was gave a prize."
+            ],
+            "answer": 1,
+            "explanation": "The passive voice is formed with the correct form of 'be' + past participle. 'Was written' is the correct passive form. Option A confuses direct and indirect objects. Options C and D use incorrect past participle forms."
+          },
+          {
+            "id": "mcq_02_q2",
+            "question": "Select the sentence with correct subject-verb agreement.",
+            "options": [
+              "The group of students are studying.",
+              "Neither of the answers are correct.",
+              "Each of the exercises has a clear explanation.",
+              "A number of questions was unanswered."
+            ],
+            "answer": 2,
+            "explanation": "'Each' is a singular pronoun and requires a singular verb ('has'). 'The group' takes a singular verb in American English. 'Neither' takes a singular verb. 'A number of' takes a plural verb."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "vocab_01",
+        "title": "Vocabulary Practice 1",
+        "instruction": "Choose the correct meaning of each word as it is used in the given context.",
+        "questions": [
+          {
+            "id": "vocab_01_q1",
+            "context": "The scientist made a significant contribution to the field of renewable energy.",
+            "question": "What does 'significant' mean in this sentence?",
+            "options": [
+              "Small and unimportant",
+              "Difficult to understand",
+              "Important and meaningful",
+              "Strange and unusual"
+            ],
+            "answer": 2,
+            "word": "significant",
+            "explanation": "'Significant' means important, notable, or having a major effect. In academic and scientific contexts, it often describes discoveries or contributions that have a meaningful impact."
+          },
+          {
+            "id": "vocab_01_q2",
+            "context": "The government implemented a range of measures to mitigate the effects of climate change.",
+            "question": "What does 'mitigate' mean?",
+            "options": [
+              "To make worse",
+              "To ignore completely",
+              "To reduce or lessen",
+              "To increase rapidly"
+            ],
+            "answer": 2,
+            "word": "mitigate",
+            "explanation": "'Mitigate' means to make something less severe, serious, or painful. It is commonly used in formal, academic, and legal contexts when discussing ways to reduce negative impacts."
+          }
+        ]
+      },
+      {
+        "id": "vocab_02",
+        "title": "Vocabulary Practice 2",
+        "instruction": "Read each sentence and choose the word that best completes it.",
+        "questions": [
+          {
+            "id": "vocab_02_q1",
+            "context": "The professor delivered a _____ lecture that held the students' attention throughout.",
+            "question": "Which word best fits the blank?",
+            "options": [
+              "monotonous",
+              "captivating",
+              "irrelevant",
+              "confusing"
+            ],
+            "answer": 1,
+            "word": "captivating",
+            "explanation": "'Captivating' means highly attractive, engaging, or fascinating. It is the logical choice because the sentence states the lecture 'held the students' attention', indicating it was engaging, not dull or irrelevant."
+          },
+          {
+            "id": "vocab_02_q2",
+            "context": "The two scientists published _____ findings, each arriving at opposite conclusions from the same data.",
+            "question": "Which word best fits the blank?",
+            "options": [
+              "identical",
+              "similar",
+              "contradictory",
+              "supportive"
+            ],
+            "answer": 2,
+            "word": "contradictory",
+            "explanation": "'Contradictory' means directly opposed or inconsistent. The context clue 'opposite conclusions from the same data' signals that the findings disagreed with each other, making 'contradictory' the correct answer."
+          }
+        ]
+      }
+    ],
+    "synonyms": [
+      {
+        "id": "syn_01",
+        "title": "Synonyms Exercise 1",
+        "instruction": "For each word, choose the option that is closest in meaning.",
+        "questions": [
+          {
+            "id": "syn_01_q1",
+            "word": "enormous",
+            "sentence": "The library contained an enormous collection of historical manuscripts.",
+            "question": "Choose the synonym of 'enormous'.",
+            "options": ["tiny", "vast", "narrow", "hollow"],
+            "answer": 1,
+            "explanation": "'Enormous' and 'vast' both describe something very large in size or extent. 'Tiny' is the antonym. 'Narrow' and 'hollow' describe shape or space, not size."
+          },
+          {
+            "id": "syn_01_q2",
+            "word": "illustrate",
+            "sentence": "The teacher used diagrams to illustrate the grammatical rules.",
+            "question": "Choose the synonym of 'illustrate'.",
+            "options": ["complicate", "hide", "demonstrate", "contradict"],
+            "answer": 2,
+            "explanation": "'Illustrate' and 'demonstrate' both mean to make something clear by examples or visual means. The other options have opposite or unrelated meanings."
+          },
+          {
+            "id": "syn_01_q3",
+            "word": "inevitable",
+            "sentence": "With inadequate preparation, failure seemed inevitable.",
+            "question": "Choose the synonym of 'inevitable'.",
+            "options": ["unexpected", "avoidable", "uncertain", "unavoidable"],
+            "answer": 3,
+            "explanation": "'Inevitable' means certain to happen and impossible to avoid. 'Unavoidable' is its closest synonym. 'Avoidable' is the antonym, and 'unexpected' is unrelated to the certainty implied by 'inevitable'."
+          }
+        ]
+      },
+      {
+        "id": "syn_02",
+        "title": "Synonyms Exercise 2",
+        "instruction": "Select the word that is most similar in meaning to the given word.",
+        "questions": [
+          {
+            "id": "syn_02_q1",
+            "word": "concise",
+            "sentence": "The examiner praised the student for her concise and well-structured answer.",
+            "question": "Choose the synonym of 'concise'.",
+            "options": ["lengthy", "vague", "brief", "complicated"],
+            "answer": 2,
+            "explanation": "'Concise' means giving a lot of information clearly and in few words. 'Brief' shares this meaning. 'Lengthy' is the antonym. 'Vague' means lacking clarity, which is opposite to 'concise'."
+          },
+          {
+            "id": "syn_02_q2",
+            "word": "acquire",
+            "sentence": "Students are encouraged to acquire new vocabulary daily.",
+            "question": "Choose the synonym of 'acquire'.",
+            "options": ["lose", "gain", "ignore", "forget"],
+            "answer": 1,
+            "explanation": "'Acquire' and 'gain' both mean to obtain or come to have something. 'Lose' is the antonym. 'Ignore' and 'forget' are unrelated to obtaining."
+          }
+        ]
+      }
+    ],
+    "antonyms": [
+      {
+        "id": "ant_01",
+        "title": "Antonyms Exercise 1",
+        "instruction": "For each word, choose the option that is opposite in meaning.",
+        "questions": [
+          {
+            "id": "ant_01_q1",
+            "word": "ancient",
+            "sentence": "The museum displayed ancient artefacts from early civilisations.",
+            "question": "Choose the antonym of 'ancient'.",
+            "options": ["old", "historical", "modern", "traditional"],
+            "answer": 2,
+            "explanation": "'Ancient' means very old, from a long time ago. Its antonym is 'modern', meaning of the present or recent times. 'Old', 'historical', and 'traditional' are related in meaning to 'ancient', not opposite."
+          },
+          {
+            "id": "ant_01_q2",
+            "word": "expand",
+            "sentence": "The company plans to expand its operations internationally.",
+            "question": "Choose the antonym of 'expand'.",
+            "options": ["grow", "develop", "contract", "extend"],
+            "answer": 2,
+            "explanation": "'Expand' means to become or make larger. Its antonym is 'contract', meaning to become or make smaller. 'Grow', 'develop', and 'extend' are all synonyms of 'expand'."
+          },
+          {
+            "id": "ant_01_q3",
+            "word": "transparent",
+            "sentence": "The company was praised for its transparent reporting of financial results.",
+            "question": "Choose the antonym of 'transparent' as used in this context.",
+            "options": ["clear", "honest", "opaque", "visible"],
+            "answer": 2,
+            "explanation": "In this context, 'transparent' means open and honest. Its antonym is 'opaque', which means unclear or difficult to understand. Note that 'opaque' also has a literal meaning (not transparent to light), but in this contextual usage, it contrasts with the figurative sense of 'transparent'."
+          }
+        ]
+      },
+      {
+        "id": "ant_02",
+        "title": "Antonyms Exercise 2",
+        "instruction": "Select the word that is most opposite in meaning to the given word.",
+        "questions": [
+          {
+            "id": "ant_02_q1",
+            "word": "optimistic",
+            "sentence": "Despite the challenges, she remained optimistic about the outcome.",
+            "question": "Choose the antonym of 'optimistic'.",
+            "options": ["hopeful", "confident", "pessimistic", "realistic"],
+            "answer": 2,
+            "explanation": "'Optimistic' means having a positive expectation about future outcomes. Its direct antonym is 'pessimistic', meaning tending to see the worst in situations. 'Hopeful' and 'confident' are similar in meaning to 'optimistic'."
+          },
+          {
+            "id": "ant_02_q2",
+            "word": "voluntary",
+            "sentence": "Participation in the survey was entirely voluntary.",
+            "question": "Choose the antonym of 'voluntary'.",
+            "options": ["willing", "optional", "compulsory", "free"],
+            "answer": 2,
+            "explanation": "'Voluntary' means done by choice, without being forced. Its antonym is 'compulsory', meaning required by law or rules. 'Willing', 'optional', and 'free' are related in meaning to 'voluntary'."
+          }
+        ]
+      }
+    ],
+    "errorCorrection": [
+      {
+        "id": "error_01",
+        "title": "Error Correction 1",
+        "instruction": "Each sentence contains one grammatical error. Identify the error and write the corrected version.",
+        "questions": [
+          {
+            "id": "error_01_q1",
+            "sentence": "She has went to the library yesterday to return her books.",
+            "errorWord": "has went",
+            "correction": "went",
+            "correctedSentence": "She went to the library yesterday to return her books.",
+            "explanation": "The time marker 'yesterday' indicates a specific, completed past action. The simple past tense 'went' is required. The present perfect ('has gone') cannot be used with definite past time expressions like 'yesterday', 'last week', 'in 2020', etc."
+          },
+          {
+            "id": "error_01_q2",
+            "sentence": "The number of students in the class are increasing every year.",
+            "errorWord": "are",
+            "correction": "is",
+            "correctedSentence": "The number of students in the class is increasing every year.",
+            "explanation": "'The number of' is followed by a singular verb. Do not confuse this with 'a number of', which takes a plural verb. 'The number of students IS...' vs 'A number of students ARE...'"
+          },
+          {
+            "id": "error_01_q3",
+            "sentence": "He suggested to take a different approach to the problem.",
+            "errorWord": "to take",
+            "correction": "taking",
+            "correctedSentence": "He suggested taking a different approach to the problem.",
+            "explanation": "The verb 'suggest' must be followed by a gerund (-ing form), not a to-infinitive. Other verbs that follow this pattern include: recommend, avoid, consider, enjoy, finish, practise."
+          }
+        ]
+      },
+      {
+        "id": "error_02",
+        "title": "Error Correction 2",
+        "instruction": "Find and correct the grammatical error in each sentence. Each sentence has exactly one error.",
+        "questions": [
+          {
+            "id": "error_02_q1",
+            "sentence": "Despite of his best efforts, he failed to complete the assignment on time.",
+            "errorWord": "Despite of",
+            "correction": "Despite",
+            "correctedSentence": "Despite his best efforts, he failed to complete the assignment on time.",
+            "explanation": "'Despite' is a preposition and is used directly before a noun or noun phrase without 'of'. Do not confuse it with 'in spite of', which does take 'of'. Both 'despite his efforts' and 'in spite of his efforts' are correct."
+          },
+          {
+            "id": "error_02_q2",
+            "sentence": "The teacher, together with her students, were preparing for the annual exam.",
+            "errorWord": "were",
+            "correction": "was",
+            "correctedSentence": "The teacher, together with her students, was preparing for the annual exam.",
+            "explanation": "When the subject is followed by a parenthetical phrase such as 'together with', 'along with', or 'as well as', the verb agrees with the main subject only. Here, the main subject is 'the teacher' (singular), so the verb must be singular: 'was'."
+          }
+        ]
+      }
+    ],
+    "mixedReview": [
+      {
+        "id": "mixed_01",
+        "title": "Mixed Review 1",
+        "instruction": "This section contains a variety of question types. Read each question carefully and apply the appropriate skill.",
+        "questions": [
+          {
+            "id": "mixed_01_q1",
+            "subType": "mcq",
+            "question": "Choose the correct form: 'By the time the results are announced, we _____ waiting for three hours.'",
+            "options": [
+              "will wait",
+              "will have been waiting",
+              "have been waiting",
+              "are waiting"
+            ],
+            "answer": 1,
+            "explanation": "'By the time' followed by a present simple clause refers to a future point in time. The action of waiting will have been in progress up to that point, requiring the future perfect continuous: 'will have been waiting'."
+          },
+          {
+            "id": "mixed_01_q2",
+            "subType": "vocabulary",
+            "question": "Choose the word that best completes the sentence: 'The scientist's findings were so _____ that they changed the entire field of research.'",
+            "options": [
+              "ordinary",
+              "predictable",
+              "groundbreaking",
+              "irrelevant"
+            ],
+            "answer": 2,
+            "explanation": "'Groundbreaking' means innovative and pioneering — introducing a significant new development. The sentence says the findings 'changed the entire field', which indicates they were revolutionary, not ordinary or predictable."
+          },
+          {
+            "id": "mixed_01_q3",
+            "subType": "errorCorrection",
+            "question": "Which of the following sentences contains a grammatical error?",
+            "options": [
+              "Neither the students nor the teacher was prepared.",
+              "The data shows an increase in performance.",
+              "Each of the answers are clearly explained.",
+              "The committee has reached a decision."
+            ],
+            "answer": 2,
+            "explanation": "Option C contains an error. 'Each' is a singular indefinite pronoun and requires a singular verb: 'Each of the answers IS clearly explained.' The other options are all grammatically correct."
+          }
+        ]
+      },
+      {
+        "id": "mixed_02",
+        "title": "Mixed Review 2",
+        "instruction": "Answer each question by applying your knowledge of vocabulary, grammar, and reading skills.",
+        "questions": [
+          {
+            "id": "mixed_02_q1",
+            "subType": "synonyms",
+            "question": "Choose the word closest in meaning to 'perseverance'.",
+            "options": [
+              "Laziness",
+              "Impatience",
+              "Determination",
+              "Confusion"
+            ],
+            "answer": 2,
+            "explanation": "'Perseverance' means continued effort to do or achieve something despite difficulty or delay. 'Determination' captures this meaning most closely. 'Laziness' and 'impatience' are antonyms. 'Confusion' is unrelated."
+          },
+          {
+            "id": "mixed_02_q2",
+            "subType": "tenses",
+            "question": "Choose the correct form: 'The results _____ before the end of the semester.'",
+            "options": [
+              "will announce",
+              "will be announced",
+              "are announcing",
+              "have announced"
+            ],
+            "answer": 1,
+            "explanation": "The context requires the passive voice (results are announced BY someone). The future passive is formed with 'will be + past participle': 'will be announced'. Option A is active voice (results announcing — which makes no logical sense)."
+          }
+        ]
+      }
+    ]
+  }
+}

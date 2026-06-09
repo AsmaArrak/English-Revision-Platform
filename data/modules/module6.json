@@ -1,0 +1,2109 @@
+{
+  "id": "module6",
+  "title": "Module 6 — Civility",
+  "description": "This module explores voluntary work, children's environmental organizations, cooperation in group work, clubs and charities, and tolerance and respect for others. Grammar covers ability, offering help, the past progressive, expressing opinion, and expressing hope.",
+  "learningObjectives": [
+    "Express ability and inability using can, be able to, can't, and be unable to",
+    "Offer help using expressions: Can I help you? What can I do for you?",
+    "Use the past progressive (was/were + verb-ing) to describe ongoing past actions",
+    "Express opinions using I think, I believe, and In my opinion",
+    "Express hope using I hope + that clause"
+  ],
+  "vocabulary": [
+    {
+      "word": "volunteer",
+      "partOfSpeech": "noun / verb",
+      "definition": "A person who does work without being paid, or to offer to do such work.",
+      "example": "She volunteered at the local food bank every weekend.",
+      "synonyms": [
+        "helper",
+        "worker",
+        "contributor"
+      ],
+      "antonyms": []
+    },
+    {
+      "word": "to donate",
+      "partOfSpeech": "verb",
+      "definition": "To give money, goods, or time to a charitable cause.",
+      "example": "He donated blood at the local hospital twice a year.",
+      "synonyms": [
+        "give",
+        "contribute",
+        "offer"
+      ],
+      "antonyms": [
+        "take",
+        "receive",
+        "withhold"
+      ]
+    },
+    {
+      "word": "needy",
+      "partOfSpeech": "adjective",
+      "definition": "Not having enough food, money, or other basic necessities.",
+      "example": "The charity collects gifts for needy families every winter.",
+      "synonyms": [
+        "poor",
+        "deprived",
+        "underprivileged"
+      ],
+      "antonyms": [
+        "wealthy",
+        "rich",
+        "privileged"
+      ]
+    },
+    {
+      "word": "homeless",
+      "partOfSpeech": "adjective",
+      "definition": "Having nowhere to live; without a permanent home.",
+      "example": "The organisation builds shelters for homeless people.",
+      "synonyms": [
+        "destitute",
+        "without shelter",
+        "displaced"
+      ],
+      "antonyms": [
+        "housed",
+        "settled"
+      ]
+    },
+    {
+      "word": "disabled",
+      "partOfSpeech": "adjective",
+      "definition": "Having a physical or mental condition that limits activities.",
+      "example": "The charity provides free wheelchairs for disabled people.",
+      "synonyms": [
+        "physically impaired",
+        "handicapped"
+      ],
+      "antonyms": [
+        "able-bodied"
+      ]
+    },
+    {
+      "word": "reconciliation",
+      "partOfSpeech": "noun",
+      "definition": "The restoration of friendly relations after a disagreement or conflict.",
+      "example": "Ibrahim worked toward reconciliation between different communities.",
+      "synonyms": [
+        "peace-making",
+        "settlement",
+        "resolution"
+      ],
+      "antonyms": [
+        "conflict",
+        "division",
+        "hostility"
+      ]
+    },
+    {
+      "word": "peacemaker",
+      "partOfSpeech": "noun",
+      "definition": "A person who tries to bring about peace between people in conflict.",
+      "example": "Nicole was a natural peacemaker who helped immigrants learn English.",
+      "synonyms": [
+        "mediator",
+        "negotiator",
+        "conciliator"
+      ],
+      "antonyms": [
+        "troublemaker",
+        "agitator"
+      ]
+    },
+    {
+      "word": "to fit in",
+      "partOfSpeech": "verb phrase",
+      "definition": "To feel comfortable or accepted as part of a group.",
+      "example": "It took time for the immigrant children to fit in at their new school.",
+      "synonyms": [
+        "to belong",
+        "to integrate",
+        "to adapt"
+      ],
+      "antonyms": [
+        "to stand out",
+        "to be excluded"
+      ]
+    },
+    {
+      "word": "to take part in",
+      "partOfSpeech": "verb phrase",
+      "definition": "To participate in an activity or event.",
+      "example": "Hundreds of students took part in the environmental clean-up campaign.",
+      "synonyms": [
+        "to participate in",
+        "to join in",
+        "to engage in"
+      ],
+      "antonyms": [
+        "to withdraw from",
+        "to avoid"
+      ]
+    },
+    {
+      "word": "opportunity",
+      "partOfSpeech": "noun",
+      "definition": "A time or situation that makes it possible to do something.",
+      "example": "Volunteering gave her the opportunity to help others and learn new skills.",
+      "synonyms": [
+        "chance",
+        "occasion",
+        "possibility"
+      ],
+      "antonyms": [
+        "obstacle",
+        "barrier",
+        "difficulty"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Can / Be Able To (Ability and Inability)",
+      "explanation": "We use can and be able to to express that someone has the skill or power to do something.",
+      "rules": [
+        "can / to be able to = ability: She can speak three languages. / She is able to help.",
+        "can't / to be unable to = inability: Many children can't survive without help. / He is unable to walk.",
+        "Both can and be able to can be used in the present.",
+        "In other tenses, use be able to: She was able to finish (past). He will be able to help (future)."
+      ],
+      "examples": [
+        "Many children can't survive without our support.",
+        "She is able to volunteer every Saturday.",
+        "He was unable to attend because of illness."
+      ]
+    },
+    {
+      "title": "Offering Help",
+      "explanation": "We use these expressions when we want to offer our assistance to someone.",
+      "rules": [
+        "Can I help you?",
+        "What can I do for you?",
+        "How can I help you?",
+        "Do you need any help?",
+        "All these expressions are polite ways of offering assistance."
+      ],
+      "examples": [
+        "Can I help you carry those bags?",
+        "What can I do for you today?",
+        "Do you need any help finding the shelter?"
+      ]
+    },
+    {
+      "title": "Past Progressive (Continuous)",
+      "explanation": "The past progressive describes an action that was in progress at a specific time in the past.",
+      "rules": [
+        "Form: was / were + verb-ing",
+        "Use for ongoing actions in the past: They were helping each other all evening.",
+        "Often used with the simple past to show interruption: I was reading when she called.",
+        "Signal words: at that moment, at 5 o'clock, while, when"
+      ],
+      "examples": [
+        "They were helping each other with the project.",
+        "I was spending hours trying to understand the task.",
+        "While she was volunteering, she made many new friends."
+      ]
+    },
+    {
+      "title": "Expressing Opinion",
+      "explanation": "These phrases introduce a personal view or belief.",
+      "rules": [
+        "I think that + clause: I think that everyone should volunteer.",
+        "I believe that + clause: I believe that we all have a duty to help.",
+        "In my opinion, + clause: In my opinion, young people can make a real difference.",
+        "These phrases can be followed by a noun: I believe in volunteering."
+      ],
+      "examples": [
+        "I think that helping others is very rewarding.",
+        "I believe that every community needs volunteers.",
+        "In my opinion, tolerance is the most important civic value."
+      ]
+    },
+    {
+      "title": "Expressing Hope",
+      "explanation": "We use 'I hope' to express a wish or desire for a positive future outcome.",
+      "rules": [
+        "I hope + that + clause: I hope that we find peace.",
+        "She hoped that + clause (past): She hoped that she could help all the immigrants.",
+        "The clause after 'hope' usually uses a positive form."
+      ],
+      "examples": [
+        "I hope that we find peace in every community.",
+        "She hoped that she could make a difference.",
+        "We hope that all families will have a safe home one day."
+      ]
+    }
+  ],
+  "exercises": {
+    "reading": [
+      {
+        "id": "m6_read_01",
+        "title": "Kids F.A.C.E — Children Who Changed the World",
+        "passage": "In 1992, a nine-year-old girl named Melissa Poe from Nashville, USA, was watching a television programme about the environment. She was worried about what was happening to the planet, so she wrote a letter to the President of the United States asking him to help save the environment.\n\nWhen she did not receive a reply, Melissa decided to take action herself. She founded an organisation called Kids F.A.C.E — Kids for a Clean Environment. The organisation quickly grew, and today it has hundreds of thousands of members around the world.\n\nKids F.A.C.E members are able to take part in many different environmental activities. They plant trees, clean up rivers and parks, and campaign for recycling programmes in their schools and communities. Every member is given the opportunity to make a real contribution, however small.\n\nThe organisation also encourages young people to visit patients in hospitals and help elderly neighbours with their shopping and household chores. Melissa believed that community service should begin at home, in the streets and schools where children actually live.\n\nMelissa's story teaches us that even one person — even a child — can make a difference. She was unable to change things alone, but by bringing people together, she was able to achieve something remarkable. I hope that young people everywhere will be inspired by her example and realise that they too can help build a better world.",
+        "questions": [
+          {
+            "id": "m6_read_01_q1",
+            "question": "What inspired Melissa Poe to take action?",
+            "options": [
+              "Her teacher asked her to start a campaign",
+              "She watched a TV programme about the environment and was worried",
+              "She received a letter from the President",
+              "She read about Kids F.A.C.E in a newspaper"
+            ],
+            "answer": 1,
+            "explanation": "Melissa 'was watching a television programme about the environment' and became worried — this inspired her to act."
+          },
+          {
+            "id": "m6_read_01_q2",
+            "question": "What does 'F.A.C.E' stand for?",
+            "options": [
+              "Friends and Children Everywhere",
+              "Fun Activities for Clean Earth",
+              "Kids for a Clean Environment",
+              "The passage doesn't say what F.A.C.E stands for"
+            ],
+            "answer": 2,
+            "explanation": "The passage states that Kids F.A.C.E stands for 'Kids for a Clean Environment'."
+          },
+          {
+            "id": "m6_read_01_q3",
+            "question": "What is the main message of the final paragraph?",
+            "options": [
+              "Only presidents can change the world",
+              "Children should not get involved in politics",
+              "One person can make a difference by bringing others together",
+              "Environmental problems cannot be solved"
+            ],
+            "answer": 2,
+            "explanation": "The passage concludes that 'by bringing people together, she was able to achieve something remarkable' — one person can make a difference through collective action."
+          },
+          {
+            "id": "m6_read_01_q4",
+            "question": "Besides environmental activities, what else do Kids F.A.C.E members do?",
+            "options": [
+              "They organise political campaigns",
+              "They visit patients and help elderly neighbours",
+              "They raise money for the government",
+              "They build schools in poor countries"
+            ],
+            "answer": 1,
+            "explanation": "The passage mentions that members 'visit patients in hospitals and help elderly neighbours with their shopping and household chores'."
+          },
+          {
+            "id": "m6_read_01_q5",
+            "question": "Why was Melissa unable to change things alone?",
+            "options": [
+              "She was too young to write letters",
+              "She had no money to fund the organisation",
+              "No single person can solve large problems without others",
+              "The President refused to help her"
+            ],
+            "answer": 2,
+            "explanation": "The passage implies that bringing people together was key — one person alone cannot achieve what a collective effort can."
+          }
+        ]
+      },
+      {
+        "id": "m6_read_02",
+        "title": "Tolerance and Reconciliation",
+        "passage": "Nicole Evans grew up in a small town in the United States. From a young age, she noticed that immigrants who arrived in her community often struggled to fit in. They could not speak English well, and many people treated them unkindly. Nicole believed that this was wrong, and she hoped that things would change.\n\nWhen she was sixteen, Nicole set up a weekly class where she taught English to immigrant families for free. She was unable to change the attitudes of everyone around her, but she could give people the tools they needed to communicate and to feel less isolated. In her opinion, language is the key to belonging.\n\nIbrahim was born in Sierra Leone, a country that experienced terrible civil war. He had seen his community torn apart by conflict and was determined to do something about it. At the age of ten, he joined a musical youth organisation called Peace Links. The children were using music to build bridges between communities that had been enemies.\n\nPeace Links gave Ibrahim and his peers a first-hand opportunity to experience reconciliation. They were performing concerts together, sharing stories, and learning to trust people who had once seemed foreign and frightening. The organisation's mission was to prove that cooperation always produces better results than conflict.\n\nBoth Nicole and Ibrahim believe that young people have a special ability to create change. They think that tolerance, respect, and a willingness to listen are the most powerful tools for building a peaceful world. I hope that their stories inspire others to take action in their own communities.",
+        "questions": [
+          {
+            "id": "m6_read_02_q1",
+            "question": "What did Nicole set up when she was sixteen?",
+            "options": [
+              "A charity to help homeless people",
+              "A free English class for immigrant families",
+              "A musical organisation",
+              "A campaign against war"
+            ],
+            "answer": 1,
+            "explanation": "Nicole 'set up a weekly class where she taught English to immigrant families for free'."
+          },
+          {
+            "id": "m6_read_02_q2",
+            "question": "According to Nicole, what is 'the key to belonging'?",
+            "options": [
+              "Money",
+              "Education",
+              "Language",
+              "Music"
+            ],
+            "answer": 2,
+            "explanation": "Nicole says 'In her opinion, language is the key to belonging'."
+          },
+          {
+            "id": "m6_read_02_q3",
+            "question": "What were the children in Peace Links using to build bridges between communities?",
+            "options": [
+              "Sport",
+              "Language lessons",
+              "Music",
+              "Charity fundraising"
+            ],
+            "answer": 2,
+            "explanation": "The passage states 'The children were using music to build bridges between communities'."
+          },
+          {
+            "id": "m6_read_02_q4",
+            "question": "What was the mission of Peace Links?",
+            "options": [
+              "To raise money for war victims",
+              "To teach children how to play instruments",
+              "To prove that cooperation produces better results than conflict",
+              "To help immigrants learn a new language"
+            ],
+            "answer": 2,
+            "explanation": "The passage states the organisation's mission was 'to prove that cooperation always produces better results than conflict'."
+          },
+          {
+            "id": "m6_read_02_q5",
+            "question": "What do both Nicole and Ibrahim believe?",
+            "options": [
+              "Only adults can make a real difference in society",
+              "Young people have a special ability to create change",
+              "Music is more powerful than language",
+              "Governments should solve all community problems"
+            ],
+            "answer": 1,
+            "explanation": "The passage says 'Both Nicole and Ibrahim believe that young people have a special ability to create change'."
+          }
+        ]
+      }
+    ],
+    "fillBlanks": [
+      {
+        "id": "m6_fb_01",
+        "title": "Civility — Fill in the Blanks",
+        "instruction": "Complete each paragraph using the correct words from the word bank provided.",
+        "paragraphs": [
+          {
+            "id": "m6_fb_p1",
+            "title": "Getting Involved in the Community",
+            "text": "Every year, thousands of young people choose to become {1} and give their free time to help others. They see it as an {2} to learn new skills and make a positive difference in society. Many students {3} in local campaigns to clean up parks and rivers. They {4} their time and energy without expecting anything in return. Community leaders {5} that more young people will join these efforts in the future. Schools also encourage pupils to {6} community projects during the holidays. In my {7}, every citizen has a duty to help those around them. When people work together, they {8} achieve great things. A student who {9} that she could not make a difference on her own soon discovered that teamwork was the key. The group was {10} a fundraising event when she finally decided to join.",
+            "wordBank": [
+              "volunteer",
+              "opportunity",
+              "take part in",
+              "donate",
+              "hope",
+              "join",
+              "opinion",
+              "can",
+              "believed",
+              "organising"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "volunteer",
+                "explanation": "'Volunteer' means a person who gives their time freely to help others without payment."
+              },
+              "2": {
+                "answer": "opportunity",
+                "explanation": "'Opportunity' means a favourable chance or situation — here, a chance to learn and help."
+              },
+              "3": {
+                "answer": "take part in",
+                "explanation": "'Take part in' means to participate in an activity — students joined local campaigns."
+              },
+              "4": {
+                "answer": "donate",
+                "explanation": "'Donate' means to give something freely — here, donating time and energy to community work."
+              },
+              "5": {
+                "answer": "hope",
+                "explanation": "'Hope that + clause' expresses a wish for a positive future outcome."
+              },
+              "6": {
+                "answer": "join",
+                "explanation": "'Join' means to become part of an activity or group — here, joining community projects."
+              },
+              "7": {
+                "answer": "opinion",
+                "explanation": "'In my opinion' is a phrase used to introduce a personal view."
+              },
+              "8": {
+                "answer": "can",
+                "explanation": "'Can' expresses present ability — people working together are able to achieve great things."
+              },
+              "9": {
+                "answer": "believed",
+                "explanation": "'Believed that + clause' expresses a past view or conviction."
+              },
+              "10": {
+                "answer": "organising",
+                "explanation": "Past progressive 'was organising' describes an ongoing past action — the group was in the middle of organising an event."
+              }
+            }
+          },
+          {
+            "id": "m6_fb_p2",
+            "title": "Helping the Homeless",
+            "text": "In many cities, {1} people sleep on the streets because they have no permanent home. Charities work hard to provide them with food, warm clothing, and shelter. Last winter, a group of volunteers {2} soup and blankets to people living outdoors. They {3} that their small acts of kindness would make a real difference. The volunteers were {4} hot meals when a journalist arrived to write about their work. In my {5}, every community should have a centre where homeless people can feel safe and welcome. Young people {6} in campaigns to raise awareness about homelessness in their cities. Many of them also {7} money to organisations that build affordable housing. A local charity said it {8} to open three new shelters before the end of the year. With more support, it {9} help hundreds of families find a permanent place to live. I {10} that one day no one will have to sleep on the streets.",
+            "wordBank": [
+              "homeless",
+              "donated",
+              "hoped",
+              "serving",
+              "opinion",
+              "took part",
+              "raised",
+              "was able",
+              "can",
+              "hope"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "homeless",
+                "explanation": "'Homeless' means having no permanent home — people sleeping on streets are homeless."
+              },
+              "2": {
+                "answer": "donated",
+                "explanation": "'Donated' means to give something to a charitable cause — the volunteers gave soup and blankets."
+              },
+              "3": {
+                "answer": "hoped",
+                "explanation": "'Hoped that + clause' expresses a past wish — volunteers wished their kindness would help."
+              },
+              "4": {
+                "answer": "serving",
+                "explanation": "Past progressive 'were serving' describes an ongoing past action — serving meals was in progress when the journalist arrived."
+              },
+              "5": {
+                "answer": "opinion",
+                "explanation": "'In my opinion' introduces a personal view about what communities should provide."
+              },
+              "6": {
+                "answer": "took part",
+                "explanation": "'Took part in' means participated in — young people joined campaigns about homelessness."
+              },
+              "7": {
+                "answer": "raised",
+                "explanation": "'Raised money' means collected funds — here by donating to housing organisations."
+              },
+              "8": {
+                "answer": "was able",
+                "explanation": "'Was able to' expresses past ability — the charity had the capacity to open new shelters."
+              },
+              "9": {
+                "answer": "can",
+                "explanation": "'Can' expresses present ability — with more support, the charity is able to help more families."
+              },
+              "10": {
+                "answer": "hope",
+                "explanation": "'I hope that + clause' expresses a wish for a positive future — no one sleeping on streets."
+              }
+            }
+          },
+          {
+            "id": "m6_fb_p3",
+            "title": "Donating for a Good Cause",
+            "text": "Each year, millions of people {1} money, food, and clothing to charities that support {2} families. These are families who cannot afford basic necessities like food, medicine, or school supplies. Last month, students at a local school collected over five hundred books to {3} to a library in a poor neighbourhood. They were {4} the books into boxes when the head teacher came to congratulate them. In my {5}, acts of generosity like this create stronger and more caring communities. The students also had the {6} to visit the library and meet the children who would use their donated books. A young volunteer {7} that she could inspire her classmates to give more regularly. She organised a monthly donation drive so that everyone could {8}. I {9} that this kind of initiative will spread to other schools. Together, we {10} build a more equal and compassionate society.",
+            "wordBank": [
+              "donate",
+              "needy",
+              "give",
+              "packing",
+              "opinion",
+              "opportunity",
+              "hoped",
+              "participate",
+              "hope",
+              "can"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "donate",
+                "explanation": "'Donate' means to give money or goods to a charitable cause."
+              },
+              "2": {
+                "answer": "needy",
+                "explanation": "'Needy families' are those who lack basic necessities like food or shelter."
+              },
+              "3": {
+                "answer": "give",
+                "explanation": "'Give to' means to offer or contribute something — the students gave books to a library."
+              },
+              "4": {
+                "answer": "packing",
+                "explanation": "Past progressive 'were packing' describes the ongoing action of placing books into boxes."
+              },
+              "5": {
+                "answer": "opinion",
+                "explanation": "'In my opinion' is used to introduce a personal view."
+              },
+              "6": {
+                "answer": "opportunity",
+                "explanation": "'Opportunity' means a favourable situation — the students had a chance to visit and meet the children."
+              },
+              "7": {
+                "answer": "hoped",
+                "explanation": "'Hoped that + clause' expresses a past wish — the volunteer wanted to inspire classmates."
+              },
+              "8": {
+                "answer": "participate",
+                "explanation": "'Participate' means to take part — everyone could join the donation drive."
+              },
+              "9": {
+                "answer": "hope",
+                "explanation": "'I hope that + clause' expresses a wish for the initiative to spread."
+              },
+              "10": {
+                "answer": "can",
+                "explanation": "'Can' expresses present ability — together, people are able to build a better society."
+              }
+            }
+          },
+          {
+            "id": "m6_fb_p4",
+            "title": "Supporting Disabled People",
+            "text": "The Disabled Living Foundation is a charity that helps {1} people live more independently. Many people with physical conditions {2} move around their homes without special equipment. The foundation provides free wheelchairs and stair lifts so that everyone {3} access all areas of their home. Last year, while engineers {4} a stair lift for an elderly man, his family expressed deep gratitude. They {5} that the equipment would give him a much better quality of life. Volunteers also {6} money to the foundation so it could reach more people in need. In my {7}, no person should be left behind because of a physical disability. Young people {8} in fundraising events to support the foundation's work. I {9} that one day all disabled people will have access to the help they need. Together, communities {10} create a more inclusive and supportive world.",
+            "wordBank": [
+              "disabled",
+              "cannot",
+              "can",
+              "installing",
+              "hoped",
+              "donated",
+              "opinion",
+              "took part",
+              "hope",
+              "can"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "disabled",
+                "explanation": "'Disabled people' are those with physical or mental conditions that limit their activities."
+              },
+              "2": {
+                "answer": "cannot",
+                "explanation": "'Cannot' expresses present inability — some people are unable to move around without equipment."
+              },
+              "3": {
+                "answer": "can",
+                "explanation": "'Can' expresses present ability — with equipment, everyone is able to access their home."
+              },
+              "4": {
+                "answer": "installing",
+                "explanation": "Past progressive 'were installing' describes the ongoing action of fitting a stair lift."
+              },
+              "5": {
+                "answer": "hoped",
+                "explanation": "'Hoped that + clause' expresses a past wish — the family wanted the equipment to improve his life."
+              },
+              "6": {
+                "answer": "donated",
+                "explanation": "'Donated money' means giving funds freely to support the foundation."
+              },
+              "7": {
+                "answer": "opinion",
+                "explanation": "'In my opinion' introduces a personal view about inclusion and disability."
+              },
+              "8": {
+                "answer": "took part",
+                "explanation": "'Took part in' means participated — young people joined fundraising events."
+              },
+              "9": {
+                "answer": "hope",
+                "explanation": "'I hope that + clause' expresses a wish that all disabled people receive the help they need."
+              },
+              "10": {
+                "answer": "can",
+                "explanation": "'Can' expresses present ability — communities are able to create a more inclusive world."
+              }
+            }
+          },
+          {
+            "id": "m6_fb_p5",
+            "title": "Civic Values and Community Service",
+            "text": "Civic values such as respect, tolerance, and cooperation are essential for a peaceful and well-functioning community. When people {1} in community service, they develop a stronger sense of belonging and responsibility. Many young {2} give their free time to help elderly neighbours, clean public spaces, and support local charities. They {3} money and supplies to food banks so that {4} families can receive essential help. In my {5}, this kind of service should be encouraged in every school. A student who {6} she could not find the time eventually discovered that even one hour a week could make a real difference. She was {7} visits to a care home for elderly residents when she realised how much her presence meant to them. She {8} that the visits would continue every weekend. Communities where people help each other {9} become safer and happier places. I {10} that more citizens will choose to serve their communities in the years ahead.",
+            "wordBank": [
+              "take part",
+              "volunteers",
+              "donate",
+              "needy",
+              "opinion",
+              "thought",
+              "organising",
+              "hoped",
+              "can",
+              "hope"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "take part",
+                "explanation": "'Take part in' means to participate — people joining community service develop a sense of belonging."
+              },
+              "2": {
+                "answer": "volunteers",
+                "explanation": "'Volunteers' are people who give their time freely to help others."
+              },
+              "3": {
+                "answer": "donate",
+                "explanation": "'Donate' means to give freely — donating money and supplies to food banks."
+              },
+              "4": {
+                "answer": "needy",
+                "explanation": "'Needy families' are those who lack basic necessities and require essential help."
+              },
+              "5": {
+                "answer": "opinion",
+                "explanation": "'In my opinion' introduces a personal view about community service in schools."
+              },
+              "6": {
+                "answer": "thought",
+                "explanation": "'Thought' expresses a past belief — the student previously believed she had no time."
+              },
+              "7": {
+                "answer": "organising",
+                "explanation": "Past progressive 'was organising' describes an ongoing past action — arranging care home visits."
+              },
+              "8": {
+                "answer": "hoped",
+                "explanation": "'Hoped that + clause' expresses a past wish for the visits to continue."
+              },
+              "9": {
+                "answer": "can",
+                "explanation": "'Can' expresses present ability — communities that help each other are able to become safer."
+              },
+              "10": {
+                "answer": "hope",
+                "explanation": "'I hope that + clause' expresses a wish for more civic participation in the future."
+              }
+            }
+          },
+          {
+            "id": "m6_fb_p6",
+            "title": "Reconciliation and Peacemaking",
+            "text": "After years of conflict, some communities find it very difficult to trust each other again. A {1} is someone who works patiently to help people resolve their differences and restore friendly relations. {2} is the process of ending hostility and rebuilding trust between groups that have been in conflict. Ibrahim joined Peace Links because he wanted to help bring his divided community together. While the young members {3} concerts, they were also learning to listen to and respect each other. Ibrahim {4} that music could not heal such deep wounds at first, but he soon changed his mind. He {5} in every rehearsal and performance with great dedication. The organisation gave him the {6} to meet young people from communities he had once feared. He {7} that all his peers would come to value peace as much as he did. In my {8}, reconciliation is always possible when people are willing to listen. Communities {9} overcome even the deepest divisions if they work together with respect and patience. I {10} that more organisations like Peace Links will be created around the world.",
+            "wordBank": [
+              "peacemaker",
+              "Reconciliation",
+              "performing",
+              "thought",
+              "took part",
+              "opportunity",
+              "hoped",
+              "opinion",
+              "can",
+              "hope"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "peacemaker",
+                "explanation": "A 'peacemaker' is a person who helps conflicting parties resolve differences and restore peace."
+              },
+              "2": {
+                "answer": "Reconciliation",
+                "explanation": "'Reconciliation' is the restoration of friendly relations after a period of conflict."
+              },
+              "3": {
+                "answer": "performing",
+                "explanation": "Past progressive 'were performing' describes the ongoing past action of giving concerts."
+              },
+              "4": {
+                "answer": "thought",
+                "explanation": "'Thought' expresses a past belief — Ibrahim initially doubted that music could heal wounds."
+              },
+              "5": {
+                "answer": "took part",
+                "explanation": "'Took part in' means participated — Ibrahim joined every rehearsal and performance."
+              },
+              "6": {
+                "answer": "opportunity",
+                "explanation": "'Opportunity' means a favourable chance — Peace Links gave Ibrahim the chance to meet others."
+              },
+              "7": {
+                "answer": "hoped",
+                "explanation": "'Hoped that + clause' expresses a past wish — Ibrahim wanted all peers to value peace."
+              },
+              "8": {
+                "answer": "opinion",
+                "explanation": "'In my opinion' introduces a personal view about the possibility of reconciliation."
+              },
+              "9": {
+                "answer": "can",
+                "explanation": "'Can' expresses present ability — communities working together are able to overcome divisions."
+              },
+              "10": {
+                "answer": "hope",
+                "explanation": "'I hope that + clause' expresses a wish for more peacemaking organisations worldwide."
+              }
+            }
+          },
+          {
+            "id": "m6_fb_p7",
+            "title": "Fitting In and Social Inclusion",
+            "text": "When people move to a new country or neighbourhood, it can be difficult to {1} at first. Nicole Evans noticed that immigrants in her town struggled to communicate and felt isolated. She believed that everyone deserves the {2} to feel accepted and valued in their community. Nicole started a free English class so that immigrant families could learn to communicate and {3} in their new home. While she {4} her lessons, she also helped students fill out important documents and find local services. She was a natural {5}, always finding ways to help different groups understand each other. Nicole {6} that she could change the attitude of everyone around her, but she focused on what she could do. She {7} in charity events to raise money for immigrant support services. Many of her students were {8} but worked very hard to overcome every challenge. I {9} that every community will make a greater effort to welcome and include newcomers. In my {10}, a welcoming community is a stronger community.",
+            "wordBank": [
+              "fit in",
+              "opportunity",
+              "belong",
+              "teaching",
+              "peacemaker",
+              "could not",
+              "took part",
+              "needy",
+              "hope",
+              "opinion"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "fit in",
+                "explanation": "'Fit in' means to feel comfortable and accepted as part of a group or community."
+              },
+              "2": {
+                "answer": "opportunity",
+                "explanation": "'Opportunity' means a favourable chance — everyone deserves a chance to feel accepted."
+              },
+              "3": {
+                "answer": "belong",
+                "explanation": "'Belong' means to feel accepted and part of a community — similar in meaning to 'fit in'."
+              },
+              "4": {
+                "answer": "teaching",
+                "explanation": "Past progressive 'was teaching' describes the ongoing action of conducting lessons."
+              },
+              "5": {
+                "answer": "peacemaker",
+                "explanation": "A 'peacemaker' helps different groups understand each other — Nicole did exactly that."
+              },
+              "6": {
+                "answer": "could not",
+                "explanation": "'Could not' expresses past inability — Nicole was unable to change everyone's attitude."
+              },
+              "7": {
+                "answer": "took part",
+                "explanation": "'Took part in' means participated — Nicole joined charity events for immigrant services."
+              },
+              "8": {
+                "answer": "needy",
+                "explanation": "'Needy' means lacking resources — some of Nicole's students had very little but worked hard."
+              },
+              "9": {
+                "answer": "hope",
+                "explanation": "'I hope that + clause' expresses a wish for communities to be more welcoming."
+              },
+              "10": {
+                "answer": "opinion",
+                "explanation": "'In my opinion' introduces a personal view that welcoming communities are stronger."
+              }
+            }
+          },
+          {
+            "id": "m6_fb_p8",
+            "title": "Young Volunteers Making a Difference",
+            "text": "Young people have a remarkable ability to inspire change when they choose to {1} in community projects. A group of teenagers in one city decided to create a small garden on a piece of unused land to grow vegetables for {2} families in their neighbourhood. They were {3} the soil and planting seeds when a local newspaper reporter came to interview them. The reporter {4} that she could write a story to help the group find more volunteers. She {5} that their project would attract attention and inspire others to act. In my {6}, stories like this one show that even young people {7} make a meaningful contribution to society. The teenagers also {8} their weekends to visit elderly residents who could not leave their homes. They were unable to {9} large amounts of money, but they gave generously of their time. I {10} that their example will motivate many more young people to get involved.",
+            "wordBank": [
+              "take part",
+              "needy",
+              "digging",
+              "offered",
+              "hoped",
+              "opinion",
+              "can",
+              "donated",
+              "donate",
+              "hope"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "take part",
+                "explanation": "'Take part in' means to participate — young people joining community projects."
+              },
+              "2": {
+                "answer": "needy",
+                "explanation": "'Needy families' are those who lack basic necessities — vegetables would help them."
+              },
+              "3": {
+                "answer": "digging",
+                "explanation": "Past progressive 'were digging' describes the ongoing action of preparing soil for the garden."
+              },
+              "4": {
+                "answer": "offered",
+                "explanation": "'Offered' means to propose or volunteer to do something — the reporter offered to write the story."
+              },
+              "5": {
+                "answer": "hoped",
+                "explanation": "'Hoped that + clause' expresses a past wish — the reporter wanted the story to inspire others."
+              },
+              "6": {
+                "answer": "opinion",
+                "explanation": "'In my opinion' introduces a personal view about young people and community contribution."
+              },
+              "7": {
+                "answer": "can",
+                "explanation": "'Can' expresses present ability — young people are able to make a meaningful contribution."
+              },
+              "8": {
+                "answer": "donated",
+                "explanation": "'Donated their weekends' means they gave their free time voluntarily to visit elderly residents."
+              },
+              "9": {
+                "answer": "donate",
+                "explanation": "'Donate money' means to give funds to a cause — the teens had no money but gave their time."
+              },
+              "10": {
+                "answer": "hope",
+                "explanation": "'I hope that + clause' expresses a wish for the teens' example to motivate others."
+              }
+            }
+          },
+          {
+            "id": "m6_fb_p9",
+            "title": "A Community Fundraising Project",
+            "text": "Last spring, residents of a small town came together to raise money for a new community centre. The centre would be open to all, including elderly, {1}, and {2} residents who needed a safe and accessible space to meet. A local {3} organised the fundraising campaign and encouraged everyone to {4} in baking sales, sponsored walks, and charity auctions. While the main organisers {5} the event schedule, other residents were collecting donations and spreading the word. A retired teacher {6} that she could contribute by teaching free art classes at the centre once it was built. She {7} that the new space would bring the whole community together. Local businesses {8} equipment and furniture so that the renovation costs would be lower. In my {9}, community centres like this one give people the {10} to connect, learn, and support one another.",
+            "wordBank": [
+              "disabled",
+              "homeless",
+              "volunteer",
+              "take part",
+              "finalising",
+              "offered",
+              "hoped",
+              "donated",
+              "opinion",
+              "opportunity"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "disabled",
+                "explanation": "'Disabled residents' are those with physical or mental conditions who need accessible spaces."
+              },
+              "2": {
+                "answer": "homeless",
+                "explanation": "'Homeless residents' are those without a permanent home who need safe community spaces."
+              },
+              "3": {
+                "answer": "volunteer",
+                "explanation": "A 'volunteer' organised the campaign — a person giving their time freely for the community."
+              },
+              "4": {
+                "answer": "take part",
+                "explanation": "'Take part in' means to participate — everyone was encouraged to join various fundraising activities."
+              },
+              "5": {
+                "answer": "finalising",
+                "explanation": "Past progressive 'were finalising' describes the ongoing action of completing the event schedule."
+              },
+              "6": {
+                "answer": "offered",
+                "explanation": "'Offered' means to volunteer to do something — the teacher proposed to teach art classes."
+              },
+              "7": {
+                "answer": "hoped",
+                "explanation": "'Hoped that + clause' expresses a past wish — she wanted the centre to unite the community."
+              },
+              "8": {
+                "answer": "donated",
+                "explanation": "'Donated equipment' means businesses gave items freely to reduce renovation costs."
+              },
+              "9": {
+                "answer": "opinion",
+                "explanation": "'In my opinion' introduces a personal view about the value of community centres."
+              },
+              "10": {
+                "answer": "opportunity",
+                "explanation": "'Opportunity' means a favourable chance — community centres give people the chance to connect and learn."
+              }
+            }
+          },
+          {
+            "id": "m6_fb_p10",
+            "title": "Building a Culture of Civility",
+            "text": "Civility means treating every person with dignity and respect, regardless of their background or circumstances. In a truly civil society, people actively help those who are {1} or in need. They {2} their time and resources to charities and community projects without being asked. Young people who grow up with these values are more likely to become responsible citizens who {3} in public life. A school that teaches civility gives its students the {4} to develop empathy and a sense of shared responsibility. While teachers were {5} lessons on tolerance and cooperation, students were also learning how to work as a team. One teacher {6} she could see a real change in her students' behaviour over the course of the year. She {7} that her students would carry these values with them into adult life. In my {8}, building a culture of civility starts at home and in the classroom. Every small act of kindness {9} create a ripple effect that changes a community. I {10} that future generations will value civility as one of the most important qualities a person can have.",
+            "wordBank": [
+              "needy",
+              "donate",
+              "take part",
+              "opportunity",
+              "teaching",
+              "could",
+              "hoped",
+              "opinion",
+              "can",
+              "hope"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "needy",
+                "explanation": "'Needy' means lacking basic necessities — a civil society helps those who are in need."
+              },
+              "2": {
+                "answer": "donate",
+                "explanation": "'Donate their time and resources' means to give freely to community causes."
+              },
+              "3": {
+                "answer": "take part",
+                "explanation": "'Take part in' means to participate — responsible citizens join in public life."
+              },
+              "4": {
+                "answer": "opportunity",
+                "explanation": "'Opportunity' means a favourable chance — school gives students the chance to develop empathy."
+              },
+              "5": {
+                "answer": "teaching",
+                "explanation": "Past progressive 'were teaching' describes the ongoing action of delivering lessons on tolerance."
+              },
+              "6": {
+                "answer": "could",
+                "explanation": "'Could see' expresses past ability — the teacher was able to observe a change in students."
+              },
+              "7": {
+                "answer": "hoped",
+                "explanation": "'Hoped that + clause' expresses a past wish — the teacher wanted students to keep these values."
+              },
+              "8": {
+                "answer": "opinion",
+                "explanation": "'In my opinion' introduces a personal view about where civility begins."
+              },
+              "9": {
+                "answer": "can",
+                "explanation": "'Can' expresses present ability — a small act of kindness is able to create a ripple effect."
+              },
+              "10": {
+                "answer": "hope",
+                "explanation": "'I hope that + clause' expresses a wish that future generations will value civility."
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "tenses": [
+      {
+        "id": "m6_ten_01",
+        "title": "Correct Form — Civility",
+        "instruction": "Read each paragraph. Fill in each blank with the correct word or form.",
+        "paragraphs": [
+          {
+            "id": "m6_ten_01_p1",
+            "title": "Volunteering at the Food Bank",
+            "text": "Sara and her classmates {1}(volunteer) at a local food bank every Saturday morning. While they {2}(sort) through donations last weekend, they met an elderly man who had lived alone for years. Sara {3}(feel) that everyone should give some time to help those in need. She said she {4}(hope) their efforts would inspire other young people to get involved. By the end of the day, they had {5}(distribute) food to more than fifty families.",
+            "blanks": {
+              "1": {
+                "answer": "volunteer",
+                "explanation": "Simple present for a habitual action: they volunteer every Saturday."
+              },
+              "2": {
+                "answer": "were sorting",
+                "explanation": "Past progressive for an action in progress at a past moment: they were sorting through donations."
+              },
+              "3": {
+                "answer": "felt",
+                "explanation": "Simple past for a completed past feeling: Sara felt that everyone should help."
+              },
+              "4": {
+                "answer": "hoped",
+                "explanation": "Simple past in reported speech: she said she hoped."
+              },
+              "5": {
+                "answer": "distributed",
+                "explanation": "Past perfect for a completed action before another past time: they had distributed food by the end of the day."
+              }
+            }
+          },
+          {
+            "id": "m6_ten_01_p2",
+            "title": "Helping the Homeless",
+            "text": "The number of {1}(home) people in big cities has been growing for years. Charities which {2}(dedicate) themselves to helping homeless people provide food, warm clothing, and shelter. Last winter, a group of volunteers {3}(spend) their weekends at a shelter in the city centre. They {4}(be able to) make a real difference to the lives of the people they helped. One volunteer said she {5}(hope) that one day everyone would have a safe place to sleep.",
+            "blanks": {
+              "1": {
+                "answer": "homeless",
+                "explanation": "Adjective describing people without a home: homeless people."
+              },
+              "2": {
+                "answer": "dedicate",
+                "explanation": "Simple present in a relative clause: charities which dedicate themselves."
+              },
+              "3": {
+                "answer": "spent",
+                "explanation": "Simple past for a completed past habit: they spent their weekends at a shelter."
+              },
+              "4": {
+                "answer": "were able to",
+                "explanation": "Past form of 'be able to' expressing past ability: they were able to make a difference."
+              },
+              "5": {
+                "answer": "hoped",
+                "explanation": "Simple past in reported speech: she said she hoped."
+              }
+            }
+          },
+          {
+            "id": "m6_ten_01_p3",
+            "title": "A Charity Campaign",
+            "text": "The school {1}(organise) a charity campaign to collect books and clothes for needy families last term. Students were asked to {2}(donate) items that were still in good condition. While the campaign {3}(run), the school hall was turned into a sorting centre. Teachers who {4}(take part in) the campaign said it was one of the most rewarding things they had ever done. By the end of the week, the school {5}(collect) over four hundred items.",
+            "blanks": {
+              "1": {
+                "answer": "organised",
+                "explanation": "Simple past for a completed past event: the school organised a campaign."
+              },
+              "2": {
+                "answer": "donate",
+                "explanation": "Bare infinitive after 'were asked to': students were asked to donate."
+              },
+              "3": {
+                "answer": "was running",
+                "explanation": "Past progressive for an ongoing background action: while the campaign was running."
+              },
+              "4": {
+                "answer": "took part in",
+                "explanation": "Simple past phrasal verb in a relative clause: teachers who took part in the campaign."
+              },
+              "5": {
+                "answer": "had collected",
+                "explanation": "Past perfect for a completed action before another past point: the school had collected over four hundred items by the end of the week."
+              }
+            }
+          },
+          {
+            "id": "m6_ten_01_p4",
+            "title": "Supporting People with Disabilities",
+            "text": "People with {1}(disable) should have exactly the same opportunities as everyone else. Schools should make sure that all activities are {2}(access) to disabled students. A student who {3}(feel) included in class activities is more likely to develop confidence and do well. Adam, who {4}(use) a wheelchair, said he was grateful for the ramp that the school had installed. He added that he {5}(hope) other schools would follow the same example.",
+            "blanks": {
+              "1": {
+                "answer": "disabilities",
+                "explanation": "Plural noun: physical or mental conditions are called disabilities."
+              },
+              "2": {
+                "answer": "accessible",
+                "explanation": "Adjective meaning easy to reach or use: activities should be accessible."
+              },
+              "3": {
+                "answer": "feels",
+                "explanation": "Simple present third person singular in a relative clause: a student who feels included."
+              },
+              "4": {
+                "answer": "uses",
+                "explanation": "Simple present in a relative clause: Adam, who uses a wheelchair."
+              },
+              "5": {
+                "answer": "hoped",
+                "explanation": "Simple past in reported speech: he added that he hoped."
+              }
+            }
+          },
+          {
+            "id": "m6_ten_01_p5",
+            "title": "The Peacemaker",
+            "text": "Adam was well known in his school for {1}(be) a peacemaker. Whenever two students {2}(argue), he would step in calmly and help them to find a solution. He believed that {3}(reconcile) was always better than continuing a conflict. Thanks to his efforts, the school {4}(become) a much more peaceful place for everyone. His teacher said she had never {5}(see) a student with such natural skill for resolving disagreements.",
+            "blanks": {
+              "1": {
+                "answer": "being",
+                "explanation": "Gerund after the preposition 'for': known for being a peacemaker."
+              },
+              "2": {
+                "answer": "argued",
+                "explanation": "Simple past in a whenever clause: whenever two students argued."
+              },
+              "3": {
+                "answer": "reconciliation",
+                "explanation": "Noun form of reconcile: the process of restoring friendly relations is reconciliation."
+              },
+              "4": {
+                "answer": "became",
+                "explanation": "Simple past: the school became a more peaceful place."
+              },
+              "5": {
+                "answer": "seen",
+                "explanation": "Present perfect: she had never seen (past participle of see)."
+              }
+            }
+          },
+          {
+            "id": "m6_ten_01_p6",
+            "title": "A Helping Hand in the Park",
+            "text": "While Sara {1}(clean) the park last Saturday, she found a bag of rubbish someone had left on the grass. Two boys who {2}(play) football nearby noticed her carrying heavy bags. They immediately stopped {3}(play) and offered to help. Sara was {4}(please) by their kindness and thanked them warmly. She told them she {5}(believe) that small acts of kindness could change a whole community.",
+            "blanks": {
+              "1": {
+                "answer": "was cleaning",
+                "explanation": "Past progressive for an action in progress when another happened: while Sara was cleaning."
+              },
+              "2": {
+                "answer": "were playing",
+                "explanation": "Past progressive for a background ongoing action: boys who were playing football."
+              },
+              "3": {
+                "answer": "playing",
+                "explanation": "Gerund after 'stopped': they stopped playing (stopped the activity)."
+              },
+              "4": {
+                "answer": "pleased",
+                "explanation": "Adjective describing a feeling: Sara was pleased by their kindness."
+              },
+              "5": {
+                "answer": "believed",
+                "explanation": "Simple past in reported speech: she told them she believed."
+              }
+            }
+          },
+          {
+            "id": "m6_ten_01_p7",
+            "title": "Fitting In at a New School",
+            "text": "Moving to a new school is not always easy, especially when you have to {1}(fit in) with a new group of friends. Leila {2}(feel) very nervous on her first day because she did not know anyone. Her classmates, who {3}(notice) that she looked worried, went over to introduce themselves. By the end of the week, Leila {4}(settle in) well and was {5}(enjoy) her new school life.",
+            "blanks": {
+              "1": {
+                "answer": "fit in",
+                "explanation": "Bare infinitive after 'have to': you have to fit in with a new group."
+              },
+              "2": {
+                "answer": "felt",
+                "explanation": "Simple past: Leila felt very nervous on her first day."
+              },
+              "3": {
+                "answer": "noticed",
+                "explanation": "Simple past in a relative clause: classmates who noticed she looked worried."
+              },
+              "4": {
+                "answer": "had settled in",
+                "explanation": "Past perfect: by the end of the week, she had settled in well."
+              },
+              "5": {
+                "answer": "enjoying",
+                "explanation": "Present participle after 'was': she was enjoying her new school life."
+              }
+            }
+          },
+          {
+            "id": "m6_ten_01_p8",
+            "title": "Civic Values",
+            "text": "Living in a civilised society means that everyone has a responsibility to {1}(respect) the rights of others. People who {2}(show) kindness and patience in their daily interactions help to make the community a better place. Omar {3}(believe) that young people should be taught civic values from an early age. He said that if children {4}(learn) to be respectful, they would grow up to be responsible adults. The school which {5}(offer) a community service programme found that its students were more engaged.",
+            "blanks": {
+              "1": {
+                "answer": "respect",
+                "explanation": "Bare infinitive after 'means to': responsibility to respect others."
+              },
+              "2": {
+                "answer": "show",
+                "explanation": "Simple present in a relative clause: people who show kindness."
+              },
+              "3": {
+                "answer": "believed",
+                "explanation": "Simple past: Omar believed that young people should be taught civic values."
+              },
+              "4": {
+                "answer": "learned",
+                "explanation": "Simple past in a second conditional: if children learned to be respectful."
+              },
+              "5": {
+                "answer": "offered",
+                "explanation": "Simple past in a relative clause: the school which offered a programme."
+              }
+            }
+          },
+          {
+            "id": "m6_ten_01_p9",
+            "title": "Taking Part in School Activities",
+            "text": "Taking part in school activities gives students the {1}(opportune) to develop new skills and make new friends. Rania {2}(not take part in) any extracurricular activities before she joined the drama club last year. While the club {3}(rehearse) for the school play, she discovered she had a talent for acting. Her teacher, who {4}(notice) her confidence growing week by week, {5}(encourage) her to audition for the main role.",
+            "blanks": {
+              "1": {
+                "answer": "opportunity",
+                "explanation": "Noun form: a chance to do something is called an opportunity."
+              },
+              "2": {
+                "answer": "did not take part in",
+                "explanation": "Simple past negative: she did not take part in any activities before."
+              },
+              "3": {
+                "answer": "was rehearsing",
+                "explanation": "Past progressive for an ongoing background action: while the club was rehearsing."
+              },
+              "4": {
+                "answer": "noticed",
+                "explanation": "Simple past in a relative clause: the teacher who noticed her confidence growing."
+              },
+              "5": {
+                "answer": "encouraged",
+                "explanation": "Simple past: the teacher encouraged her to audition."
+              }
+            }
+          },
+          {
+            "id": "m6_ten_01_p10",
+            "title": "Making a Difference",
+            "text": "Many young people today believe they {1}(can) make a real difference to the world around them. Sara, who {2}(volunteer) regularly, says that small acts of kindness are more powerful than people think. She {3}(hope) that one day volunteering would become a normal part of every student's school life. Omar {4}(agree) and added that communities {5}(become) stronger when their members support each other.",
+            "blanks": {
+              "1": {
+                "answer": "can",
+                "explanation": "Modal verb expressing present ability or possibility: they can make a difference."
+              },
+              "2": {
+                "answer": "volunteers",
+                "explanation": "Simple present third person singular in a relative clause: Sara, who volunteers regularly."
+              },
+              "3": {
+                "answer": "hopes",
+                "explanation": "Simple present third person singular: she hopes that one day."
+              },
+              "4": {
+                "answer": "agreed",
+                "explanation": "Simple past: Omar agreed with Sara's opinion."
+              },
+              "5": {
+                "answer": "become",
+                "explanation": "Simple present after 'when': communities become stronger when members support each other."
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "rearrange": [
+      {
+        "id": "m6_rear_01",
+        "title": "Rearrange — Civility",
+        "instruction": "Rearrange the words to form correct sentences.",
+        "questions": [
+          {
+            "id": "m6_rear_01_q1",
+            "words": [
+              "that",
+              "think",
+              "helping",
+              "important",
+              "I",
+              "others",
+              "is"
+            ],
+            "answer": "I think that helping others is important",
+            "explanation": "'I think that + clause' expresses an opinion: I think that helping others is important."
+          },
+          {
+            "id": "m6_rear_01_q2",
+            "words": [
+              "find",
+              "hope",
+              "peace",
+              "we",
+              "that",
+              "I"
+            ],
+            "answer": "I hope that we find peace",
+            "explanation": "'I hope that + clause' expresses a wish: I hope that we find peace."
+          },
+          {
+            "id": "m6_rear_01_q3",
+            "words": [
+              "helping",
+              "were",
+              "each",
+              "They",
+              "other"
+            ],
+            "answer": "They were helping each other",
+            "explanation": "Past progressive: They were helping each other — an ongoing past action."
+          },
+          {
+            "id": "m6_rear_01_q4",
+            "words": [
+              "you",
+              "help",
+              "I",
+              "Can"
+            ],
+            "answer": "Can I help you",
+            "explanation": "'Can I help you?' is a polite offer of assistance."
+          },
+          {
+            "id": "m6_rear_01_q5",
+            "words": [
+              "opinion",
+              "my",
+              "In",
+              "volunteer",
+              "should",
+              "everyone"
+            ],
+            "answer": "In my opinion everyone should volunteer",
+            "explanation": "'In my opinion + main clause' is a correct expression of personal view — no 'that' is used after this phrase."
+          },
+          {
+            "id": "m6_rear_01_q6",
+            "words": [
+              "believe",
+              "that",
+              "tolerance",
+              "I",
+              "is",
+              "important"
+            ],
+            "answer": "I believe that tolerance is important",
+            "explanation": "'I believe that + clause' correctly expresses an opinion with subject-verb agreement."
+          },
+          {
+            "id": "m6_rear_01_q7",
+            "words": [
+              "was",
+              "the",
+              "concert",
+              "performing",
+              "Ibrahim",
+              "at"
+            ],
+            "answer": "Ibrahim was performing at the concert",
+            "explanation": "Past progressive: subject + was/were + verb-ing — Ibrahim was performing (ongoing past action)."
+          },
+          {
+            "id": "m6_rear_01_q8",
+            "words": [
+              "do",
+              "What",
+              "can",
+              "for",
+              "I",
+              "you"
+            ],
+            "answer": "What can I do for you",
+            "explanation": "'What can I do for you?' is a standard expression for offering help."
+          },
+          {
+            "id": "m6_rear_01_q9",
+            "words": [
+              "able",
+              "She",
+              "was",
+              "to",
+              "three",
+              "speak",
+              "languages"
+            ],
+            "answer": "She was able to speak three languages",
+            "explanation": "'Was able to + base verb' expresses past ability: She was able to speak three languages."
+          },
+          {
+            "id": "m6_rear_01_q10",
+            "words": [
+              "that",
+              "hoped",
+              "she",
+              "She",
+              "help",
+              "could",
+              "everyone"
+            ],
+            "answer": "She hoped that she could help everyone",
+            "explanation": "'Hoped that + clause' expresses a past wish: She hoped that she could help everyone."
+          }
+        ]
+      }
+    ],
+    "mcq": [
+      {
+        "id": "m6_mcq_01",
+        "title": "Grammar MCQ — Civility",
+        "instruction": "Choose the correct answer.",
+        "questions": [
+          {
+            "id": "m6_mcq_01_q1",
+            "question": "Which sentence correctly expresses past ability?",
+            "options": [
+              "She can speak Arabic when she was ten.",
+              "She was able to speak Arabic when she was ten.",
+              "She could to speak Arabic when she was ten.",
+              "She able to speak Arabic when she was ten."
+            ],
+            "answer": 1,
+            "explanation": "Past ability is expressed with 'was/were able to': She was able to speak Arabic."
+          },
+          {
+            "id": "m6_mcq_01_q2",
+            "question": "Which sentence uses the past progressive correctly?",
+            "options": [
+              "They helped each other while I was studying.",
+              "They were helping each other while I studied.",
+              "They were helping each other while I was studying.",
+              "They help each other while I was studying."
+            ],
+            "answer": 2,
+            "explanation": "Two simultaneous past actions can both be in the past progressive: were helping / was studying."
+          },
+          {
+            "id": "m6_mcq_01_q3",
+            "question": "Choose the correct expression of opinion:",
+            "options": [
+              "In my opinion that volunteering is important.",
+              "I think volunteering is important.",
+              "I think that volunteering are important.",
+              "I think that volunteering is important."
+            ],
+            "answer": 3,
+            "explanation": "'I think that + clause' with correct subject-verb agreement: I think that volunteering is important."
+          },
+          {
+            "id": "m6_mcq_01_q4",
+            "question": "She _____ that she could help all the homeless families. (expressing hope, past)",
+            "options": [
+              "wishes",
+              "hoped",
+              "thinks",
+              "believes"
+            ],
+            "answer": 1,
+            "explanation": "'Hoped that + clause' expresses a past wish: She hoped that she could help."
+          },
+          {
+            "id": "m6_mcq_01_q5",
+            "question": "Which is a correct offer of help?",
+            "options": [
+              "Can I to help you?",
+              "Do you need some helps?",
+              "How can I help you?",
+              "What I can do for you?"
+            ],
+            "answer": 2,
+            "explanation": "'How can I help you?' is a grammatically correct and polite expression for offering assistance."
+          },
+          {
+            "id": "m6_mcq_01_q6",
+            "question": "Choose the correct form: 'He _____ walk after the accident.' (past inability)",
+            "options": [
+              "couldn't to",
+              "was unable to",
+              "can't",
+              "is unable to"
+            ],
+            "answer": 1,
+            "explanation": "'Was unable to + base verb' correctly expresses past inability."
+          },
+          {
+            "id": "m6_mcq_01_q7",
+            "question": "Which sentence uses 'I hope' correctly?",
+            "options": [
+              "I hope that we will find peace.",
+              "I hope that we find peace.",
+              "I hope that we finding peace.",
+              "I hope we to find peace."
+            ],
+            "answer": 1,
+            "explanation": "After 'I hope that', use the present simple — not 'will'. The present simple refers to a future hope."
+          },
+          {
+            "id": "m6_mcq_01_q8",
+            "question": "While the students _____ together, the teacher watched quietly.",
+            "options": [
+              "cooperate",
+              "cooperated",
+              "were cooperating",
+              "are cooperating"
+            ],
+            "answer": 2,
+            "explanation": "'While + past progressive' shows an ongoing past action: were cooperating."
+          },
+          {
+            "id": "m6_mcq_01_q9",
+            "question": "Choose the sentence that correctly expresses future ability:",
+            "options": [
+              "She can help tomorrow if she trains.",
+              "She will be able to help after her training.",
+              "She was able to help tomorrow.",
+              "She is unable to help in the future."
+            ],
+            "answer": 1,
+            "explanation": "'Will be able to + base verb' is the correct form for expressing future ability."
+          },
+          {
+            "id": "m6_mcq_01_q10",
+            "question": "Which phrase is NOT used to offer help?",
+            "options": [
+              "Can I help you?",
+              "Do you need any help?",
+              "I believe that I help you.",
+              "What can I do for you?"
+            ],
+            "answer": 2,
+            "explanation": "'I believe that I help you' is not an expression for offering help — it is a malformed opinion phrase."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "m6_voc_01",
+        "title": "Vocabulary in Context — Civility",
+        "instruction": "Choose the word that best fits each sentence.",
+        "questions": [
+          {
+            "id": "m6_voc_01_q1",
+            "question": "She _____ her time and energy to helping elderly people in her neighbourhood.",
+            "options": [
+              "donated",
+              "taunted",
+              "borrowed",
+              "purchased"
+            ],
+            "answer": 0,
+            "explanation": "'Donated' means to give freely — she gave her time and energy as a voluntary contribution."
+          },
+          {
+            "id": "m6_voc_01_q2",
+            "question": "The organisation provides free wheelchairs and stair lifts for _____ people.",
+            "options": [
+              "needy",
+              "disabled",
+              "homeless",
+              "volunteer"
+            ],
+            "answer": 1,
+            "explanation": "'Disabled people' are those with physical or mental impairments — wheelchairs and stair lifts are mobility aids."
+          },
+          {
+            "id": "m6_voc_01_q3",
+            "question": "She was a natural _____ — she always found a way to help people resolve their differences.",
+            "options": [
+              "refugee",
+              "peacemaker",
+              "hacker",
+              "offender"
+            ],
+            "answer": 1,
+            "explanation": "A 'peacemaker' is someone who brings conflicting parties together — perfect for someone who resolves differences."
+          },
+          {
+            "id": "m6_voc_01_q4",
+            "question": "After years of war, the two communities finally reached _____.",
+            "options": [
+              "conflict",
+              "torture",
+              "reconciliation",
+              "membership"
+            ],
+            "answer": 2,
+            "explanation": "'Reconciliation' means the restoration of friendly relations after conflict — fitting for two communities making peace."
+          },
+          {
+            "id": "m6_voc_01_q5",
+            "question": "The new student found it difficult to _____ at her new school at first.",
+            "options": [
+              "stand by",
+              "fit in",
+              "carry out",
+              "figure out"
+            ],
+            "answer": 1,
+            "explanation": "'Fit in' means to feel accepted and comfortable in a group or new environment."
+          },
+          {
+            "id": "m6_voc_01_q6",
+            "question": "Hundreds of students _____ the environmental clean-up campaign last weekend.",
+            "options": [
+              "took part in",
+              "carried on",
+              "stood by",
+              "came forward"
+            ],
+            "answer": 0,
+            "explanation": "'Take part in' means to participate in an activity — students participated in the campaign."
+          },
+          {
+            "id": "m6_voc_01_q7",
+            "question": "Volunteering gave her the _____ to meet new people and develop new skills.",
+            "options": [
+              "obstacle",
+              "conflict",
+              "opportunity",
+              "income"
+            ],
+            "answer": 2,
+            "explanation": "'Opportunity' means a favourable time or situation to do something — here, to meet people and learn."
+          },
+          {
+            "id": "m6_voc_01_q8",
+            "question": "The shelter provides food and beds for _____ people who have nowhere to sleep.",
+            "options": [
+              "disabled",
+              "homeless",
+              "needy",
+              "tortured"
+            ],
+            "answer": 1,
+            "explanation": "'Homeless' means having no permanent home — a shelter provides beds for people without a home."
+          },
+          {
+            "id": "m6_voc_01_q9",
+            "question": "The charity asks local businesses to _____ food and clothing every winter.",
+            "options": [
+              "survive",
+              "donate",
+              "join",
+              "establish"
+            ],
+            "answer": 1,
+            "explanation": "'Donate' means to give goods or money to a charitable cause — businesses give food and clothing."
+          },
+          {
+            "id": "m6_voc_01_q10",
+            "question": "A _____ is someone who gives their time to help without receiving any payment.",
+            "options": [
+              "refugee",
+              "immigrant",
+              "volunteer",
+              "peacemaker"
+            ],
+            "answer": 2,
+            "explanation": "A 'volunteer' is a person who works for free, usually for a charitable or community purpose."
+          }
+        ]
+      }
+    ],
+    "synonyms": [
+      {
+        "id": "m6_syn_01",
+        "title": "Synonyms — Civility",
+        "instruction": "Choose the word closest in meaning to the underlined word.",
+        "questions": [
+          {
+            "id": "m6_syn_01_q1",
+            "question": "Choose the synonym of 'to donate'.",
+            "options": [
+              "to take",
+              "to contribute",
+              "to receive",
+              "to borrow"
+            ],
+            "answer": 1,
+            "explanation": "'To contribute' is a synonym of 'to donate' — both mean to give something for a good cause."
+          },
+          {
+            "id": "m6_syn_01_q2",
+            "question": "Choose the synonym of 'reconciliation'.",
+            "options": [
+              "conflict",
+              "hostility",
+              "peace-making",
+              "division"
+            ],
+            "answer": 2,
+            "explanation": "'Peace-making' is the closest synonym of 'reconciliation' — both describe restoring friendly relations."
+          },
+          {
+            "id": "m6_syn_01_q3",
+            "question": "Choose the synonym of 'opportunity'.",
+            "options": [
+              "obstacle",
+              "barrier",
+              "chance",
+              "difficulty"
+            ],
+            "answer": 2,
+            "explanation": "'Chance' is a synonym of 'opportunity' — both mean a favourable time or situation to do something."
+          },
+          {
+            "id": "m6_syn_01_q4",
+            "question": "Choose the synonym of 'volunteer'.",
+            "options": [
+              "employee",
+              "helper",
+              "customer",
+              "opponent"
+            ],
+            "answer": 1,
+            "explanation": "'Helper' is a synonym of 'volunteer' — both refer to someone who assists others."
+          },
+          {
+            "id": "m6_syn_01_q5",
+            "question": "Choose the synonym of 'needy'.",
+            "options": [
+              "wealthy",
+              "deprived",
+              "generous",
+              "independent"
+            ],
+            "answer": 1,
+            "explanation": "'Deprived' is a synonym of 'needy' — both describe someone who lacks basic necessities."
+          },
+          {
+            "id": "m6_syn_01_q6",
+            "question": "Choose the synonym of 'to take part in'.",
+            "options": [
+              "to avoid",
+              "to withdraw from",
+              "to participate in",
+              "to ignore"
+            ],
+            "answer": 2,
+            "explanation": "'To participate in' is a synonym of 'to take part in' — both mean to join in an activity."
+          },
+          {
+            "id": "m6_syn_01_q7",
+            "question": "Choose the synonym of 'peacemaker'.",
+            "options": [
+              "agitator",
+              "mediator",
+              "troublemaker",
+              "opponent"
+            ],
+            "answer": 1,
+            "explanation": "'Mediator' is a synonym of 'peacemaker' — both refer to someone who helps resolve conflicts."
+          },
+          {
+            "id": "m6_syn_01_q8",
+            "question": "Choose the synonym of 'homeless'.",
+            "options": [
+              "settled",
+              "housed",
+              "destitute",
+              "comfortable"
+            ],
+            "answer": 2,
+            "explanation": "'Destitute' is a synonym of 'homeless' — both describe someone who lacks a stable home and basic needs."
+          },
+          {
+            "id": "m6_syn_01_q9",
+            "question": "Choose the synonym of 'to fit in'.",
+            "options": [
+              "to stand out",
+              "to be excluded",
+              "to integrate",
+              "to withdraw"
+            ],
+            "answer": 2,
+            "explanation": "'To integrate' is a synonym of 'to fit in' — both mean to become accepted and part of a group."
+          },
+          {
+            "id": "m6_syn_01_q10",
+            "question": "Choose the synonym of 'disabled'.",
+            "options": [
+              "able-bodied",
+              "healthy",
+              "physically impaired",
+              "energetic"
+            ],
+            "answer": 2,
+            "explanation": "'Physically impaired' is a synonym of 'disabled' — both describe having a condition that limits activities."
+          }
+        ]
+      }
+    ],
+    "antonyms": [
+      {
+        "id": "m6_ant_01",
+        "title": "Antonyms — Civility",
+        "instruction": "Choose the word opposite in meaning to the underlined word.",
+        "questions": [
+          {
+            "id": "m6_ant_01_q1",
+            "question": "Choose the antonym of 'needy'.",
+            "options": [
+              "poor",
+              "deprived",
+              "wealthy",
+              "homeless"
+            ],
+            "answer": 2,
+            "explanation": "'Wealthy' is the antonym of 'needy' — needy means lacking basic necessities, wealthy means having more than enough."
+          },
+          {
+            "id": "m6_ant_01_q2",
+            "question": "Choose the antonym of 'reconciliation'.",
+            "options": [
+              "peace-making",
+              "settlement",
+              "conflict",
+              "resolution"
+            ],
+            "answer": 2,
+            "explanation": "'Conflict' is the antonym of 'reconciliation' — conflict is a state of disagreement, reconciliation is the restoration of peace."
+          },
+          {
+            "id": "m6_ant_01_q3",
+            "question": "Choose the antonym of 'to fit in'.",
+            "options": [
+              "to belong",
+              "to integrate",
+              "to adapt",
+              "to be excluded"
+            ],
+            "answer": 3,
+            "explanation": "'To be excluded' is the antonym of 'to fit in' — fitting in means being accepted, being excluded means being left out."
+          },
+          {
+            "id": "m6_ant_01_q4",
+            "question": "Choose the antonym of 'to donate'.",
+            "options": [
+              "to contribute",
+              "to withhold",
+              "to offer",
+              "to give"
+            ],
+            "answer": 1,
+            "explanation": "'To withhold' is the antonym of 'to donate' — withholding means keeping something back rather than giving it."
+          },
+          {
+            "id": "m6_ant_01_q5",
+            "question": "Choose the antonym of 'volunteer'.",
+            "options": [
+              "helper",
+              "contributor",
+              "bystander",
+              "worker"
+            ],
+            "answer": 2,
+            "explanation": "'Bystander' is the antonym of 'volunteer' — a volunteer actively helps, while a bystander stands by without acting."
+          },
+          {
+            "id": "m6_ant_01_q6",
+            "question": "Choose the antonym of 'opportunity'.",
+            "options": [
+              "chance",
+              "occasion",
+              "possibility",
+              "obstacle"
+            ],
+            "answer": 3,
+            "explanation": "'Obstacle' is the antonym of 'opportunity' — an opportunity enables action, while an obstacle prevents it."
+          },
+          {
+            "id": "m6_ant_01_q7",
+            "question": "Choose the antonym of 'peacemaker'.",
+            "options": [
+              "mediator",
+              "negotiator",
+              "conciliator",
+              "troublemaker"
+            ],
+            "answer": 3,
+            "explanation": "'Troublemaker' is the antonym of 'peacemaker' — one resolves conflict, the other creates it."
+          },
+          {
+            "id": "m6_ant_01_q8",
+            "question": "Choose the antonym of 'homeless'.",
+            "options": [
+              "destitute",
+              "displaced",
+              "housed",
+              "without shelter"
+            ],
+            "answer": 2,
+            "explanation": "'Housed' is the antonym of 'homeless' — housed means having a stable place to live."
+          },
+          {
+            "id": "m6_ant_01_q9",
+            "question": "Choose the antonym of 'to take part in'.",
+            "options": [
+              "to participate in",
+              "to join in",
+              "to withdraw from",
+              "to engage in"
+            ],
+            "answer": 2,
+            "explanation": "'To withdraw from' is the antonym of 'to take part in' — one means to join an activity, the other to leave or avoid it."
+          },
+          {
+            "id": "m6_ant_01_q10",
+            "question": "Choose the antonym of 'disabled'.",
+            "options": [
+              "handicapped",
+              "impaired",
+              "able-bodied",
+              "limited"
+            ],
+            "answer": 2,
+            "explanation": "'Able-bodied' is the antonym of 'disabled' — able-bodied means having full physical capabilities."
+          }
+        ]
+      }
+    ],
+    "errorCorrection": [
+      {
+        "id": "m6_err_01",
+        "title": "Error Correction — Civility Grammar",
+        "instruction": "Each sentence has ONE error. Find and correct it.",
+        "questions": [
+          {
+            "id": "m6_err_01_q1",
+            "sentence": "They was helping each other with the project.",
+            "correction": "They were helping each other with the project.",
+            "explanation": "With a plural subject (they), use 'were' — not 'was': They were helping."
+          },
+          {
+            "id": "m6_err_01_q2",
+            "sentence": "I hope that we will find peace.",
+            "correction": "I hope that we find peace.",
+            "explanation": "After 'I hope that', use present simple — not will + infinitive. The present simple here refers to a future wish."
+          },
+          {
+            "id": "m6_err_01_q3",
+            "sentence": "She can speaks three languages.",
+            "correction": "She can speak three languages.",
+            "explanation": "After modal verbs like 'can', always use the base infinitive: can speak, not can speaks."
+          },
+          {
+            "id": "m6_err_01_q4",
+            "sentence": "In my opinion that helping others is important.",
+            "correction": "In my opinion, helping others is important.",
+            "explanation": "'In my opinion' is followed directly by the main clause — do not add 'that' after this phrase."
+          },
+          {
+            "id": "m6_err_01_q5",
+            "sentence": "She was able to spoke Arabic when she was young.",
+            "correction": "She was able to speak Arabic when she was young.",
+            "explanation": "'Be able to' is always followed by the base infinitive: was able to speak, not was able to spoke."
+          },
+          {
+            "id": "m6_err_01_q6",
+            "sentence": "While she was volunteer, she met many new friends.",
+            "correction": "While she was volunteering, she met many new friends.",
+            "explanation": "Past progressive requires was/were + verb-ing: was volunteering, not was volunteer."
+          },
+          {
+            "id": "m6_err_01_q7",
+            "sentence": "I believe volunteering are important for young people.",
+            "correction": "I believe volunteering is important for young people.",
+            "explanation": "'Volunteering' is a gerund acting as a singular subject — it takes 'is', not 'are'."
+          },
+          {
+            "id": "m6_err_01_q8",
+            "sentence": "Can I helps you with those bags?",
+            "correction": "Can I help you with those bags?",
+            "explanation": "After a modal verb like 'can', the base infinitive is used — not the third person 's': Can I help, not Can I helps."
+          },
+          {
+            "id": "m6_err_01_q9",
+            "sentence": "He hoped that he can make a difference.",
+            "correction": "He hoped that he could make a difference.",
+            "explanation": "In reported or past contexts, 'can' changes to 'could': he hoped that he could (past modal)."
+          },
+          {
+            "id": "m6_err_01_q10",
+            "sentence": "The children was performing music for the community.",
+            "correction": "The children were performing music for the community.",
+            "explanation": "'The children' is plural, so use 'were' — not 'was': The children were performing."
+          }
+        ]
+      }
+    ],
+    "mixedReview": [
+      {
+        "id": "m6_mix_01",
+        "title": "Mixed Review — Module 6",
+        "instruction": "Answer these mixed questions covering Module 6.",
+        "questions": [
+          {
+            "id": "m6_mix_01_q1",
+            "question": "Which word means 'a person who works without being paid'?",
+            "options": [
+              "needy",
+              "disabled",
+              "volunteer",
+              "peacemaker"
+            ],
+            "answer": 2,
+            "explanation": "A 'volunteer' is a person who does work for free, usually for a charitable purpose."
+          },
+          {
+            "id": "m6_mix_01_q2",
+            "question": "Choose the correct past progressive sentence:",
+            "options": [
+              "She helped the elderly when I arrived.",
+              "She was helping the elderly when I arrived.",
+              "She help the elderly when I arrived.",
+              "She were helping the elderly when I arrived."
+            ],
+            "answer": 1,
+            "explanation": "Past progressive (was + verb-ing) + simple past (arrived): She was helping... when I arrived."
+          },
+          {
+            "id": "m6_mix_01_q3",
+            "question": "Which phrase correctly expresses an opinion?",
+            "options": [
+              "In my opinion that everyone should help.",
+              "I believe that everyone should help.",
+              "I think everyone should helps.",
+              "In my opinion I believe that everyone helps."
+            ],
+            "answer": 1,
+            "explanation": "'I believe that + clause' is a correct and natural way to express an opinion."
+          },
+          {
+            "id": "m6_mix_01_q4",
+            "question": "Complete: 'She _____ that she could help all the homeless families.'",
+            "options": [
+              "hopes",
+              "hoped",
+              "hoping",
+              "is hoping"
+            ],
+            "answer": 1,
+            "explanation": "The sentence is in the past, so use 'hoped that + clause': She hoped that she could help."
+          },
+          {
+            "id": "m6_mix_01_q5",
+            "question": "What is the meaning of 'reconciliation'?",
+            "options": [
+              "Conflict between two groups",
+              "The restoration of friendly relations after a disagreement",
+              "A type of voluntary work",
+              "The act of helping disabled people"
+            ],
+            "answer": 1,
+            "explanation": "'Reconciliation' means restoring peace and good relations between people who had a conflict."
+          },
+          {
+            "id": "m6_mix_01_q6",
+            "question": "Which sentence correctly uses 'be able to' in the future?",
+            "options": [
+              "She can help tomorrow after training.",
+              "She was able to help tomorrow.",
+              "She will be able to help after training.",
+              "She is able to helped tomorrow."
+            ],
+            "answer": 2,
+            "explanation": "'Will be able to + base verb' is correct for future ability: She will be able to help."
+          },
+          {
+            "id": "m6_mix_01_q7",
+            "question": "Which word means 'to give money or time to a charitable cause'?",
+            "options": [
+              "survive",
+              "perform",
+              "donate",
+              "establish"
+            ],
+            "answer": 2,
+            "explanation": "'Donate' means to give something freely to a charity or good cause."
+          },
+          {
+            "id": "m6_mix_01_q8",
+            "question": "Which expression is used to offer help?",
+            "options": [
+              "I think that I help you.",
+              "In my opinion you need help.",
+              "Do you need any help?",
+              "I hope that I can help you."
+            ],
+            "answer": 2,
+            "explanation": "'Do you need any help?' is a standard polite expression for offering assistance."
+          },
+          {
+            "id": "m6_mix_01_q9",
+            "question": "Melissa Poe founded Kids F.A.C.E because she was worried about _____.",
+            "options": [
+              "homeless people in her city",
+              "the environment and the planet",
+              "immigrants who could not speak English",
+              "disabled people who needed wheelchairs"
+            ],
+            "answer": 1,
+            "explanation": "Melissa was watching a TV programme about the environment and became worried — this inspired her to found Kids F.A.C.E."
+          },
+          {
+            "id": "m6_mix_01_q10",
+            "question": "Choose the sentence that correctly uses 'I hope':",
+            "options": [
+              "I hope that everyone will volunteers.",
+              "I hope everyone to help.",
+              "I hope that more students take part in community service.",
+              "I hope that more students will to help."
+            ],
+            "answer": 2,
+            "explanation": "'I hope that + present simple clause' correctly expresses a wish: I hope that more students take part."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2096 @@
+{
+  "id": "module3",
+  "title": "Module 3 — Health & Environment",
+  "description": "This module explores types of pollution, the dangers of smoking, environmental threats, conservation efforts, and healthy living. Grammar focuses on cause and effect linkers, modals of possibility, relative pronouns, advice structures, and compound nouns.",
+  "learningObjectives": [
+    "Identify and describe types of pollution (air, water, land, noise)",
+    "Use cause and effect linkers: because, so, therefore, as a result, that's why",
+    "Express possibility using may, might, and could",
+    "Use relative pronouns who, which, and that correctly",
+    "Give advice and express prohibition using should, ought to, and don't",
+    "Form compound nouns correctly"
+  ],
+  "vocabulary": [
+    {
+      "word": "ozone layer",
+      "partOfSpeech": "noun",
+      "definition": "A layer of gas in the upper atmosphere that protects the Earth from harmful ultraviolet radiation.",
+      "example": "Factory fumes are destroying the ozone layer.",
+      "synonyms": [
+        "atmosphere",
+        "protective layer"
+      ],
+      "antonyms": []
+    },
+    {
+      "word": "fumes",
+      "partOfSpeech": "noun",
+      "definition": "Strong, often harmful gases or smoke, especially from chemicals or vehicles.",
+      "example": "Car fumes contribute to air pollution in cities.",
+      "synonyms": [
+        "smoke",
+        "exhaust",
+        "vapour"
+      ],
+      "antonyms": []
+    },
+    {
+      "word": "pesticides",
+      "partOfSpeech": "noun",
+      "definition": "Chemical substances used to kill insects and other pests that damage crops.",
+      "example": "Pesticides in the soil can contaminate drinking water.",
+      "synonyms": [
+        "insecticides",
+        "chemicals",
+        "herbicides"
+      ],
+      "antonyms": []
+    },
+    {
+      "word": "landfill",
+      "partOfSpeech": "noun",
+      "definition": "A site where waste is buried under the ground.",
+      "example": "Most of our household waste ends up in a landfill.",
+      "synonyms": [
+        "rubbish dump",
+        "waste site",
+        "tip"
+      ],
+      "antonyms": []
+    },
+    {
+      "word": "to inhale",
+      "partOfSpeech": "verb",
+      "definition": "To breathe in air, smoke, or other substances.",
+      "example": "Passive smokers inhale the smoke produced by others.",
+      "synonyms": [
+        "breathe in",
+        "draw in",
+        "absorb"
+      ],
+      "antonyms": [
+        "exhale",
+        "breathe out"
+      ]
+    },
+    {
+      "word": "addicted",
+      "partOfSpeech": "adjective",
+      "definition": "Physically or mentally dependent on a substance or activity.",
+      "example": "People who are addicted to smoking find it very hard to give up.",
+      "synonyms": [
+        "dependent",
+        "hooked",
+        "enslaved"
+      ],
+      "antonyms": [
+        "free",
+        "independent"
+      ]
+    },
+    {
+      "word": "logging",
+      "partOfSpeech": "noun",
+      "definition": "The activity of cutting down trees for timber on a large scale.",
+      "example": "Illegal logging is one of the main causes of deforestation.",
+      "synonyms": [
+        "deforestation",
+        "tree felling",
+        "wood cutting"
+      ],
+      "antonyms": [
+        "reforestation",
+        "planting"
+      ]
+    },
+    {
+      "word": "species",
+      "partOfSpeech": "noun",
+      "definition": "A group of living things that share common characteristics and can breed together.",
+      "example": "Many animal species are endangered because of habitat destruction.",
+      "synonyms": [
+        "type",
+        "kind",
+        "variety"
+      ],
+      "antonyms": []
+    },
+    {
+      "word": "recycling",
+      "partOfSpeech": "noun",
+      "definition": "The process of converting waste materials into new products to reduce waste.",
+      "example": "Recycling paper and plastic helps protect the environment.",
+      "synonyms": [
+        "reprocessing",
+        "reusing",
+        "recovery"
+      ],
+      "antonyms": [
+        "wasting",
+        "discarding"
+      ]
+    },
+    {
+      "word": "organic",
+      "partOfSpeech": "adjective",
+      "definition": "Produced without the use of artificial chemicals or pesticides.",
+      "example": "Organic food is grown naturally without the use of harmful pesticides.",
+      "synonyms": [
+        "natural",
+        "chemical-free",
+        "wholesome"
+      ],
+      "antonyms": [
+        "artificial",
+        "synthetic",
+        "processed"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Cause and Effect Linkers",
+      "explanation": "These words and phrases connect a cause (reason) to its effect (result). They are essential for writing about environmental topics.",
+      "rules": [
+        "because + clause (cause): Forests are disappearing because people cut trees illegally.",
+        "so + clause (result): People cut trees illegally, so forests are disappearing.",
+        "therefore + clause (result, formal): Pollution is increasing; therefore, our health is at risk.",
+        "as a result + clause (result): Factories release fumes. As a result, the air is polluted.",
+        "that's why + clause (result, informal): The ozone layer is thin. That's why UV rays are dangerous."
+      ],
+      "examples": [
+        "People burn fossil fuels because they need energy.",
+        "Factories release fumes, so the air quality is poor.",
+        "Chemicals entered the river; therefore, the fish population declined."
+      ]
+    },
+    {
+      "title": "May / Might / Could (Possibility)",
+      "explanation": "These modal verbs express that something is possible — not certain — in the present or future.",
+      "rules": [
+        "may = there is a real possibility: Eating junk food may cause health problems.",
+        "might = slightly less certain than may: She might develop a skin rash if she touches those chemicals.",
+        "could = theoretical possibility: Passive smoking could be more harmful than smoking itself."
+      ],
+      "examples": [
+        "Breathing polluted air may cause lung disease.",
+        "These chemicals might contaminate the groundwater.",
+        "Deforestation could lead to the extinction of many species."
+      ]
+    },
+    {
+      "title": "Relative Pronouns: Who / Which / That",
+      "explanation": "Relative pronouns introduce relative clauses that give more information about a noun.",
+      "rules": [
+        "who = used for people: The man who cut the tree was arrested.",
+        "which = used for things or animals: The factory which releases fumes should be closed.",
+        "that = can replace both who and which: The species that are endangered must be protected."
+      ],
+      "examples": [
+        "Passive smokers are people who breathe in other people's cigarette smoke.",
+        "Acid rain is a problem which affects forests and lakes.",
+        "Logging is a practice that destroys natural habitats."
+      ]
+    },
+    {
+      "title": "Should / Ought To / Don't (Advice and Prohibition)",
+      "explanation": "We use these structures to give advice or to prohibit an action.",
+      "rules": [
+        "should + infinitive = it is a good idea to do this: You should recycle your waste.",
+        "ought to + infinitive = similar to should, slightly more formal: People ought to use less plastic.",
+        "don't + infinitive = prohibition, do not do this: Don't dump waste in rivers."
+      ],
+      "examples": [
+        "We should use public transport to reduce air pollution.",
+        "Governments ought to prohibit illegal logging.",
+        "Don't burn plastic — it releases toxic fumes."
+      ]
+    },
+    {
+      "title": "Compound Nouns",
+      "explanation": "Compound nouns are formed by combining two or more words to create a new noun with its own meaning.",
+      "rules": [
+        "Noun + noun: flower pot, landfill site, acid rain",
+        "Noun + -er: taxi driver, window cleaner",
+        "Gerund + noun: driving licence, swimming pool",
+        "Noun + gerund: wind surfing, bird watching"
+      ],
+      "examples": [
+        "Place your rubbish in the recycling bin.",
+        "The lawn mower is stored in the garden shed.",
+        "Wind surfing is popular along the coast."
+      ]
+    }
+  ],
+  "exercises": {
+    "reading": [
+      {
+        "id": "m3_read_01",
+        "title": "The Dangers of Smoking",
+        "passage": "Smoking is one of the leading causes of preventable death worldwide. Cigarette smoke contains thousands of chemicals, many of which are poisonous. Regular smokers are at a significantly higher risk of developing lung cancer, heart disease, and breathing problems.\n\nWhat many people do not realise is that passive smoking — breathing in other people's cigarette smoke — can be even more harmful than smoking directly. Non-smokers who live with smokers inhale contaminated air without any choice. Children who grow up in smoking households are particularly vulnerable.\n\nSusan is a teenage girl whose father smokes at home. She has noticed that she often has a skin rash and breathing difficulties. Her doctor told her that these symptoms may be caused by the particles in cigarette smoke that she inhales every day. Susan has tried to persuade her father to give up smoking, but he finds it very hard to stop because he is addicted.\n\nExperts agree that governments should do more to discourage smoking. Cigarettes should be prohibited in all indoor public places, and the price of tobacco should be raised. Most importantly, young people should be educated about the dangers before they start.",
+        "questions": [
+          {
+            "id": "m3_read_01_q1",
+            "question": "According to the passage, what can be MORE harmful than smoking directly?",
+            "options": [
+              "Eating junk food",
+              "Passive smoking",
+              "Air pollution from cars",
+              "Skin rashes"
+            ],
+            "answer": 1,
+            "explanation": "The passage states 'passive smoking — breathing in other people's cigarette smoke — can be even more harmful than smoking directly'."
+          },
+          {
+            "id": "m3_read_01_q2",
+            "question": "Why does Susan suffer from skin rashes and breathing difficulties?",
+            "options": [
+              "Because she smokes herself",
+              "Because of the food she eats",
+              "Because she inhales the particles in her father's cigarette smoke",
+              "Because she has a cold"
+            ],
+            "answer": 2,
+            "explanation": "Susan's doctor explained that her symptoms 'may be caused by the particles in cigarette smoke that she inhales every day'."
+          },
+          {
+            "id": "m3_read_01_q3",
+            "question": "What does the word 'addicted' mean in this passage?",
+            "options": [
+              "Allergic to something",
+              "Unable to stop doing something because of dependence",
+              "Very interested in a hobby",
+              "Angry about something"
+            ],
+            "answer": 1,
+            "explanation": "Susan's father 'finds it very hard to stop because he is addicted' — addicted means physically or mentally dependent on a substance."
+          },
+          {
+            "id": "m3_read_01_q4",
+            "question": "Who are described as 'particularly vulnerable' to the effects of passive smoking?",
+            "options": [
+              "Elderly people",
+              "Doctors",
+              "Children who grow up in smoking households",
+              "Non-smokers who work outdoors"
+            ],
+            "answer": 2,
+            "explanation": "The passage states 'Children who grow up in smoking households are particularly vulnerable'."
+          },
+          {
+            "id": "m3_read_01_q5",
+            "question": "What does the writer say governments should do about smoking?",
+            "options": [
+              "Ban the sale of tobacco completely",
+              "Prohibit cigarettes in indoor public places and raise the price of tobacco",
+              "Fine people who smoke outdoors",
+              "Provide free medical treatment for smokers"
+            ],
+            "answer": 1,
+            "explanation": "The passage says 'Cigarettes should be prohibited in all indoor public places, and the price of tobacco should be raised'."
+          }
+        ]
+      },
+      {
+        "id": "m3_read_02",
+        "title": "Save the Earth — Forests Under Threat",
+        "passage": "Forests cover about thirty per cent of the Earth's surface and are home to more than half of the world's plant and animal species. They play a vital role in maintaining the balance of our atmosphere by absorbing carbon dioxide and producing oxygen.\n\nDespite their importance, forests around the world are being destroyed at an alarming rate. The two main causes are illegal logging and forest fires. Loggers cut down trees for timber to sell, often without any legal permission. Forest fires, sometimes started deliberately, destroy thousands of hectares in a matter of hours.\n\nWhen forests disappear, the animals that live in them lose their homes. Many species become endangered or even extinct. The elephant, for example, is increasingly threatened because its natural habitat is shrinking every year.\n\nWe should all take responsibility for protecting our forests. Governments ought to introduce stricter laws against illegal logging and punish offenders severely. Individuals can also help by recycling, using less paper, and supporting environmental campaigns. If we act now, we may still be able to reverse the damage.",
+        "questions": [
+          {
+            "id": "m3_read_02_q1",
+            "question": "What percentage of the Earth's surface do forests cover?",
+            "options": [
+              "10%",
+              "20%",
+              "30%",
+              "50%"
+            ],
+            "answer": 2,
+            "explanation": "The passage states 'Forests cover about thirty per cent of the Earth's surface'."
+          },
+          {
+            "id": "m3_read_02_q2",
+            "question": "What are the two main causes of forest destruction mentioned?",
+            "options": [
+              "Pollution and farming",
+              "Illegal logging and forest fires",
+              "Tourism and construction",
+              "Floods and earthquakes"
+            ],
+            "answer": 1,
+            "explanation": "The passage clearly identifies 'the two main causes are illegal logging and forest fires'."
+          },
+          {
+            "id": "m3_read_02_q3",
+            "question": "What does the writer suggest individuals can do to help?",
+            "options": [
+              "Move to a country with more forests",
+              "Stop using electricity",
+              "Recycle, use less paper, and support environmental campaigns",
+              "Only eat organic food"
+            ],
+            "answer": 2,
+            "explanation": "The passage says individuals can help 'by recycling, using less paper, and supporting environmental campaigns'."
+          },
+          {
+            "id": "m3_read_02_q4",
+            "question": "Why is the elephant increasingly threatened according to the passage?",
+            "options": [
+              "Because hunters kill it for its tusks",
+              "Because its natural habitat is shrinking every year",
+              "Because it cannot find enough food",
+              "Because of air pollution"
+            ],
+            "answer": 1,
+            "explanation": "The passage states 'The elephant is increasingly threatened because its natural habitat is shrinking every year'."
+          },
+          {
+            "id": "m3_read_02_q5",
+            "question": "What vital role do forests play in the atmosphere?",
+            "options": [
+              "They produce rain and snow",
+              "They absorb oxygen and produce carbon dioxide",
+              "They absorb carbon dioxide and produce oxygen",
+              "They filter noise pollution"
+            ],
+            "answer": 2,
+            "explanation": "The passage states forests play a vital role 'by absorbing carbon dioxide and producing oxygen'."
+          }
+        ]
+      }
+    ],
+    "fillBlanks": [
+      {
+        "id": "m3_fb_01",
+        "title": "Health & Environment — Fill in the Blanks",
+        "instruction": "Complete each paragraph using the correct words from the word bank provided.",
+        "paragraphs": [
+          {
+            "id": "m3_fb_p1",
+            "title": "Air Pollution and Factory Fumes",
+            "text": "Every day, thousands of factories burn coal and oil, releasing harmful {1} into the atmosphere. These gases rise high into the sky and gradually damage the {2} layer that protects the Earth from the sun's ultraviolet rays. When the protective layer becomes thin, more UV radiation reaches the surface, which {3} cause skin cancer and other diseases. Scientists warn that continued pollution {4} lead to irreversible damage if governments do not act quickly. People who live near industrial areas often {5} toxic air without realising the danger. Factories {6} release large amounts of chemicals are the main contributors to this problem. As a {7}, air quality in many cities has dropped to alarming levels. Governments {8} to introduce strict emission limits on all industrial sites. Environmental groups argue that we {9} wait any longer to address this crisis. Taking action now is the most {10} step we can take for future generations.",
+            "wordBank": [
+              "responsible",
+              "result",
+              "ought",
+              "should not",
+              "fumes",
+              "ozone",
+              "inhale",
+              "which",
+              "may",
+              "could"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "fumes",
+                "explanation": "Factories release 'fumes' — harmful gases and smoke produced by burning fuels."
+              },
+              "2": {
+                "answer": "ozone",
+                "explanation": "The 'ozone' layer in the upper atmosphere shields Earth from harmful UV rays."
+              },
+              "3": {
+                "answer": "may",
+                "explanation": "'May' expresses real possibility — UV radiation can cause serious health problems."
+              },
+              "4": {
+                "answer": "could",
+                "explanation": "'Could' expresses theoretical possibility — continued pollution might lead to irreversible damage."
+              },
+              "5": {
+                "answer": "inhale",
+                "explanation": "To 'inhale' means to breathe in — people near factories breathe in toxic air."
+              },
+              "6": {
+                "answer": "which",
+                "explanation": "'Which' introduces a relative clause about things — factories are things, not people."
+              },
+              "7": {
+                "answer": "result",
+                "explanation": "'As a result' is a cause-effect linker introducing the consequence of ongoing pollution."
+              },
+              "8": {
+                "answer": "ought",
+                "explanation": "'Ought to' gives formal advice — governments are advised to introduce emission limits."
+              },
+              "9": {
+                "answer": "should not",
+                "explanation": "'Should not' expresses that waiting is not advisable given the urgency of the crisis."
+              },
+              "10": {
+                "answer": "responsible",
+                "explanation": "Taking action is described as the most 'responsible' step — it shows awareness and duty."
+              }
+            }
+          },
+          {
+            "id": "m3_fb_p2",
+            "title": "Water Pollution and Pesticides",
+            "text": "Water pollution is one of the most serious environmental threats facing our planet today. Farmers often spray {1} on their crops to kill insects and protect their harvests. However, when it rains, these chemicals wash off the fields and enter rivers and lakes, {2} the water for both humans and animals. Fish and other aquatic {3} are particularly vulnerable because they live in this contaminated water. Scientists have found that rivers near agricultural land {4} contain dangerous levels of chemical residue. This water {5} reach underground supplies that people use for drinking, which would be extremely harmful. Governments {6} ban the most toxic chemicals used in farming immediately. People {7} drink water from rivers near farms without testing it first. Switching to {8} farming methods that avoid harmful chemicals is one solution that many experts support. As a {9}, both food and water would become safer for everyone. Communities {10} to work together with farmers to find cleaner alternatives.",
+            "wordBank": [
+              "might",
+              "ought",
+              "species",
+              "should not",
+              "contaminating",
+              "organic",
+              "result",
+              "ought to",
+              "pesticides",
+              "may"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "pesticides",
+                "explanation": "'Pesticides' are chemicals sprayed on crops to destroy insects and other pests."
+              },
+              "2": {
+                "answer": "contaminating",
+                "explanation": "The chemicals wash into rivers, contaminating — making impure or poisonous — the water."
+              },
+              "3": {
+                "answer": "species",
+                "explanation": "'Species' refers to types of living creatures — fish and aquatic animals are species."
+              },
+              "4": {
+                "answer": "may",
+                "explanation": "'May' expresses real possibility — rivers near farmland might contain chemical residue."
+              },
+              "5": {
+                "answer": "might",
+                "explanation": "'Might' expresses a slightly uncertain possibility — the water could potentially reach drinking supplies."
+              },
+              "6": {
+                "answer": "ought to",
+                "explanation": "'Ought to' gives strong formal advice — governments are morally advised to act."
+              },
+              "7": {
+                "answer": "should not",
+                "explanation": "'Should not' expresses that drinking untested river water is inadvisable."
+              },
+              "8": {
+                "answer": "organic",
+                "explanation": "'Organic' farming avoids artificial chemicals and pesticides, producing food naturally."
+              },
+              "9": {
+                "answer": "result",
+                "explanation": "'As a result' introduces the positive consequence of switching to organic farming."
+              },
+              "10": {
+                "answer": "ought",
+                "explanation": "'Ought to' continues the advice pattern — communities should work together."
+              }
+            }
+          },
+          {
+            "id": "m3_fb_p3",
+            "title": "Deforestation and Logging",
+            "text": "Forests are among the most important ecosystems on Earth, providing homes for millions of animal and plant {1}. Unfortunately, illegal {2} is destroying these vital habitats at an alarming rate. Workers who cut down trees without legal permission are breaking laws {3} exist to protect the environment. When large areas of forest disappear, the animals {4} once lived there are forced to find new homes or face extinction. The elephant is a magnificent creature {5} natural habitat has been reduced dramatically in recent decades. Scientists warn that many forest animals {6} become extinct within fifty years if deforestation continues. We {7} allow illegal loggers to operate without punishment, as the consequences are too severe. Governments {8} to introduce much stricter penalties for those caught cutting trees illegally. Environmental organisations argue that {9} paper and wood products is one way individuals can help reduce demand for timber. As a {10}, fewer trees would be cut down and forests would have a chance to recover.",
+            "wordBank": [
+              "that",
+              "ought",
+              "recycling",
+              "should not",
+              "logging",
+              "could",
+              "whose",
+              "result",
+              "which",
+              "species"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "species",
+                "explanation": "'Species' refers to groups of living organisms — forests are home to millions of species."
+              },
+              "2": {
+                "answer": "logging",
+                "explanation": "'Logging' is the large-scale cutting of trees for timber, often done illegally."
+              },
+              "3": {
+                "answer": "that",
+                "explanation": "'That' introduces a relative clause about things — laws are things."
+              },
+              "4": {
+                "answer": "which",
+                "explanation": "'Which' can be used for animals — animals that once lived in the forest."
+              },
+              "5": {
+                "answer": "whose",
+                "explanation": "'Whose' is a relative pronoun showing possession — the elephant's natural habitat."
+              },
+              "6": {
+                "answer": "could",
+                "explanation": "'Could' expresses theoretical possibility — extinction is possible if nothing is done."
+              },
+              "7": {
+                "answer": "should not",
+                "explanation": "'Should not' expresses prohibition — allowing illegal loggers to operate is not acceptable."
+              },
+              "8": {
+                "answer": "ought",
+                "explanation": "'Ought to' gives formal advice — governments are morally obliged to act on illegal logging."
+              },
+              "9": {
+                "answer": "recycling",
+                "explanation": "'Recycling' paper and wood reduces the demand for newly cut timber from forests."
+              },
+              "10": {
+                "answer": "result",
+                "explanation": "'As a result' introduces the positive consequence of recycling and reduced timber demand."
+              }
+            }
+          },
+          {
+            "id": "m3_fb_p4",
+            "title": "Recycling and Reducing Waste",
+            "text": "Every year, millions of tonnes of household waste end up in {1} sites where they are buried underground and slowly release harmful gases. Most of this waste — glass, paper, plastic, and metal — could be saved through {2} instead of being thrown away. Households {3} separate their rubbish into different categories so that useful materials can be reprocessed. Throwing recyclable items in the general rubbish bin is a habit {4} we should change immediately. Scientists who study waste management warn that landfill sites {5} run out of space within the next few decades. This {6} mean that waste will have no safe place to go, causing serious environmental damage. Individuals {7} to take personal responsibility by reducing the amount they consume in the first place. Don't buy products with excessive packaging {8} it only creates more rubbish. Companies {9} design their packaging to be fully recyclable and use fewer resources. As a {10}, both waste and pollution would decrease significantly.",
+            "wordBank": [
+              "should",
+              "recycling",
+              "result",
+              "which",
+              "might",
+              "could",
+              "landfill",
+              "ought",
+              "because",
+              "that"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "landfill",
+                "explanation": "A 'landfill' is a site where waste is buried underground — most household rubbish ends up here."
+              },
+              "2": {
+                "answer": "recycling",
+                "explanation": "'Recycling' converts waste materials into new products, reducing the need for landfill."
+              },
+              "3": {
+                "answer": "should",
+                "explanation": "'Should' gives advice — households are advised to separate their rubbish."
+              },
+              "4": {
+                "answer": "that",
+                "explanation": "'That' introduces a relative clause — the habit of throwing recyclables in general rubbish."
+              },
+              "5": {
+                "answer": "might",
+                "explanation": "'Might' expresses possibility — landfill sites running out of space is a real concern."
+              },
+              "6": {
+                "answer": "could",
+                "explanation": "'Could' expresses theoretical possibility — lack of space could cause major problems."
+              },
+              "7": {
+                "answer": "ought",
+                "explanation": "'Ought to' gives moral advice — individuals have a responsibility to reduce consumption."
+              },
+              "8": {
+                "answer": "because",
+                "explanation": "'Because' introduces the reason — excessive packaging creates more waste."
+              },
+              "9": {
+                "answer": "which",
+                "explanation": "'Which' introduces a relative clause about companies' packaging — things, not people."
+              },
+              "10": {
+                "answer": "result",
+                "explanation": "'As a result' introduces the positive outcome of improved packaging and recycling."
+              }
+            }
+          },
+          {
+            "id": "m3_fb_p5",
+            "title": "Healthy Eating and Organic Food",
+            "text": "The food we eat every day has a direct impact on our health and on the environment. Many supermarkets now sell {1} fruit and vegetables, {2} are grown without the use of artificial chemicals or pesticides. Choosing these products is a positive step {3} supports both personal health and environmental protection. Eating too much processed or sugary food {4} lead to serious conditions such as obesity, diabetes, and heart disease. Doctors advise that we {5} fill half our plate with vegetables and fruit at every meal. You {6} eat large amounts of red meat every day, as research shows it increases health risks. Preparing your own food at home is preferable to buying takeaway meals {7} are often high in fat and salt. Farmers {8} use excessive pesticides on food crops should be encouraged to switch to safer methods. Buying seasonal, locally grown produce {9} reduce the carbon footprint associated with transporting food over long distances. As a {10}, both our bodies and our planet would benefit greatly.",
+            "wordBank": [
+              "result",
+              "which",
+              "that",
+              "should not",
+              "may",
+              "should",
+              "organic",
+              "who",
+              "might",
+              "could"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "organic",
+                "explanation": "'Organic' produce is grown without artificial chemicals or pesticides."
+              },
+              "2": {
+                "answer": "which",
+                "explanation": "'Which' introduces a relative clause about fruit and vegetables — things, not people."
+              },
+              "3": {
+                "answer": "that",
+                "explanation": "'That' introduces a relative clause about the positive step — choosing organic food."
+              },
+              "4": {
+                "answer": "may",
+                "explanation": "'May' expresses real possibility — processed food can cause serious health conditions."
+              },
+              "5": {
+                "answer": "should",
+                "explanation": "'Should' gives dietary advice — filling half your plate with vegetables is recommended."
+              },
+              "6": {
+                "answer": "should not",
+                "explanation": "'Should not' advises against eating excessive red meat due to health risks."
+              },
+              "7": {
+                "answer": "which",
+                "explanation": "'Which' introduces a relative clause about takeaway meals — things, not people."
+              },
+              "8": {
+                "answer": "who",
+                "explanation": "'Who' introduces a relative clause about farmers — people, not things."
+              },
+              "9": {
+                "answer": "could",
+                "explanation": "'Could' expresses theoretical possibility — local produce can reduce carbon footprint."
+              },
+              "10": {
+                "answer": "result",
+                "explanation": "'As a result' introduces the beneficial outcome of healthier and more sustainable eating."
+              }
+            }
+          },
+          {
+            "id": "m3_fb_p6",
+            "title": "The Dangers of Smoking",
+            "text": "Smoking is one of the leading causes of preventable death in the world, yet millions of people remain {1} to nicotine and find it almost impossible to stop. Every time a smoker lights a cigarette, they {2} thousands of harmful chemicals deep into their lungs. The people {3} live nearby also suffer, as they breathe in the same toxic air without any choice. These passive smokers, {4} include children and elderly people, are often more affected than the smokers themselves. People {5} be addicted to smoking before they fully understand the health risks involved. Doctors warn that smokers {6} develop lung cancer, heart disease, and serious breathing problems. You {7} smoke near children or in enclosed spaces, as this puts vulnerable people in serious danger. Governments {8} to raise the price of cigarettes and restrict advertising to discourage young people from starting. Workplaces and restaurants {9} be completely smoke-free to protect employees and customers. As a {10}, fewer people would start smoking and public health would improve significantly.",
+            "wordBank": [
+              "should not",
+              "result",
+              "who",
+              "inhale",
+              "addicted",
+              "ought",
+              "which",
+              "might",
+              "could",
+              "should"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "addicted",
+                "explanation": "'Addicted' means physically or mentally dependent on a substance like nicotine."
+              },
+              "2": {
+                "answer": "inhale",
+                "explanation": "To 'inhale' means to breathe in — smokers breathe harmful chemicals into their lungs."
+              },
+              "3": {
+                "answer": "who",
+                "explanation": "'Who' introduces a relative clause about people — neighbours and bystanders."
+              },
+              "4": {
+                "answer": "which",
+                "explanation": "'Which' introduces a relative clause about the group of passive smokers — referring to the group as a thing."
+              },
+              "5": {
+                "answer": "could",
+                "explanation": "'Could' expresses possibility — people might become addicted before fully understanding the risks."
+              },
+              "6": {
+                "answer": "might",
+                "explanation": "'Might' expresses possibility — smoking creates a real risk of developing serious diseases."
+              },
+              "7": {
+                "answer": "should not",
+                "explanation": "'Should not' expresses that smoking near children is strongly inadvisable and dangerous."
+              },
+              "8": {
+                "answer": "ought",
+                "explanation": "'Ought to' gives formal advice — governments have a moral responsibility to discourage smoking."
+              },
+              "9": {
+                "answer": "should",
+                "explanation": "'Should' gives advice — workplaces and restaurants are advised to be smoke-free."
+              },
+              "10": {
+                "answer": "result",
+                "explanation": "'As a result' introduces the positive outcome of stricter smoking policies."
+              }
+            }
+          },
+          {
+            "id": "m3_fb_p7",
+            "title": "Environmental Campaigns and Conservation",
+            "text": "Across the world, environmental campaigns are raising awareness about the urgent need to protect our planet and its many {1}. These campaigns, {2} are often run by volunteers, encourage ordinary people to change their daily habits. One key message is that individuals {3} use single-use plastics, as they cause enormous harm to wildlife and oceans. Another important message is that buying {4} products made without harmful chemicals benefits both consumers and ecosystems. People {5} care about conservation often donate to charities that work to protect endangered animals. Scientists warn that many rare species {6} disappear entirely within a generation if their habitats continue to shrink. Illegal {7} is identified as one of the greatest threats to forested regions and the wildlife within them. The vast amounts of industrial {8} released into rivers and oceans every year also threaten marine life. Communities {9} to come together and demand stricter environmental laws from their governments. As a {10}, pressure from citizens can lead to real and lasting change for the environment.",
+            "wordBank": [
+              "result",
+              "fumes",
+              "ought",
+              "which",
+              "logging",
+              "should not",
+              "who",
+              "organic",
+              "species",
+              "could"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "species",
+                "explanation": "'Species' refers to different types of plants and animals that environmental campaigns aim to protect."
+              },
+              "2": {
+                "answer": "which",
+                "explanation": "'Which' introduces a relative clause about campaigns — things, not people."
+              },
+              "3": {
+                "answer": "should not",
+                "explanation": "'Should not' expresses the advice that using single-use plastics is harmful and should be avoided."
+              },
+              "4": {
+                "answer": "organic",
+                "explanation": "'Organic' products are made without harmful chemicals, benefiting health and the environment."
+              },
+              "5": {
+                "answer": "who",
+                "explanation": "'Who' introduces a relative clause about people who care about conservation."
+              },
+              "6": {
+                "answer": "could",
+                "explanation": "'Could' expresses theoretical possibility — rare species could disappear if nothing is done."
+              },
+              "7": {
+                "answer": "logging",
+                "explanation": "'Logging' — the large-scale cutting of trees — is one of the greatest threats to forests."
+              },
+              "8": {
+                "answer": "fumes",
+                "explanation": "'Fumes' are harmful gases or chemicals released into the environment by industry."
+              },
+              "9": {
+                "answer": "ought",
+                "explanation": "'Ought to' gives moral advice — communities have a responsibility to demand better laws."
+              },
+              "10": {
+                "answer": "result",
+                "explanation": "'As a result' introduces the positive outcome of community pressure on governments."
+              }
+            }
+          },
+          {
+            "id": "m3_fb_p8",
+            "title": "Exercise and a Healthy Lifestyle",
+            "text": "Living a healthy lifestyle involves much more than simply eating well — regular physical exercise is equally important. Doctors who study public health warn that a lack of exercise {1} increase the risk of heart disease, diabetes, and depression. People {2} spend most of their day sitting at a desk should try to take short walks during breaks. You {3} spend your entire weekend watching television, as physical inactivity is harmful to both body and mind. Exercise {4} also improve your mental health by reducing stress and improving sleep quality. Activities {5} involve being outdoors, such as cycling or jogging, have the added benefit of connecting you with nature. You {6} to aim for at least thirty minutes of moderate activity five times a week. Joining a sports club is a great idea {7} it provides both exercise and social interaction. People who are {8} to unhealthy habits like excessive screen time or junk food often struggle to change their routine. However, small steps — like cycling instead of driving — {9} make a significant difference over time. As a {10}, a healthier lifestyle leads to a longer and more fulfilling life.",
+            "wordBank": [
+              "result",
+              "should not",
+              "that",
+              "may",
+              "which",
+              "ought",
+              "could",
+              "who",
+              "because",
+              "addicted"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "may",
+                "explanation": "'May' expresses real possibility — lack of exercise is a known risk factor for serious diseases."
+              },
+              "2": {
+                "answer": "who",
+                "explanation": "'Who' introduces a relative clause about people — office workers who sit for long periods."
+              },
+              "3": {
+                "answer": "should not",
+                "explanation": "'Should not' advises against spending the whole weekend inactive."
+              },
+              "4": {
+                "answer": "could",
+                "explanation": "'Could' expresses theoretical possibility — exercise has the potential to improve mental health."
+              },
+              "5": {
+                "answer": "which",
+                "explanation": "'Which' introduces a relative clause about activities — things, not people."
+              },
+              "6": {
+                "answer": "ought",
+                "explanation": "'Ought to' gives health advice — aiming for thirty minutes of activity is recommended."
+              },
+              "7": {
+                "answer": "because",
+                "explanation": "'Because' introduces the reason joining a sports club is beneficial."
+              },
+              "8": {
+                "answer": "addicted",
+                "explanation": "'Addicted' describes people who are dependent on unhealthy habits and find them hard to break."
+              },
+              "9": {
+                "answer": "may",
+                "explanation": "'May' expresses possibility — small changes can potentially make a big difference."
+              },
+              "10": {
+                "answer": "result",
+                "explanation": "'As a result' introduces the positive outcome of adopting a healthier lifestyle."
+              }
+            }
+          },
+          {
+            "id": "m3_fb_p9",
+            "title": "Endangered Species and Habitat Protection",
+            "text": "The natural world is home to an extraordinary diversity of life, but many {1} are now in serious danger of disappearing forever. Habitat destruction — caused by {2}, farming, and urban development — is the leading cause of wildlife decline worldwide. Animals {3} lose their homes because of deforestation are forced into smaller and smaller areas where food becomes scarce. Scientists warn that species {4} are already endangered {5} become extinct within the next decade without urgent action. Conservation organisations work hard to protect the habitats {6} rare animals depend on for survival. Governments {7} to create more protected nature reserves where logging and hunting are strictly banned. You {8} hunt or trade in endangered animals — these activities are illegal and morally wrong. Individuals can also help by supporting charities {9} fund conservation projects around the world. Even small actions, such as reducing paper use, {10} contribute to saving forests and the wildlife within them.",
+            "wordBank": [
+              "which",
+              "species",
+              "who",
+              "could",
+              "that",
+              "logging",
+              "ought",
+              "should not",
+              "might",
+              "that"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "species",
+                "explanation": "'Species' refers to types of plants and animals — many are currently endangered."
+              },
+              "2": {
+                "answer": "logging",
+                "explanation": "'Logging' — large-scale tree cutting — is one of the main causes of habitat destruction."
+              },
+              "3": {
+                "answer": "that",
+                "explanation": "'That' introduces a relative clause about animals — which lose their homes."
+              },
+              "4": {
+                "answer": "which",
+                "explanation": "'Which' introduces a relative clause about species — things/creatures in a classification."
+              },
+              "5": {
+                "answer": "could",
+                "explanation": "'Could' expresses theoretical possibility — already-endangered species face extinction."
+              },
+              "6": {
+                "answer": "that",
+                "explanation": "'That' introduces a relative clause about habitats — the places rare animals depend on."
+              },
+              "7": {
+                "answer": "ought",
+                "explanation": "'Ought to' gives formal moral advice — governments are obliged to protect nature."
+              },
+              "8": {
+                "answer": "should not",
+                "explanation": "'Should not' expresses that hunting and trading endangered animals is wrong and inadvisable."
+              },
+              "9": {
+                "answer": "that",
+                "explanation": "'That' introduces a relative clause about charities — organisations that fund conservation."
+              },
+              "10": {
+                "answer": "might",
+                "explanation": "'Might' expresses possibility — small actions can potentially have a meaningful impact."
+              }
+            }
+          },
+          {
+            "id": "m3_fb_p10",
+            "title": "Taking Action — A Summary",
+            "text": "The environmental challenges facing our world today — from air and water pollution to deforestation and the loss of {1} — require urgent action from governments, businesses, and individuals alike. One of the most harmful industrial activities is the release of toxic {2} from factories, which damage the atmosphere and contribute to climate change. The use of {3} in agriculture pollutes rivers and harms aquatic life, while household waste that ends up in {4} sites produces harmful gases for decades. At the individual level, adopting {5} farming and food choices reduces the demand for chemicals that damage ecosystems. People {6} are committed to change can join local environmental campaigns and put pressure on decision-makers. We {7} ignore the warning signs that scientists have been giving us for decades. Everyone {8} to take personal responsibility by sorting waste, reducing energy use, and supporting conservation. People who are {9} to wasteful habits may find it hard to change, but small steps are always better than none. As a {10}, a cleaner, healthier, and more sustainable world is possible for all future generations.",
+            "wordBank": [
+              "pesticides",
+              "ought",
+              "result",
+              "species",
+              "organic",
+              "fumes",
+              "landfill",
+              "who",
+              "addicted",
+              "should not"
+            ],
+            "blanks": {
+              "1": {
+                "answer": "species",
+                "explanation": "'Species' — the loss of plant and animal types — is one of the major environmental crises of our time."
+              },
+              "2": {
+                "answer": "fumes",
+                "explanation": "'Fumes' are the harmful gases and smoke released by factories that pollute the atmosphere."
+              },
+              "3": {
+                "answer": "pesticides",
+                "explanation": "'Pesticides' are agricultural chemicals that run off into rivers and harm aquatic ecosystems."
+              },
+              "4": {
+                "answer": "landfill",
+                "explanation": "A 'landfill' is a site where waste is buried — it produces harmful gases as waste decomposes."
+              },
+              "5": {
+                "answer": "organic",
+                "explanation": "'Organic' choices avoid artificial chemicals, reducing environmental harm from farming."
+              },
+              "6": {
+                "answer": "who",
+                "explanation": "'Who' introduces a relative clause about people — those committed to environmental change."
+              },
+              "7": {
+                "answer": "should not",
+                "explanation": "'Should not' expresses that ignoring scientific warnings is strongly inadvisable."
+              },
+              "8": {
+                "answer": "ought",
+                "explanation": "'Ought to' gives moral advice — everyone has a responsibility to act for the environment."
+              },
+              "9": {
+                "answer": "addicted",
+                "explanation": "'Addicted' describes people who are dependent on wasteful habits and find them hard to break."
+              },
+              "10": {
+                "answer": "result",
+                "explanation": "'As a result' introduces the hopeful outcome — a cleaner, more sustainable world — if everyone acts."
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "tenses": [
+      {
+        "id": "m3_ten_01",
+        "title": "Correct Form — Health & Environment",
+        "instruction": "Read each paragraph. Fill in each blank with the correct word or form.",
+        "paragraphs": [
+          {
+            "id": "m3_ten_01_p1",
+            "title": "Air Pollution",
+            "text": "Car engines and factories {1}(release) large amounts of harmful gases into the air every day. These gases slowly {2}(destroy) the ozone layer that protects us from the sun's radiation. People who {3}(live) near busy roads are at greater risk of developing breathing problems. Doctors recommend that people avoid {4}(inhale) fumes by keeping windows closed in heavy traffic. Governments {5}(introduce) stricter laws on emissions in recent years.",
+            "blanks": {
+              "1": {
+                "answer": "release",
+                "explanation": "Simple present: factories regularly release gases."
+              },
+              "2": {
+                "answer": "are destroying",
+                "explanation": "Present progressive for an ongoing process: are destroying."
+              },
+              "3": {
+                "answer": "live",
+                "explanation": "Simple present in a relative clause describing a permanent situation."
+              },
+              "4": {
+                "answer": "inhaling",
+                "explanation": "After 'avoid', use the gerund (-ing form): avoid inhaling."
+              },
+              "5": {
+                "answer": "have introduced",
+                "explanation": "Present perfect for a recent action with current relevance."
+              }
+            }
+          },
+          {
+            "id": "m3_ten_01_p2",
+            "title": "Logging and Deforestation",
+            "text": "{1}(log) is one of the most serious threats to the world's forests today. When trees {2}(cut down), animals lose the habitat they have lived in for centuries. Many species that {3}(depend) on forests for food and shelter are now endangered. Scientists say that if the destruction {4}(continue), some forests may completely disappear. All countries should work together to reduce the rate of {5}(deforest).",
+            "blanks": {
+              "1": {
+                "answer": "Logging",
+                "explanation": "Gerund used as a subject noun: Logging is one of the main threats."
+              },
+              "2": {
+                "answer": "are cut down",
+                "explanation": "Present simple passive in a time clause: when trees are cut down."
+              },
+              "3": {
+                "answer": "depend",
+                "explanation": "Simple present in a relative clause: species that depend on forests."
+              },
+              "4": {
+                "answer": "continues",
+                "explanation": "First conditional: if + simple present verb: if the destruction continues."
+              },
+              "5": {
+                "answer": "deforestation",
+                "explanation": "The noun form of deforest is deforestation."
+              }
+            }
+          },
+          {
+            "id": "m3_ten_01_p3",
+            "title": "Recycling",
+            "text": "{1}(recycle) is one of the most effective ways to protect the environment. Materials such as plastic and glass can all {2}(collect) and used to make new products. A family which {3}(separate) its waste into different bins can significantly reduce rubbish going to landfill. Items that {4}(throw away) in the wrong bin often end up polluting rivers. Everyone should {5}(encourage) to take part in recycling programmes.",
+            "blanks": {
+              "1": {
+                "answer": "Recycling",
+                "explanation": "Gerund used as subject noun: Recycling is one of the best ways."
+              },
+              "2": {
+                "answer": "be collected",
+                "explanation": "Modal passive: can be collected."
+              },
+              "3": {
+                "answer": "separates",
+                "explanation": "Simple present third person singular in a relative clause: a family which separates."
+              },
+              "4": {
+                "answer": "are thrown away",
+                "explanation": "Present passive: items that are thrown away."
+              },
+              "5": {
+                "answer": "be encouraged",
+                "explanation": "Modal passive with should: should be encouraged."
+              }
+            }
+          },
+          {
+            "id": "m3_ten_01_p4",
+            "title": "Pesticides and Organic Farming",
+            "text": "Many farmers use pesticides on their crops in order to protect them from insects. However, these chemicals can be extremely {1}(harm) to the environment when they enter rivers. Fish that {2}(live) in contaminated water are often killed by pesticide runoff. An increasing number of farmers are now {3}(switch) to organic methods. Food that {4}(grow) without pesticides is healthier for consumers. Buying organic products {5}(encourage) farmers to continue using eco-friendly methods.",
+            "blanks": {
+              "1": {
+                "answer": "harmful",
+                "explanation": "Adjective form of harm: harmful means causing damage."
+              },
+              "2": {
+                "answer": "live",
+                "explanation": "Simple present in a relative clause: fish that live in contaminated water."
+              },
+              "3": {
+                "answer": "switching",
+                "explanation": "Present progressive: farmers are now switching (in the process of changing)."
+              },
+              "4": {
+                "answer": "is grown",
+                "explanation": "Present simple passive: food that is grown without pesticides."
+              },
+              "5": {
+                "answer": "encourages",
+                "explanation": "Simple present third person singular: buying encourages."
+              }
+            }
+          },
+          {
+            "id": "m3_ten_01_p5",
+            "title": "Landfill Sites",
+            "text": "Every year, millions of tonnes of rubbish {1}(bury) in landfill sites around the world. These sites produce gases that are very {2}(harm) to the atmosphere. The liquid that {3}(leak) from landfill can also poison underground water. Many experts believe that we should reduce the amount of waste we {4}(produce) instead of {5}(rely) on landfill.",
+            "blanks": {
+              "1": {
+                "answer": "are buried",
+                "explanation": "Present simple passive: rubbish is buried in landfill sites."
+              },
+              "2": {
+                "answer": "harmful",
+                "explanation": "Adjective form of harm: harmful to the atmosphere."
+              },
+              "3": {
+                "answer": "leaks",
+                "explanation": "Simple present in a relative clause: the liquid that leaks from landfill."
+              },
+              "4": {
+                "answer": "produce",
+                "explanation": "Simple present after 'the waste we produce'."
+              },
+              "5": {
+                "answer": "relying",
+                "explanation": "Gerund after the preposition 'of': instead of relying."
+              }
+            }
+          },
+          {
+            "id": "m3_ten_01_p6",
+            "title": "Endangered Species",
+            "text": "Many species of animals {1}(endanger) due to the destruction of their natural habitats. The animals that {2}(lose) their homes most quickly are those that live in rainforests. Scientists who {3}(study) wildlife say that without urgent action, many species could become extinct. Conservation programmes that {4}(set up) in protected areas have helped some populations to recover. We must act now to protect the animals that {5}(share) our planet with us.",
+            "blanks": {
+              "1": {
+                "answer": "are endangered",
+                "explanation": "Present passive: many species are endangered due to habitat loss."
+              },
+              "2": {
+                "answer": "lose",
+                "explanation": "Simple present in a relative clause: animals that lose their homes."
+              },
+              "3": {
+                "answer": "study",
+                "explanation": "Simple present in a relative clause: scientists who study wildlife."
+              },
+              "4": {
+                "answer": "have been set up",
+                "explanation": "Present perfect passive: programmes that have been set up."
+              },
+              "5": {
+                "answer": "share",
+                "explanation": "Simple present in a relative clause: animals that share our planet."
+              }
+            }
+          },
+          {
+            "id": "m3_ten_01_p7",
+            "title": "The Ozone Layer",
+            "text": "The ozone layer is a thin band of gas that {1}(protect) the earth from the sun's harmful ultraviolet radiation. Certain chemicals that were {2}(use) in spray cans and refrigerators have caused a large hole to form in this layer. Scientists who {3}(monitor) the ozone layer say the hole is slowly getting smaller since many countries {4}(stop) using these chemicals. People who spend long periods outdoors should wear sunscreen in order to {5}(protect) their skin.",
+            "blanks": {
+              "1": {
+                "answer": "protects",
+                "explanation": "Simple present third person singular in a relative clause: gas that protects."
+              },
+              "2": {
+                "answer": "used",
+                "explanation": "Past passive: chemicals that were used in spray cans."
+              },
+              "3": {
+                "answer": "have been monitoring",
+                "explanation": "Present perfect progressive: scientists who have been monitoring the ozone layer."
+              },
+              "4": {
+                "answer": "stopped",
+                "explanation": "Simple past: since many countries stopped using these chemicals."
+              },
+              "5": {
+                "answer": "protect",
+                "explanation": "Bare infinitive after 'in order to': in order to protect their skin."
+              }
+            }
+          },
+          {
+            "id": "m3_ten_01_p8",
+            "title": "Water Pollution",
+            "text": "Rivers and lakes {1}(pollute) by waste from factories and farms every year. Fish and other water creatures that {2}(depend) on clean water for survival are greatly affected. The chemicals that {3}(enter) rivers as runoff from farms can destroy entire ecosystems. Drinking water that has been {4}(contaminate) with pesticides is very dangerous for human health. We must treat our water sources with far greater care than we {5}(do) at present.",
+            "blanks": {
+              "1": {
+                "answer": "are being polluted",
+                "explanation": "Present progressive passive: rivers are being polluted by waste."
+              },
+              "2": {
+                "answer": "depend",
+                "explanation": "Simple present in a relative clause: creatures that depend on clean water."
+              },
+              "3": {
+                "answer": "enter",
+                "explanation": "Simple present in a relative clause: chemicals that enter rivers."
+              },
+              "4": {
+                "answer": "contaminated",
+                "explanation": "Past participle in present perfect passive: water that has been contaminated."
+              },
+              "5": {
+                "answer": "do",
+                "explanation": "Simple present auxiliary in a comparative clause: than we do at present."
+              }
+            }
+          },
+          {
+            "id": "m3_ten_01_p9",
+            "title": "The Dangers of Smoking",
+            "text": "Smoking is one of the most common causes of serious health problems around the world. People who {1}(smoke) for many years are much more likely to develop lung cancer or heart disease. Young people who {2}(expose) to cigarette smoke in their homes are also at risk. Doctors strongly advise patients to stop {3}(smoke) as soon as possible. Those who {4}(manage) to quit say that their health improves dramatically. A person who has never {5}(start) smoking is far healthier in the long run.",
+            "blanks": {
+              "1": {
+                "answer": "smoke",
+                "explanation": "Simple present in a relative clause: people who smoke for many years."
+              },
+              "2": {
+                "answer": "are exposed",
+                "explanation": "Present passive: people who are exposed to cigarette smoke."
+              },
+              "3": {
+                "answer": "smoking",
+                "explanation": "After 'stop', use the gerund: stop smoking."
+              },
+              "4": {
+                "answer": "manage",
+                "explanation": "Simple present in a relative clause: those who manage to quit."
+              },
+              "5": {
+                "answer": "started",
+                "explanation": "Present perfect: a person who has never started smoking."
+              }
+            }
+          },
+          {
+            "id": "m3_ten_01_p10",
+            "title": "Taking Personal Action",
+            "text": "There are many simple steps that every person can take to help {1}(protect) the environment. {2}(turn off) lights when leaving a room saves electricity and reduces carbon emissions. Choosing to walk or cycle instead of {3}(drive) a car helps to reduce air pollution. People who {4}(care) about the environment also try to buy products with less packaging. Small changes, when {5}(multiply) by millions of people, can make a huge difference to our planet.",
+            "blanks": {
+              "1": {
+                "answer": "protect",
+                "explanation": "Bare infinitive after 'to help protect'."
+              },
+              "2": {
+                "answer": "Turning off",
+                "explanation": "Gerund phrase used as subject noun: Turning off lights saves electricity."
+              },
+              "3": {
+                "answer": "driving",
+                "explanation": "Gerund after the preposition 'of': instead of driving a car."
+              },
+              "4": {
+                "answer": "care",
+                "explanation": "Simple present in a relative clause: people who care about the environment."
+              },
+              "5": {
+                "answer": "multiplied",
+                "explanation": "Past participle in a reduced passive clause: when multiplied by millions."
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "rearrange": [
+      {
+        "id": "m3_rear_01",
+        "title": "Rearrange the Words — Environment",
+        "instruction": "Rearrange the words to form correct sentences.",
+        "questions": [
+          {
+            "id": "m3_rear_01_q1",
+            "words": [
+              "recycle",
+              "should",
+              "We",
+              "waste",
+              "our"
+            ],
+            "answer": "We should recycle our waste",
+            "explanation": "'Should + infinitive' gives advice: We should recycle our waste."
+          },
+          {
+            "id": "m3_rear_01_q2",
+            "words": [
+              "so",
+              "are",
+              "polluted",
+              "is",
+              "rivers",
+              "fish",
+              "the",
+              "dying"
+            ],
+            "answer": "The rivers are polluted so the fish are dying",
+            "explanation": "'So' connects cause (polluted rivers) to effect (fish dying)."
+          },
+          {
+            "id": "m3_rear_01_q3",
+            "words": [
+              "cause",
+              "Smoking",
+              "might",
+              "disease",
+              "lung"
+            ],
+            "answer": "Smoking might cause lung disease",
+            "explanation": "'Might + infinitive' expresses possibility: Smoking might cause lung disease."
+          },
+          {
+            "id": "m3_rear_01_q4",
+            "words": [
+              "logging",
+              "illegal",
+              "prohibit",
+              "ought",
+              "to",
+              "Governments"
+            ],
+            "answer": "Governments ought to prohibit illegal logging",
+            "explanation": "'Ought to + infinitive' expresses advice or moral obligation."
+          },
+          {
+            "id": "m3_rear_01_q5",
+            "words": [
+              "who",
+              "The",
+              "smokes",
+              "man",
+              "addicted",
+              "is"
+            ],
+            "answer": "The man who smokes is addicted",
+            "explanation": "'Who' introduces a relative clause describing the man — a person."
+          },
+          {
+            "id": "m3_rear_01_q6",
+            "words": [
+              "fumes",
+              "releases",
+              "factory",
+              "The",
+              "the",
+              "pollutes",
+              "air"
+            ],
+            "answer": "The factory releases fumes the air pollutes",
+            "explanation": "The factory releases fumes and as a result the air is polluted."
+          },
+          {
+            "id": "m3_rear_01_q7",
+            "words": [
+              "Don't",
+              "rivers",
+              "waste",
+              "dump",
+              "in"
+            ],
+            "answer": "Don't dump waste in rivers",
+            "explanation": "'Don't + infinitive' expresses a prohibition — you must not do this."
+          },
+          {
+            "id": "m3_rear_01_q8",
+            "words": [
+              "food",
+              "organic",
+              "eat",
+              "should",
+              "You"
+            ],
+            "answer": "You should eat organic food",
+            "explanation": "'Should + infinitive' gives positive advice about healthy eating."
+          },
+          {
+            "id": "m3_rear_01_q9",
+            "words": [
+              "result",
+              "a",
+              "As",
+              "closed",
+              "was",
+              "factory",
+              "the"
+            ],
+            "answer": "As a result the factory was closed",
+            "explanation": "'As a result' introduces the consequence of a previous cause."
+          },
+          {
+            "id": "m3_rear_01_q10",
+            "words": [
+              "which",
+              "rain",
+              "Acid",
+              "forests",
+              "damages",
+              "problem",
+              "a",
+              "is"
+            ],
+            "answer": "Acid rain is a problem which damages forests",
+            "explanation": "'Which' introduces a relative clause about a thing — acid rain is a thing, not a person."
+          }
+        ]
+      }
+    ],
+    "mcq": [
+      {
+        "id": "m3_mcq_01",
+        "title": "Grammar MCQ — Health and Environment",
+        "instruction": "Choose the correct answer.",
+        "questions": [
+          {
+            "id": "m3_mcq_01_q1",
+            "question": "Which sentence uses a relative pronoun correctly?",
+            "options": [
+              "The man which cut the tree was arrested.",
+              "The tree who fell blocked the road.",
+              "The factory which releases fumes should be closed.",
+              "The river which swims in is polluted."
+            ],
+            "answer": 2,
+            "explanation": "'Which' is correct for things (factories). 'Who' is for people, so 'the man who' would be correct."
+          },
+          {
+            "id": "m3_mcq_01_q2",
+            "question": "Which linker introduces a RESULT?",
+            "options": [
+              "because",
+              "since",
+              "as a result",
+              "as"
+            ],
+            "answer": 2,
+            "explanation": "'As a result' introduces the effect or consequence of a previous cause."
+          },
+          {
+            "id": "m3_mcq_01_q3",
+            "question": "Eating too much sugar _____ cause health problems.",
+            "options": [
+              "should",
+              "might",
+              "must",
+              "had to"
+            ],
+            "answer": 1,
+            "explanation": "'Might' expresses possibility — it may or may not happen. This is the correct modal for uncertain possibilities."
+          },
+          {
+            "id": "m3_mcq_01_q4",
+            "question": "Which is a correctly formed compound noun?",
+            "options": [
+              "flowerpot",
+              "flower-pot",
+              "flower pot",
+              "Both A and C are acceptable"
+            ],
+            "answer": 3,
+            "explanation": "Compound nouns can be written as one word (flowerpot) or two words (flower pot) — both are accepted."
+          },
+          {
+            "id": "m3_mcq_01_q5",
+            "question": "Which sentence correctly expresses prohibition?",
+            "options": [
+              "You should not to burn plastic.",
+              "Don't burn plastic.",
+              "You ought not burning plastic.",
+              "You mustn't to burn plastic."
+            ],
+            "answer": 1,
+            "explanation": "'Don't + base infinitive' correctly expresses prohibition. No 'to' is needed after 'don't'."
+          },
+          {
+            "id": "m3_mcq_01_q6",
+            "question": "Choose the sentence that correctly uses 'because'.",
+            "options": [
+              "The air is polluted because factories release fumes.",
+              "Because factories release fumes, so the air is polluted.",
+              "Factories release fumes because the air is polluted.",
+              "The air is polluted because, factories release fumes."
+            ],
+            "answer": 0,
+            "explanation": "'Because' introduces the reason/cause. Option A correctly uses 'because' to explain why the air is polluted."
+          },
+          {
+            "id": "m3_mcq_01_q7",
+            "question": "Which compound noun is formed by GERUND + NOUN?",
+            "options": [
+              "flower pot",
+              "taxi driver",
+              "driving licence",
+              "wind surfing"
+            ],
+            "answer": 2,
+            "explanation": "'Driving licence' is formed by gerund (driving) + noun (licence). This is the gerund + noun pattern."
+          },
+          {
+            "id": "m3_mcq_01_q8",
+            "question": "Passive smoking _____ be more dangerous than direct smoking.",
+            "options": [
+              "should",
+              "could",
+              "must",
+              "ought"
+            ],
+            "answer": 1,
+            "explanation": "'Could' expresses theoretical possibility — passive smoking is possibly more dangerous."
+          },
+          {
+            "id": "m3_mcq_01_q9",
+            "question": "The scientists _____ study pollution have found alarming results.",
+            "options": [
+              "which",
+              "whose",
+              "who",
+              "what"
+            ],
+            "answer": 2,
+            "explanation": "'Who' is used for people (scientists). 'Which' is for things."
+          },
+          {
+            "id": "m3_mcq_01_q10",
+            "question": "We _____ use public transport to reduce air pollution.",
+            "options": [
+              "don't",
+              "might",
+              "should",
+              "could to"
+            ],
+            "answer": 2,
+            "explanation": "'Should + base infinitive' gives advice. 'Could to' is grammatically incorrect — modals are followed by the base form without 'to'."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "m3_voc_01",
+        "title": "Vocabulary in Context — Environment",
+        "instruction": "Choose the word that best completes each sentence.",
+        "questions": [
+          {
+            "id": "m3_voc_01_q1",
+            "question": "He is _____ to smoking and has tried to stop many times without success.",
+            "options": [
+              "recycled",
+              "addicted",
+              "contaminated",
+              "prohibited"
+            ],
+            "answer": 1,
+            "explanation": "'Addicted' describes physical or psychological dependence on a substance like tobacco."
+          },
+          {
+            "id": "m3_voc_01_q2",
+            "question": "Many plant and animal _____ are at risk of disappearing due to habitat destruction.",
+            "options": [
+              "species",
+              "fumes",
+              "pesticides",
+              "campaigns"
+            ],
+            "answer": 0,
+            "explanation": "'Species' refers to groups of living organisms. Endangered species face extinction."
+          },
+          {
+            "id": "m3_voc_01_q3",
+            "question": "Buying _____ food means eating products grown without artificial chemicals.",
+            "options": [
+              "fatty",
+              "crunchy",
+              "organic",
+              "processed"
+            ],
+            "answer": 2,
+            "explanation": "'Organic' food is produced without synthetic pesticides or fertilisers."
+          },
+          {
+            "id": "m3_voc_01_q4",
+            "question": "The cutting down of large numbers of trees is called _____.",
+            "options": [
+              "recycling",
+              "logging",
+              "campaigning",
+              "inhaling"
+            ],
+            "answer": 1,
+            "explanation": "'Logging' is the activity of cutting down trees for timber on a large scale."
+          },
+          {
+            "id": "m3_voc_01_q5",
+            "question": "Most household garbage ends up in a _____ site where it is buried underground.",
+            "options": [
+              "recycling",
+              "landfill",
+              "species",
+              "organic"
+            ],
+            "answer": 1,
+            "explanation": "A 'landfill' site is where waste is buried under the ground."
+          },
+          {
+            "id": "m3_voc_01_q6",
+            "question": "Smokers _____ thousands of harmful chemicals with every cigarette they smoke.",
+            "options": [
+              "exhale",
+              "discharge",
+              "inhale",
+              "recycle"
+            ],
+            "answer": 2,
+            "explanation": "To 'inhale' means to breathe in. Smokers breathe in harmful chemicals with each puff."
+          },
+          {
+            "id": "m3_voc_01_q7",
+            "question": "The gas layer in the upper atmosphere that protects us from UV rays is the _____ layer.",
+            "options": [
+              "smog",
+              "ozone",
+              "fumes",
+              "acid rain"
+            ],
+            "answer": 1,
+            "explanation": "The 'ozone' layer absorbs most of the sun's harmful ultraviolet radiation."
+          },
+          {
+            "id": "m3_voc_01_q8",
+            "question": "Farmers spray _____ on their crops to protect them from insects.",
+            "options": [
+              "solvents",
+              "legumes",
+              "species",
+              "pesticides"
+            ],
+            "answer": 3,
+            "explanation": "'Pesticides' are chemical substances sprayed on crops to kill harmful insects and pests."
+          },
+          {
+            "id": "m3_voc_01_q9",
+            "question": "Cars and buses produce exhaust _____ that pollute the air in cities.",
+            "options": [
+              "fumes",
+              "bins",
+              "waste",
+              "campaigns"
+            ],
+            "answer": 0,
+            "explanation": "'Fumes' are strong, often harmful gases or smoke from vehicles or chemicals."
+          },
+          {
+            "id": "m3_voc_01_q10",
+            "question": "Sorting your rubbish into different _____ helps the environment.",
+            "options": [
+              "species",
+              "logging",
+              "recycling bins",
+              "landfill"
+            ],
+            "answer": 2,
+            "explanation": "'Recycling bins' are containers used to sort waste for recycling purposes."
+          }
+        ]
+      }
+    ],
+    "synonyms": [
+      {
+        "id": "m3_syn_01",
+        "title": "Synonyms — Health and Environment",
+        "instruction": "Choose the word closest in meaning to the word in bold.",
+        "questions": [
+          {
+            "id": "m3_syn_01_q1",
+            "question": "Choose the synonym of 'to inhale'.",
+            "options": [
+              "breathe out",
+              "breathe in",
+              "cough",
+              "exhale"
+            ],
+            "answer": 1,
+            "explanation": "'Breathe in' is a synonym of 'inhale' — both mean to draw air or substances into the lungs."
+          },
+          {
+            "id": "m3_syn_01_q2",
+            "question": "Choose the synonym of 'logging'.",
+            "options": [
+              "planting",
+              "tree felling",
+              "recycling",
+              "campaigning"
+            ],
+            "answer": 1,
+            "explanation": "'Tree felling' is a synonym of 'logging' — both refer to cutting down trees."
+          },
+          {
+            "id": "m3_syn_01_q3",
+            "question": "Choose the synonym of 'organic'.",
+            "options": [
+              "artificial",
+              "natural",
+              "processed",
+              "synthetic"
+            ],
+            "answer": 1,
+            "explanation": "'Natural' is the closest synonym — organic means produced without artificial chemicals."
+          },
+          {
+            "id": "m3_syn_01_q4",
+            "question": "Choose the synonym of 'addicted'.",
+            "options": [
+              "free",
+              "independent",
+              "hooked",
+              "recovered"
+            ],
+            "answer": 2,
+            "explanation": "'Hooked' is an informal synonym of 'addicted' — both describe being unable to stop a habit."
+          },
+          {
+            "id": "m3_syn_01_q5",
+            "question": "Choose the synonym of 'landfill'.",
+            "options": [
+              "recycling plant",
+              "rubbish dump",
+              "compost heap",
+              "organic farm"
+            ],
+            "answer": 1,
+            "explanation": "'Rubbish dump' is a synonym of 'landfill' — both refer to sites where waste is disposed of."
+          },
+          {
+            "id": "m3_syn_01_q6",
+            "question": "Choose the synonym of 'fumes'.",
+            "options": [
+              "fresh air",
+              "oxygen",
+              "exhaust smoke",
+              "rainfall"
+            ],
+            "answer": 2,
+            "explanation": "'Exhaust smoke' is a synonym of 'fumes' — both refer to harmful gases produced by burning."
+          },
+          {
+            "id": "m3_syn_01_q7",
+            "question": "Choose the synonym of 'species'.",
+            "options": [
+              "habitat",
+              "kind",
+              "landfill",
+              "fumes"
+            ],
+            "answer": 1,
+            "explanation": "'Kind' is a synonym of 'species' — a species is a type or kind of living organism."
+          },
+          {
+            "id": "m3_syn_01_q8",
+            "question": "Choose the synonym of 'to prohibit'.",
+            "options": [
+              "to allow",
+              "to encourage",
+              "to ban",
+              "to promote"
+            ],
+            "answer": 2,
+            "explanation": "'To ban' is a synonym of 'to prohibit' — both mean to officially forbid something."
+          },
+          {
+            "id": "m3_syn_01_q9",
+            "question": "Choose the synonym of 'recycling'.",
+            "options": [
+              "wasting",
+              "discarding",
+              "reprocessing",
+              "dumping"
+            ],
+            "answer": 2,
+            "explanation": "'Reprocessing' is a synonym of 'recycling' — both mean converting waste into new usable materials."
+          },
+          {
+            "id": "m3_syn_01_q10",
+            "question": "Choose the synonym of 'pesticides'.",
+            "options": [
+              "fertilisers",
+              "insecticides",
+              "legumes",
+              "solvents"
+            ],
+            "answer": 1,
+            "explanation": "'Insecticides' is a synonym of 'pesticides' — both refer to chemicals used to kill pests."
+          }
+        ]
+      }
+    ],
+    "antonyms": [
+      {
+        "id": "m3_ant_01",
+        "title": "Antonyms — Health and Environment",
+        "instruction": "Choose the word that is opposite in meaning.",
+        "questions": [
+          {
+            "id": "m3_ant_01_q1",
+            "question": "Choose the antonym of 'organic'.",
+            "options": [
+              "natural",
+              "chemical-free",
+              "artificial",
+              "wholesome"
+            ],
+            "answer": 2,
+            "explanation": "'Artificial' is the antonym of 'organic' — artificial means made with synthetic chemicals, unlike organic which is natural."
+          },
+          {
+            "id": "m3_ant_01_q2",
+            "question": "Choose the antonym of 'logging'.",
+            "options": [
+              "deforestation",
+              "tree felling",
+              "reforestation",
+              "burning"
+            ],
+            "answer": 2,
+            "explanation": "'Reforestation' (planting new trees) is the opposite of 'logging' (cutting them down)."
+          },
+          {
+            "id": "m3_ant_01_q3",
+            "question": "Choose the antonym of 'to inhale'.",
+            "options": [
+              "to breathe in",
+              "to absorb",
+              "to exhale",
+              "to swallow"
+            ],
+            "answer": 2,
+            "explanation": "'Exhale' (breathe out) is the antonym of 'inhale' (breathe in)."
+          },
+          {
+            "id": "m3_ant_01_q4",
+            "question": "Choose the antonym of 'addicted'.",
+            "options": [
+              "hooked",
+              "dependent",
+              "free",
+              "enslaved"
+            ],
+            "answer": 2,
+            "explanation": "'Free' is the antonym of 'addicted' — being free means not being dependent on a substance."
+          },
+          {
+            "id": "m3_ant_01_q5",
+            "question": "Choose the antonym of 'to prohibit'.",
+            "options": [
+              "to ban",
+              "to allow",
+              "to restrict",
+              "to forbid"
+            ],
+            "answer": 1,
+            "explanation": "'To allow' is the antonym of 'to prohibit' — to allow means to give permission, the opposite of banning."
+          },
+          {
+            "id": "m3_ant_01_q6",
+            "question": "Choose the antonym of 'recycling'.",
+            "options": [
+              "reprocessing",
+              "recovery",
+              "wasting",
+              "reusing"
+            ],
+            "answer": 2,
+            "explanation": "'Wasting' is the antonym of 'recycling' — wasting means throwing away resources without reusing them."
+          },
+          {
+            "id": "m3_ant_01_q7",
+            "question": "Choose the antonym of 'contaminated'.",
+            "options": [
+              "polluted",
+              "dirty",
+              "pure",
+              "toxic"
+            ],
+            "answer": 2,
+            "explanation": "'Pure' is the antonym of 'contaminated' — pure means clean and free from harmful substances."
+          },
+          {
+            "id": "m3_ant_01_q8",
+            "question": "Choose the antonym of 'visible'.",
+            "options": [
+              "clear",
+              "obvious",
+              "transparent",
+              "invisible"
+            ],
+            "answer": 3,
+            "explanation": "'Invisible' is the antonym of 'visible' — what is invisible cannot be seen with the naked eye."
+          },
+          {
+            "id": "m3_ant_01_q9",
+            "question": "Choose the antonym of 'endangered'.",
+            "options": [
+              "threatened",
+              "rare",
+              "safe",
+              "extinct"
+            ],
+            "answer": 2,
+            "explanation": "'Safe' is the antonym of 'endangered' — a safe species is not at risk of extinction."
+          },
+          {
+            "id": "m3_ant_01_q10",
+            "question": "Choose the antonym of 'to approve'.",
+            "options": [
+              "to support",
+              "to agree",
+              "to disapprove",
+              "to accept"
+            ],
+            "answer": 2,
+            "explanation": "'To disapprove' is the antonym of 'to approve' — to disapprove means to have a negative opinion about something."
+          }
+        ]
+      }
+    ],
+    "errorCorrection": [
+      {
+        "id": "m3_err_01",
+        "title": "Error Correction — Environment Grammar",
+        "instruction": "Each sentence contains ONE error. Find and correct it.",
+        "questions": [
+          {
+            "id": "m3_err_01_q1",
+            "sentence": "The man which cut the tree was arrested.",
+            "correction": "The man who cut the tree was arrested.",
+            "explanation": "Use 'who' for people, not 'which'. 'Which' is used for things or animals."
+          },
+          {
+            "id": "m3_err_01_q2",
+            "sentence": "You should to eat more vegetables.",
+            "correction": "You should eat more vegetables.",
+            "explanation": "After 'should', use the base infinitive without 'to': should eat, not should to eat."
+          },
+          {
+            "id": "m3_err_01_q3",
+            "sentence": "Factories release fumes because the air is polluted.",
+            "correction": "Factories release fumes so the air is polluted.",
+            "explanation": "'Because' introduces a cause, but here the polluted air is the RESULT of the fumes. Use 'so' for results."
+          },
+          {
+            "id": "m3_err_01_q4",
+            "sentence": "Eating too much sugar maybe cause diabetes.",
+            "correction": "Eating too much sugar may cause diabetes.",
+            "explanation": "'Maybe' is an adverb (perhaps). The modal verb is 'may' (separate from 'be'): may cause."
+          },
+          {
+            "id": "m3_err_01_q5",
+            "sentence": "We ought protect the forests from illegal logging.",
+            "correction": "We ought to protect the forests from illegal logging.",
+            "explanation": "'Ought to' always requires 'to' before the infinitive: ought to protect, not ought protect."
+          },
+          {
+            "id": "m3_err_01_q6",
+            "sentence": "The factory who releases fumes should be closed.",
+            "correction": "The factory which releases fumes should be closed.",
+            "explanation": "Use 'which' for things (factories), not 'who'. 'Who' is only used for people."
+          },
+          {
+            "id": "m3_err_01_q7",
+            "sentence": "Pollution is increasing. Because of this, our health is in danger.",
+            "correction": "Pollution is increasing. As a result, our health is in danger.",
+            "explanation": "Although 'because of this' can work informally, the standard cause-effect linker for a result is 'as a result' or 'therefore'."
+          },
+          {
+            "id": "m3_err_01_q8",
+            "sentence": "Don't to dump waste in rivers.",
+            "correction": "Don't dump waste in rivers.",
+            "explanation": "After 'don't' (do not), use the base infinitive without 'to': don't dump, not don't to dump."
+          },
+          {
+            "id": "m3_err_01_q9",
+            "sentence": "She could be addicted to smoking since many years.",
+            "correction": "She has been addicted to smoking for many years.",
+            "explanation": "For a period of time up to now, use 'for' (not 'since') with a duration, and the present perfect tense."
+          },
+          {
+            "id": "m3_err_01_q10",
+            "sentence": "Recycling bins is important for the environment.",
+            "correction": "Recycling bins are important for the environment.",
+            "explanation": "'Bins' is a plural noun, so the verb must be plural: 'are', not 'is'."
+          }
+        ]
+      }
+    ],
+    "mixedReview": [
+      {
+        "id": "m3_mix_01",
+        "title": "Mixed Review — Module 3",
+        "instruction": "Answer these mixed questions covering Module 3.",
+        "questions": [
+          {
+            "id": "m3_mix_01_q1",
+            "question": "Which word describes food grown without artificial chemicals?",
+            "options": [
+              "processed",
+              "fatty",
+              "organic",
+              "sugary"
+            ],
+            "answer": 2,
+            "explanation": "'Organic' food is grown naturally without artificial chemicals or pesticides."
+          },
+          {
+            "id": "m3_mix_01_q2",
+            "question": "Complete: 'Pollution _____ cause serious health problems.' (possibility)",
+            "options": [
+              "should",
+              "must",
+              "might",
+              "had to"
+            ],
+            "answer": 2,
+            "explanation": "'Might' expresses possibility — something that could happen but is not certain."
+          },
+          {
+            "id": "m3_mix_01_q3",
+            "question": "Which relative pronoun is used for things?",
+            "options": [
+              "who",
+              "whose",
+              "which",
+              "whom"
+            ],
+            "answer": 2,
+            "explanation": "'Which' is the relative pronoun used for things (not people)."
+          },
+          {
+            "id": "m3_mix_01_q4",
+            "question": "The correct compound noun for where waste is buried is:",
+            "options": [
+              "land-fill",
+              "landfill",
+              "land fill",
+              "Both B and C are correct"
+            ],
+            "answer": 3,
+            "explanation": "'Landfill' (one word) and 'land fill' (two words) are both accepted forms of this compound noun."
+          },
+          {
+            "id": "m3_mix_01_q5",
+            "question": "Choose the sentence that correctly uses a cause-effect linker.",
+            "options": [
+              "Because it rained, so the match was cancelled.",
+              "It rained. As a result, the match was cancelled.",
+              "The match was cancelled therefore it rained.",
+              "It rained as a result the match was cancelled."
+            ],
+            "answer": 1,
+            "explanation": "'As a result' correctly introduces the consequence: It rained (cause) → the match was cancelled (result)."
+          },
+          {
+            "id": "m3_mix_01_q6",
+            "question": "Which type of pollution is caused by very loud sounds?",
+            "options": [
+              "Air pollution",
+              "Water pollution",
+              "Land pollution",
+              "Noise pollution"
+            ],
+            "answer": 3,
+            "explanation": "'Noise pollution' is caused by excessive or harmful levels of sound, such as traffic or machinery."
+          },
+          {
+            "id": "m3_mix_01_q7",
+            "question": "Which sentence uses 'should' correctly to give advice?",
+            "options": [
+              "You should to recycle your waste.",
+              "You should recycles your waste.",
+              "You should recycle your waste.",
+              "You shoulds recycle your waste."
+            ],
+            "answer": 2,
+            "explanation": "'Should + base infinitive' is the correct structure. No 'to', no -s on the main verb."
+          },
+          {
+            "id": "m3_mix_01_q8",
+            "question": "What does 'passive smoking' mean?",
+            "options": [
+              "Smoking only occasionally",
+              "Breathing in someone else's cigarette smoke",
+              "Trying to quit smoking",
+              "Smoking electronic cigarettes"
+            ],
+            "answer": 1,
+            "explanation": "Passive smoking means inhaling the smoke produced by other people's cigarettes — you are not smoking yourself."
+          },
+          {
+            "id": "m3_mix_01_q9",
+            "question": "Which compound noun is formed by NOUN + GERUND?",
+            "options": [
+              "flower pot",
+              "driving licence",
+              "wind surfing",
+              "taxi driver"
+            ],
+            "answer": 2,
+            "explanation": "'Wind surfing' is noun (wind) + gerund (surfing). This matches the noun + gerund pattern."
+          },
+          {
+            "id": "m3_mix_01_q10",
+            "question": "According to the module, which action directly helps reduce land pollution?",
+            "options": [
+              "Inhaling less smoke",
+              "Giving up smoking",
+              "Sorting waste into recycling bins",
+              "Eating less sugary food"
+            ],
+            "answer": 2,
+            "explanation": "Sorting waste into recycling bins reduces the amount of waste sent to landfill sites, directly reducing land pollution."
+          }
+        ]
+      }
+    ]
+  }
+}
